@@ -58,9 +58,9 @@
       vNone: 'इस ब्राउज़र में बोलकर जवाब देने की सुविधा नहीं है। कृपया Chrome इस्तेमाल करें।',
       vBlocked: 'इस फ़ोन में बिना इंटरनेट आवाज़ पहचान उपलब्ध नहीं है। शिक्षक सेटिंग्स में "ऑनलाइन आवाज़ पहचान" चालू कर सकते हैं।',
       vNeedsNet: 'आवाज़ पहचान के लिए अभी इंटरनेट चाहिए। छूकर जवाब दें।',
-      offlineVoice: 'बिना इंटरनेट आवाज़ से जवाब (हिंदी टेस्ट)', offlineVoiceGet: (mb) => `डाउनलोड करें (${mb} MB, एक बार)`,
+      offlineVoice: (k) => `बिना इंटरनेट आवाज़ से जवाब (${k === 'en' ? 'अंग्रेज़ी' : 'हिंदी'} टेस्ट)`, offlineVoiceGet: (mb) => `डाउनलोड करें (${mb} MB, एक बार)`,
       offlineVoiceBusy: 'डाउनलोड हो रहा है… कुछ मिनट लग सकते हैं। यह पेज खुला रखें।',
-      offlineVoiceReady: 'तैयार। हिंदी टेस्ट में आवाज़ से जवाब अब बिना इंटरनेट भी चलेंगे। आवाज़ फ़ोन से बाहर नहीं जाती।',
+      offlineVoiceReady: (k) => `तैयार। ${k === 'en' ? 'अंग्रेज़ी' : 'हिंदी'} टेस्ट में आवाज़ से जवाब अब बिना इंटरनेट भी चलेंगे। आवाज़ फ़ोन से बाहर नहीं जाती।`,
       offlineVoiceRemove: 'हटाएँ', offlineVoiceFailed: 'डाउनलोड नहीं हो पाया। इंटरनेट जाँचकर फिर कोशिश करें।',
       offlineVoiceNeedsNet: 'डाउनलोड के लिए इंटरनेट चाहिए।',
       vVoskBroken: 'बिना इंटरनेट आवाज़ पहचान शुरू नहीं हो पाई। सेटिंग्स में उसे हटाकर फिर से डाउनलोड करें, या छूकर जवाब दें।',
@@ -114,9 +114,9 @@
       vNone: 'This browser cannot take voice answers. Please use Chrome.',
       vBlocked: 'Offline speech recognition is not available on this phone. A teacher can turn on "online speech recognition" in Settings.',
       vNeedsNet: 'Speech recognition needs the internet right now. Please answer by touch.',
-      offlineVoice: 'Voice answers without internet (Hindi tests)', offlineVoiceGet: (mb) => `Download (${mb} MB, once)`,
+      offlineVoice: (k) => `Voice answers without internet (${k === 'en' ? 'English' : 'Hindi'} tests)`, offlineVoiceGet: (mb) => `Download (${mb} MB, once)`,
       offlineVoiceBusy: 'Downloading… this can take a few minutes. Keep this page open.',
-      offlineVoiceReady: 'Ready. Voice answers in Hindi tests now work without the internet. The voice never leaves the phone.',
+      offlineVoiceReady: (k) => `Ready. Voice answers in ${k === 'en' ? 'English' : 'Hindi'} tests now work without the internet. The voice never leaves the phone.`,
       offlineVoiceRemove: 'Remove', offlineVoiceFailed: 'The download did not finish. Check the internet and try again.',
       offlineVoiceNeedsNet: 'The download needs the internet.',
       vVoskBroken: 'Offline speech recognition could not start. Remove it in Settings and download it again, or answer by touch.',
@@ -630,8 +630,8 @@
     ['panch', 'paanch', 'पंच', 'पान्च', 'fiv', '5th'],
   ];
   const WORDS = {
-    yes: ['हाँ', 'हां', 'हा', 'हाँजी', 'जी', 'सही', 'ठीक', 'yes', 'yeah', 'haan', 'han', 'ok', 'okay', 'ओके', 'यस', 'येस', 'एस'],
-    no: ['नहीं', 'नही', 'नहि', 'ना', 'no', 'nahi', 'nahin', 'गलत', 'बदलो', 'नो'],
+    yes: ['हाँ', 'हां', 'हा', 'हाँजी', 'जी', 'सही', 'ठीक', 'yes', 'yeah', 'haan', 'han', 'ok', 'okay', 'right', 'correct', 'ओके', 'यस', 'येस', 'एस'],
+    no: ['नहीं', 'नही', 'नहि', 'ना', 'no', 'nahi', 'nahin', 'wrong', 'गलत', 'बदलो', 'नो'],
     repeat: ['दोबारा', 'दुबारा', 'दोबरा', 'दुबरा', 'दोहराओ', 'दोहराइए', 'फिर', 'again', 'repeat', 'रिपीट', 'अगेन'],
     skip: ['अगला', 'छोड़ो', 'छोड़ें', 'छोड़ दो', 'next', 'skip', 'आगे', 'नेक्स्ट', 'स्किप'],
     stop: ['रुको', 'रुकिए', 'रोको', 'बंद', 'बस', 'stop', 'स्टॉप'],
@@ -776,9 +776,9 @@
   }
 
   // ---------- offline voice pack: Vosk (Apache 2.0) running in the page ----------
-  // A teacher downloads it once in Settings. The library unpacks the model into IndexedDB, so it then works with no
+  // Hindi and Indian English packs. A teacher downloads each once in Settings. The library unpacks the model into IndexedDB, so it then works with no
   // internet, and no audio ever leaves the phone. It only listens for the answer words (numbers and commands).
-  const VOSK = { hi: { model: 'voice/vosk-model-small-hi-0.22.tar.gz', mb: 42 } };
+  const VOSK = { hi: { model: 'voice/vosk-model-small-hi-0.22.tar.gz', mb: 42 }, en: { model: 'voice/vosk-model-small-en-in-0.4.tar.gz', mb: 36 } };
   const VOSK_JS = 'voice/vosk.js', VOSK_FILES = [VOSK_JS, 'voice/vosk-worker.js'], VOSK_CACHE = 'voice-v1';
   const VOSK_OK = !!(navigator.mediaDevices?.getUserMedia && window.WebAssembly && window.Worker
     && (window.AudioContext || window.webkitAudioContext) && 'indexedDB' in window);
@@ -790,6 +790,11 @@
       ...['एक', 'दो', 'तीन', 'चार', 'पांच'].flatMap((n) => [n, `नंबर ${n}`, `विकल्प ${n}`, `ऑप्शन ${n}`]),
       'पहला', 'दूसरा', 'तीसरा', 'चौथा', 'दोबारा', 'दुबारा', 'फिर से', 'अगला', 'आगे', 'छोड़ो', 'रुको', 'रोको', 'बंद', 'बस',
       'हाँ', 'हां', 'जी', 'सही', 'सही है', 'ठीक है', 'नहीं', 'गलत', '[unk]',
+    ]),
+    en: JSON.stringify([ // Indian English model
+      ...['one', 'two', 'three', 'four', 'five'].flatMap((n) => [n, `number ${n}`, `option ${n}`]),
+      'first', 'second', 'third', 'fourth', 'again', 'repeat', 'next', 'skip', 'stop',
+      'yes', 'yeah', 'okay', 'ok', 'right', 'correct', 'no', 'wrong', '[unk]',
     ]),
   };
   let voskScript = null;
@@ -1453,29 +1458,25 @@
       SR && h('label', { class: 'field check' },
         h('input', { type: 'checkbox', checked: !!settings.voiceOnline, onchange: (e) => update({ voiceOnline: e.target.checked }) }),
         h('span', {}, t('voiceOnline'))),
-      VOSK_OK && offlineVoiceBox('hi-IN'));
+      VOSK_OK && offlineVoiceBox('hi-IN'),
+      VOSK_OK && offlineVoiceBox('en-IN'));
   }
 
-  let voskBusy = false;
+  let voskBusy = null, voskFailed = null; // the language downloading / last failed
   function offlineVoiceBox(lang) {
-    const status = h('p', { class: 'meta', role: 'status' });
-    const box = h('div', { class: 'field offline-voice' }, h('span', {}, t('offlineVoice')));
-    const draw = () => {
-      const ready = voskInstalled(lang);
-      status.textContent = voskBusy ? t('offlineVoiceBusy') : ready ? t('offlineVoiceReady') : '';
-      const btn = ready
-        ? h('button', { class: 'btn', type: 'button', disabled: voskBusy, onclick: async () => { await removeVosk(lang); draw(); } }, t('offlineVoiceRemove'))
-        : h('button', { class: 'btn primary', type: 'button', disabled: voskBusy, onclick: async () => {
-          if (!navigator.onLine) { status.textContent = t('offlineVoiceNeedsNet'); return; }
-          voskBusy = true; draw();
-          try { await installVosk(lang); } catch (e) { vlog('offline voice pack download failed:', e?.message || e); voskBusy = false; draw(); status.textContent = t('offlineVoiceFailed'); return; }
-          voskBusy = false; draw();
-          if ($('main').querySelector('form.quiz')) route(); // show the voice buttons on an open test
-        } }, t('offlineVoiceGet', VOSK[vkey(lang)].mb));
-      box.replaceChildren(box.firstChild, btn, status);
-    };
-    draw();
-    return box;
+    const k = vkey(lang), ready = voskInstalled(lang);
+    const status = h('p', { class: 'meta', role: 'status' },
+      voskBusy === k ? t('offlineVoiceBusy') : voskFailed === k ? t('offlineVoiceFailed') : ready ? t('offlineVoiceReady', k) : '');
+    const btn = ready
+      ? h('button', { class: 'btn', type: 'button', disabled: !!voskBusy, onclick: async () => { await removeVosk(lang); renderSettings(); } }, t('offlineVoiceRemove'))
+      : h('button', { class: 'btn primary', type: 'button', disabled: !!voskBusy, onclick: async () => {
+        if (!navigator.onLine) { status.textContent = t('offlineVoiceNeedsNet'); return; }
+        voskBusy = k; voskFailed = null; renderSettings(); // one download at a time; both boxes redrawn
+        try { await installVosk(lang); } catch (e) { vlog('offline voice pack download failed:', e?.message || e); voskFailed = k; }
+        voskBusy = null; renderSettings();
+        if (!voskFailed && $('main').querySelector('form.quiz')) route(); // show the voice buttons on an open test
+      } }, t('offlineVoiceGet', VOSK[k].mb));
+    return h('div', { class: 'field offline-voice', 'data-lang': k }, h('span', {}, t('offlineVoice', k)), btn, status);
   }
 
   function update(patch) {
@@ -1531,7 +1532,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.31'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.32'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
