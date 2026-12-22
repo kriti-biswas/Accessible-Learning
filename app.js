@@ -42,13 +42,13 @@
       voiceQuiz: 'बोलकर टेस्ट दें', voiceAnswer: 'बोलकर जवाब दें',
       voiceHint: 'हर प्रश्न और उसके विकल्प सुनाए जाएँगे। बीप के बाद उत्तर बोलें।',
       voiceOnline: 'ऑनलाइन आवाज़ पहचान चालू करें (जब फ़ोन में बिना इंटरनेट वाली न हो)। इससे छात्र की आवाज़ Google को भेजी जाती है।',
-      vQuestion: 'प्रश्न', vOption: (n) => `${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प,`, vSay: 'प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो विकल्प का नंबर बोलिए।',
-      voiceNumbersOnly: 'उत्तर देने के लिए केवल विकल्प का नंबर बोलें, "एक", "दो", "तीन" या "चार"। पूरा उत्तर न बोलें।',
+      vQuestion: 'प्रश्न', vOption: (n) => `${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प,`, vSay: 'प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो "नंबर" कहकर विकल्प बोलिए।',
+      voiceNumbersOnly: 'उत्तर देने के लिए "नंबर" कहकर विकल्प बोलें, "नंबर एक", "नंबर दो", "नंबर तीन" या "नंबर चार"। पूरा उत्तर न बोलें।',
       vCommands: '"दोबारा" बोलें तो प्रश्न फिर सुनेंगे, "अगला" बोलें तो प्रश्न छूट जाएगा, "रुको" बोलें तो बंद हो जाएगा।',
       vRespond: 'अब अपना उत्तर चुनिए।', vRemind: 'कोई उत्तर नहीं सुनाई दिया। आप विकल्प चुन सकते हैं, या "बोलकर जवाब दें" बटन दबाकर उत्तर बोल सकते हैं।',
-      vConfirm: (n) => `आपने ${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प चुना,`, vConfirmAsk: (n) => `सही है तो फिर से "${['एक', 'दो', 'तीन', 'चार', 'पाँच', 'छह'][n - 1] || n}" बोलिए, या "हाँ"। बदलना हो तो दूसरा नंबर बोलिए।`,
-      vSaved: 'उत्तर लिख लिया।', vRetry: 'ठीक है, यह उत्तर नहीं लिखा। विकल्प का नंबर फिर से बोलिए।',
-      vNotUnderstood: 'समझ नहीं आया। प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो विकल्प का नंबर बोलिए।', vNotHeard: 'आवाज़ नहीं सुनाई दी। फिर से बोलिए।',
+      vConfirm: (n) => `आपने ${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प चुना,`, vConfirmAsk: (n) => `सही है तो फिर से "नंबर ${['एक', 'दो', 'तीन', 'चार', 'पाँच', 'छह'][n - 1] || n}" बोलिए, या "हाँ"। बदलना हो तो दूसरा नंबर बोलिए।`,
+      vSaved: 'उत्तर लिख लिया।', vRetry: 'ठीक है, यह उत्तर नहीं लिखा। "नंबर" कहकर विकल्प फिर से बोलिए।',
+      vNotUnderstood: 'समझ नहीं आया। प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो "नंबर" कहकर विकल्प बोलिए।', vNotHeard: 'आवाज़ नहीं सुनाई दी। फिर से बोलिए।',
       vSkipped: 'यह प्रश्न छोड़ दिया। बाद में छूकर या बोलकर जवाब दे सकते हैं।', vStopped: 'बोलकर जवाब देना बंद किया।',
       vSubmitAsk: 'सभी प्रश्नों के उत्तर हो गए। टेस्ट जमा करें? "हाँ" या "नहीं" बोलिए।',
       vMissing: (l) => `इन प्रश्नों के उत्तर बाकी हैं: ${l}।`,
@@ -91,13 +91,13 @@
       voiceQuiz: 'Take the test by voice', voiceAnswer: 'Answer by voice',
       voiceHint: 'Each question and its options are read out. Answer after the beep.',
       voiceOnline: 'Allow online speech recognition (when the phone has no offline one). This sends the student\'s voice to Google.',
-      vQuestion: 'Question', vOption: (n) => `Option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vSay: 'To hear the question again, say "again". Otherwise, say the option number.',
-      voiceNumbersOnly: 'To answer, say only the option number, "one", "two", "three" or "four". Do not say the whole answer.',
+      vQuestion: 'Question', vOption: (n) => `Option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vSay: 'To hear the question again, say "again". Otherwise, say "number" followed by the option.',
+      voiceNumbersOnly: 'To answer, say "number" and the option, "number one", "number two", "number three" or "number four". Do not say the whole answer.',
       vCommands: 'Say "again" to hear the question again, "next" to skip it, "stop" to finish.',
       vRespond: 'Now choose your answer.', vRemind: 'I did not hear an answer. You can choose an option, or press "Answer by voice" and say it.',
-      vConfirm: (n) => `You chose option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vConfirmAsk: (n) => `If that is right, say "${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n}" again, or "yes". To change it, say another number.`,
-      vSaved: 'Answer saved.', vRetry: 'OK, that answer was not saved. Say the option number again.',
-      vNotUnderstood: 'Sorry, I did not understand. To hear the question again, say "again". Otherwise, say the option number.', vNotHeard: 'I did not hear anything. Please say it again.',
+      vConfirm: (n) => `You chose option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vConfirmAsk: (n) => `If that is right, say "number ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n}" again, or "yes". To change it, say another number.`,
+      vSaved: 'Answer saved.', vRetry: 'OK, that answer was not saved. Say "number" and the option again.',
+      vNotUnderstood: 'Sorry, I did not understand. To hear the question again, say "again". Otherwise, say "number" followed by the option.', vNotHeard: 'I did not hear anything. Please say it again.',
       vSkipped: 'Question skipped. You can answer it later by touch or voice.', vStopped: 'Voice answering stopped.',
       vSubmitAsk: 'All questions are answered. Submit the test? Say "yes" or "no".',
       vMissing: (l) => `These questions are not answered yet: ${l}.`,
@@ -1352,7 +1352,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.27'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.28'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
