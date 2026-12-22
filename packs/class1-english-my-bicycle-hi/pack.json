@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "class1-english-my-bicycle-hi",
-  "version": 4,
+  "version": 5,
   "title": "मेरी साइकिल",
   "subject": "अंग्रेज़ी",
   "grade": 1,
@@ -17,8 +17,9 @@
     "generatedAt": "2026-12-21T08:35:12Z"
   },
   "review": {
-    "status": "pending",
-    "note": "glossary translation added; check it in the app"
+    "status": "approved",
+    "by": "developer",
+    "date": "2026-12-22"
   },
   "levels": [
     {
@@ -567,7 +568,7 @@
     "img/sec-s6.jpg",
     "img/sec-s7.jpg"
   ],
-  "bytes": 264903,
+  "bytes": 264890,
   "titles": {
     "english": "My Bicycle",
     "original": "मेरी साइकिल"

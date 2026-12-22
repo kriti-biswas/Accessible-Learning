@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "diploma-electrical-ohms-law-hi",
-  "version": 5,
+  "version": 6,
   "title": "अध्याय 2: ओम का नियम (Ohm’s Law)",
   "subject": "विद्युत अभियांत्रिकी",
   "grade": 1,
@@ -26,8 +26,9 @@
     "generatedAt": "2026-12-22T05:01:37Z"
   },
   "review": {
-    "status": "pending",
-    "note": "glossary translation added; check it in the app"
+    "status": "approved",
+    "by": "developer",
+    "date": "2026-12-22"
   },
   "levels": [
     {
@@ -833,5 +834,5 @@
     "img/sec-s10.jpg",
     "img/sec-s9.jpg"
   ],
-  "bytes": 238069
+  "bytes": 238056
 }

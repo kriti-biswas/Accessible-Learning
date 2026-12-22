@@ -6,8 +6,8 @@
    "subject": "अंग्रेज़ी",
    "grade": 1,
    "lang": "hi-IN",
-   "version": 4,
-   "bytes": 264903,
+   "version": 5,
+   "bytes": 264890,
    "titles": {
     "english": "My Bicycle",
     "original": "मेरी साइकिल"
@@ -32,7 +32,7 @@
      "source": "simplified"
     }
    ],
-   "review": "pending"
+   "review": "approved"
   },
   {
    "id": "class7-science-life-processes-in-plants-hi",
@@ -40,8 +40,8 @@
    "subject": "विज्ञान",
    "grade": 7,
    "lang": "hi-IN",
-   "version": 4,
-   "bytes": 768239,
+   "version": 5,
+   "bytes": 768230,
    "titles": {
     "english": "Life Processes in Plants",
     "original": "पादपों में जैव प्रक्रम",
@@ -67,7 +67,7 @@
      "source": "simplified"
     }
    ],
-   "review": "pending"
+   "review": "approved"
   },
   {
    "id": "class7-science-nutrition-in-plants-hi",
@@ -75,8 +75,8 @@
    "subject": "विज्ञान",
    "grade": 7,
    "lang": "hi-IN",
-   "version": 4,
-   "bytes": 487744,
+   "version": 5,
+   "bytes": 487735,
    "titles": {
     "english": "Nutrition in Plants",
     "original": "पादपों में पोषण"
@@ -101,7 +101,7 @@
      "source": "simplified"
     }
    ],
-   "review": "pending"
+   "review": "approved"
   },
   {
    "id": "diploma-electrical-ohms-law-hi",
@@ -109,8 +109,8 @@
    "subject": "विद्युत अभियांत्रिकी",
    "grade": 1,
    "lang": "hi-IN",
-   "version": 5,
-   "bytes": 238069,
+   "version": 6,
+   "bytes": 238056,
    "titles": {
     "english": "Chapter 2: OHM’s LAW",
     "original": "अध्याय 2: ओम का नियम (Ohm’s Law)",
@@ -137,7 +137,7 @@
      "source": "simplified"
     }
    ],
-   "review": "pending"
+   "review": "approved"
   }
  ]
 }
