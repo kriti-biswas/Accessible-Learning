@@ -58,6 +58,7 @@
       vNone: 'इस ब्राउज़र में बोलकर जवाब देने की सुविधा नहीं है। कृपया Chrome इस्तेमाल करें।',
       vBlocked: 'इस फ़ोन में बिना इंटरनेट आवाज़ पहचान उपलब्ध नहीं है। शिक्षक सेटिंग्स में "ऑनलाइन आवाज़ पहचान" चालू कर सकते हैं।',
       vNeedsNet: 'आवाज़ पहचान के लिए अभी इंटरनेट चाहिए। छूकर जवाब दें।',
+      vNoOffline: 'इस फ़ोन पर बिना इंटरनेट आवाज़ पहचान नहीं चल पाई। फ़ोन की सेटिंग में हिंदी की ऑफ़लाइन आवाज़ पहचान डाउनलोड करें, या छूकर जवाब दें।',
       vDownloading: 'बिना इंटरनेट आवाज़ पहचान के लिए हिंदी फ़ाइल डाउनलोड हो रही है। एक-दो मिनट बाद फिर कोशिश करें।',
     },
     en: {
@@ -107,6 +108,7 @@
       vNone: 'This browser cannot take voice answers. Please use Chrome.',
       vBlocked: 'Offline speech recognition is not available on this phone. A teacher can turn on "online speech recognition" in Settings.',
       vNeedsNet: 'Speech recognition needs the internet right now. Please answer by touch.',
+      vNoOffline: 'Speech recognition did not work without the internet on this phone. Download the offline speech language in the phone settings, or answer by touch.',
       vDownloading: 'The offline speech recognition file is downloading. Please try again in a minute or two.',
     },
   };
@@ -690,7 +692,9 @@
     return prev[b.length];
   }
 
-  /** 'local' | 'online' | 'blocked' | 'offline' | 'none' */
+  /** 'local' | 'online' | 'offline-try' | 'blocked' | 'downloading' | 'none'
+   *  offline-try: no internet, so the phone's own recogniser is tried (e.g. Android's downloaded offline language);
+   *  with no network the audio cannot leave the phone. If the internet comes back, the consent rule applies again. */
   const vlog = (...a) => console.info('[voice]', ...a); // diagnostics for testers (DevTools → Console)
   const withTimeout = (promise, ms, fallback) => Promise.race([promise, sleepMs(ms).then(() => fallback)]);
   let installing = null;
@@ -709,7 +713,8 @@
         .then((ok) => vlog('on-device model install →', ok), (e) => vlog('on-device model install failed:', e?.message || e))
         .finally(() => { installing = null; });
     }
-    if (settings.voiceOnline) return navigator.onLine ? 'online' : 'offline';
+    if (!navigator.onLine) return 'offline-try';
+    if (settings.voiceOnline) return 'online';
     return st === 'downloadable' || st === 'downloading' ? 'downloading' : 'blocked';
   }
 
@@ -780,7 +785,7 @@
     setPlaying(true);
     const support = await voiceSupport(ctx.quizLang);
     vlog('mode', support);
-    if (support !== 'local' && support !== 'online') {
+    if (!['local', 'online', 'offline-try'].includes(support)) {
       if (auto) { await playSequence([{ text: t('vRespond'), lang: uiLang }]); return; } // no mic: just ask to choose
       const msg = t({ none: 'vNone', blocked: 'vBlocked', offline: 'vNeedsNet', downloading: 'vDownloading' }[support]);
       announce(msg);
@@ -805,13 +810,14 @@
       await sleepMs(350); // the speakers can still be playing the last word after speaking turns false
       await beep();
       if (!alive()) return { error: 'aborted' };
+      if (support === 'offline-try' && navigator.onLine && !settings.voiceOnline) return { error: 'back-online' }; // consent rule again
       let r = await listenOnce(ctx.quizLang, support === 'local', ms);
       // Chrome sometimes aborts a new recogniser while the previous one is still shutting down: start once more
       if (r.error === 'aborted' && alive()) { vlog('mic was closed by the browser; listening again'); await sleepMs(300); r = await listenOnce(ctx.quizLang, support === 'local', ms); }
       return r;
     };
     let autoWait = auto; // the first listen after 🔊 is a short, single wait
-    const fatal = { 'not-allowed': 'vNoMic', 'service-not-allowed': support === 'local' ? 'vBlocked' : 'vNoMic', network: 'vNeedsNet', 'language-not-supported': 'vBlocked' };
+    const fatal = { 'back-online': 'vBlocked', 'not-allowed': 'vNoMic', 'service-not-allowed': support === 'local' ? 'vBlocked' : 'vNoMic', network: support === 'offline-try' ? 'vNoOffline' : 'vNeedsNet', 'language-not-supported': 'vBlocked' };
     const end = async (key) => { if (key) { announce(t(key)); await say(t(key)); } if (alive()) setPlaying(false); };
 
     const order = only != null ? [only] : ctx.quiz.map((_, i) => i).filter((i) => !ctx.isAnswered(i));
@@ -1370,7 +1376,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.29'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.30'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
