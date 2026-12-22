@@ -1,0 +1,837 @@
+{
+  "schema": 1,
+  "id": "diploma-electrical-ohms-law-hi",
+  "version": 5,
+  "title": "अध्याय 2: ओम का नियम (Ohm’s Law)",
+  "subject": "विद्युत अभियांत्रिकी",
+  "grade": 1,
+  "audience": "diploma",
+  "titles": {
+    "english": "Chapter 2: OHM’s LAW",
+    "original": "अध्याय 2: ओम का नियम (Ohm’s Law)",
+    "simple": "अध्याय 2: ओम का नियम (Ohm’s Law)"
+  },
+  "subjects": {
+    "english": "Electrical Engineering"
+  },
+  "lang": "hi-IN",
+  "quizLang": "hi-IN",
+  "source": {
+    "title": "Lessons In Electric Circuits, Vol. I – DC, Ch. 2 Ohm's Law, by Tony R. Kuphaldt (CC BY), ibiblio.org/kuphaldt/electricCircuits",
+    "copiedLevels": [
+      "english"
+    ],
+    "generatedBy": "global.anthropic.claude-opus-5-5",
+    "checkedBy": "global.anthropic.claude-haiku-5-5",
+    "generatedAt": "2026-12-22T05:01:37Z"
+  },
+  "review": {
+    "status": "pending",
+    "note": "glossary translation added; check it in the app"
+  },
+  "levels": [
+    {
+      "id": "english",
+      "label": "English — textbook",
+      "lang": "en-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "original",
+      "label": "हिंदी — AI अनुवाद",
+      "lang": "hi-IN",
+      "source": "translation"
+    },
+    {
+      "id": "simple",
+      "label": "आसान हिंदी — AI सरल रूप",
+      "lang": "hi-IN",
+      "source": "simplified"
+    }
+  ],
+  "defaultLevel": "simple",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": {
+        "english": "How voltage, current, and resistance relate",
+        "original": "वोल्टेज, धारा और प्रतिरोध का परस्पर संबंध",
+        "simple": "वोल्टेज, करंट और प्रतिरोध क्या हैं"
+      },
+      "text": {
+        "english": "“One microampere flowing in one ohm causes a one microvolt potential drop.” – Georg Simon Ohm\nAn electric circuit is formed when a conductive path is created to allow free electrons to continuously move. This continuous movement of free electrons through the conductors of a circuit is called a current, and it is often referred to in terms of “flow,” just like the flow of a liquid through a hollow pipe.\nThe force motivating electrons to “flow” in a circuit is called voltage. Voltage is a specific measure of potential energy that is always relative between two points. When we speak of a certain amount of voltage being present in a circuit, we are referring to the measurement of how much potential energy exists to move electrons from one particular point in that circuit to another particular point. Without reference to two particular points, the term “voltage” has no meaning.\nFree electrons tend to move through conductors with some degree of friction, or opposition to motion. This opposition to motion is more properly called resistance. The amount of current in a circuit depends on the amount of voltage available to motivate the electrons, and also the amount of resistance in the circuit to oppose electron flow. Just like voltage, resistance is a quantity relative between two points. For this reason, the quantities of voltage and resistance are often stated as being “between” or “across” two points in a circuit.",
+        "original": "“एक ओम में प्रवाहित एक माइक्रोऐम्पियर एक माइक्रोवोल्ट का विभव पतन (potential drop) उत्पन्न करता है।” – जॉर्ज साइमन ओम\nजब मुक्त इलेक्ट्रॉनों (free electrons) को निरंतर गति करने देने के लिए एक चालक पथ (conductive path) बनाया जाता है, तब विद्युत परिपथ (electric circuit) बनता है। परिपथ के चालकों में मुक्त इलेक्ट्रॉनों की इस निरंतर गति को विद्युत धारा (current) कहते हैं, और इसे प्रायः “प्रवाह” (flow) के रूप में व्यक्त किया जाता है, ठीक वैसे ही जैसे किसी खोखले पाइप में द्रव का प्रवाह।\nपरिपथ में इलेक्ट्रॉनों को “प्रवाहित” होने के लिए प्रेरित करने वाले बल को वोल्टेज (voltage) कहते हैं। वोल्टेज स्थितिज ऊर्जा (potential energy) की एक विशिष्ट माप है, जो सदैव दो बिंदुओं के बीच सापेक्ष होती है। जब हम कहते हैं कि परिपथ में किसी निश्चित मात्रा का वोल्टेज उपस्थित है, तो हमारा आशय इस माप से होता है कि परिपथ के एक विशेष बिंदु से दूसरे विशेष बिंदु तक इलेक्ट्रॉनों को ले जाने के लिए कितनी स्थितिज ऊर्जा विद्यमान है। दो विशेष बिंदुओं के संदर्भ के बिना “वोल्टेज” शब्द का कोई अर्थ नहीं है।\nमुक्त इलेक्ट्रॉन चालकों में कुछ मात्रा में घर्षण, अर्थात गति के विरोध, के साथ चलते हैं। गति के इस विरोध को अधिक उचित रूप से प्रतिरोध (resistance) कहा जाता है। परिपथ में धारा की मात्रा इलेक्ट्रॉनों को प्रेरित करने के लिए उपलब्ध वोल्टेज पर, तथा इलेक्ट्रॉन प्रवाह का विरोध करने वाले प्रतिरोध की मात्रा पर निर्भर करती है। वोल्टेज की भाँति प्रतिरोध भी दो बिंदुओं के बीच सापेक्ष राशि है। इसी कारण वोल्टेज और प्रतिरोध की मात्राएँ प्रायः परिपथ के दो बिंदुओं के “बीच” (between) या “आर-पार” (across) कही जाती हैं।",
+        "simple": "ओम का कथन: एक ओम में एक माइक्रोऐम्पियर बहे, तो एक माइक्रोवोल्ट का विभव पतन (potential drop) होता है।\nतार जैसे चालक में मुक्त इलेक्ट्रॉन (free electrons) होते हैं। इनके लगातार चलने का रास्ता बने, तो विद्युत परिपथ (electric circuit) बनता है।\nइन इलेक्ट्रॉनों के लगातार चलने को करंट या धारा (current) कहते हैं।\nइसे “बहाव” (flow) भी कहते हैं, जैसे खोखले पाइप में पानी बहता है।\nइलेक्ट्रॉनों को धकेलकर चलाने वाला बल वोल्टेज (voltage) है।\nवोल्टेज स्थितिज ऊर्जा (potential energy) का माप है। यह हमेशा दो बिंदुओं के बीच होता है।\nयह बताता है कि एक बिंदु से दूसरे बिंदु तक इलेक्ट्रॉन ले जाने को कितनी ऊर्जा है।\nदो बिंदु बताए बिना “वोल्टेज” शब्द का कोई मतलब नहीं।\nइलेक्ट्रॉन चलते समय कुछ रगड़ (घर्षण) झेलते हैं।\nचलने में आने वाली इस रुकावट को प्रतिरोध (resistance) कहते हैं।\nकरंट कितना बहेगा, यह दो बातों पर टिका है: कितना वोल्टेज है और कितना प्रतिरोध है।\nप्रतिरोध भी वोल्टेज की तरह दो बिंदुओं के बीच होता है।\nइसलिए कहते हैं: दो बिंदुओं के “बीच” (between) या “आर-पार” (across) वोल्टेज या प्रतिरोध।"
+      }
+    },
+    {
+      "id": "s2",
+      "heading": {
+        "english": "Units and symbols",
+        "original": "मापन की इकाइयाँ और प्रतीक",
+        "simple": "इकाइयाँ और प्रतीक"
+      },
+      "text": {
+        "english": "To be able to make meaningful statements about these quantities in circuits, we need to be able to describe their quantities in the same way that we might quantify mass, temperature, volume, length, or any other kind of physical quantity. For mass we might use the units of “kilogram” or “gram.” For temperature we might use degrees Fahrenheit or degrees Celsius. Here are the standard units of measurement for electrical current, voltage, and resistance:\nCurrent: Symbol I; Unit of Measurement Ampere (“Amp”); Unit Abbreviation A\nVoltage: Symbol E or V; Unit of Measurement Volt; Unit Abbreviation V\nResistance: Symbol R; Unit of Measurement Ohm; Unit Abbreviation Ω\nThe “symbol” given for each quantity is the standard alphabetical letter used to represent that quantity in an algebraic equation. Standardized letters like these are common in the disciplines of physics and engineering, and are internationally recognized. The “unit abbreviation” for each quantity represents the alphabetical symbol used as a shorthand notation for its particular unit of measurement. And, yes, that strange-looking “horseshoe” symbol is the capital Greek letter Ω, just a character in a foreign alphabet (apologies to any Greek readers here).\nEach unit of measurement is named after a famous experimenter in electricity: The amp after the Frenchman Andre M. Ampere, the volt after the Italian Alessandro Volta, and the ohm after the German Georg Simon Ohm.\nThe mathematical symbol for each quantity is meaningful as well. The “R” for resistance and the “V” for voltage are both self-explanatory, whereas “I” for current seems a bit weird. The “I” is thought to have been meant to represent “Intensity” (of electron flow), and the other symbol for voltage, “E,” stands for “Electromotive force.” From what research I’ve been able to do, there seems to be some dispute over the meaning of “I.” The symbols “E” and “V” are interchangeable for the most part, although some texts reserve “E” to represent voltage across a source (such as a battery or generator) and “V” to represent voltage across anything else.\nAll of these symbols are expressed using capital letters, except in cases where a quantity (especially voltage or current) is described in terms of a brief period of time (called an “instantaneous” value). For example, the voltage of a battery, which is stable over a long period of time, will be symbolized with a capital letter “E,” while the voltage peak of a lightning strike at the very instant it hits a power line would most likely be symbolized with a lower-case letter “e” (or lower-case “v”) to designate that value as being at a single moment in time. This same lower-case convention holds true for current as well, the lower-case letter “i” representing current at some instant in time. Most direct-current (DC) measurements, however, being stable over time, will be symbolized with capital letters.",
+        "original": "परिपथों में इन राशियों के विषय में सार्थक कथन देने के लिए हमें इनकी मात्राओं का वर्णन उसी प्रकार करना होगा जैसे हम द्रव्यमान, ताप, आयतन, लंबाई या किसी अन्य भौतिक राशि का परिमाण बताते हैं। द्रव्यमान के लिए हम “किलोग्राम” या “ग्राम” इकाई का प्रयोग कर सकते हैं। ताप के लिए डिग्री फारेनहाइट या डिग्री सेल्सियस का प्रयोग कर सकते हैं। विद्युत धारा, वोल्टेज और प्रतिरोध की मानक मापन इकाइयाँ इस प्रकार हैं:\nधारा (current): प्रतीक I; मापन इकाई ऐम्पियर (“ऐम्प”); इकाई संक्षिप्त रूप A\nवोल्टेज (voltage): प्रतीक E या V; मापन इकाई वोल्ट; इकाई संक्षिप्त रूप V\nप्रतिरोध (resistance): प्रतीक R; मापन इकाई ओम; इकाई संक्षिप्त रूप Ω\nप्रत्येक राशि के लिए दिया गया “प्रतीक” (symbol) वह मानक वर्ण है जिससे बीजगणितीय समीकरण में उस राशि को निरूपित किया जाता है। ऐसे मानकीकृत अक्षर भौतिकी और अभियांत्रिकी के क्षेत्रों में सामान्य हैं तथा अंतरराष्ट्रीय स्तर पर मान्य हैं। प्रत्येक राशि का “इकाई संक्षिप्त रूप” (unit abbreviation) उसकी मापन इकाई के लिए प्रयुक्त संक्षिप्त अक्षर-चिह्न है। और हाँ, घोड़े की नाल जैसा दिखने वाला वह विचित्र चिह्न ग्रीक वर्णमाला का बड़ा अक्षर Ω (ओमेगा) है, जो केवल एक विदेशी वर्णमाला का एक अक्षर है।\nप्रत्येक मापन इकाई का नाम विद्युत के किसी प्रसिद्ध प्रयोगकर्ता के नाम पर रखा गया है: ऐम्प फ्रांसीसी आंद्रे एम. ऐम्पियर के नाम पर, वोल्ट इतालवी अलेसांद्रो वोल्टा के नाम पर, और ओम जर्मन जॉर्ज साइमन ओम के नाम पर।\nप्रत्येक राशि का गणितीय प्रतीक भी सार्थक है। प्रतिरोध के लिए “R” और वोल्टेज के लिए “V” स्वतः स्पष्ट हैं, जबकि धारा के लिए “I” कुछ अटपटा लगता है। माना जाता है कि “I” (इलेक्ट्रॉन प्रवाह की) “तीव्रता” (Intensity) को दर्शाने के लिए रखा गया था, और वोल्टेज का दूसरा प्रतीक “E” “विद्युत वाहक बल” (Electromotive force) का द्योतक है। लेखक के शोध के अनुसार “I” के अर्थ पर कुछ मतभेद प्रतीत होता है। “E” और “V” अधिकांशतः परस्पर विनिमेय हैं, यद्यपि कुछ पुस्तकें “E” को स्रोत (जैसे बैटरी या जनरेटर) के आर-पार वोल्टेज के लिए तथा “V” को अन्य किसी भी वस्तु के आर-पार वोल्टेज के लिए सुरक्षित रखती हैं।\nये सभी प्रतीक बड़े अक्षरों (capital letters) में लिखे जाते हैं, सिवाय उन स्थितियों के जहाँ किसी राशि (विशेषकर वोल्टेज या धारा) का वर्णन अत्यंत अल्प समयावधि के संदर्भ में किया जाता है (जिसे “तात्क्षणिक” (instantaneous) मान कहते हैं)। उदाहरणार्थ, बैटरी का वोल्टेज, जो लंबे समय तक स्थिर रहता है, बड़े अक्षर “E” से दर्शाया जाएगा, जबकि तड़ित (बिजली) के विद्युत लाइन से टकराने के ठीक उसी क्षण के शिखर वोल्टेज को संभवतः छोटे अक्षर “e” (या छोटे “v”) से दर्शाया जाएगा, ताकि स्पष्ट हो कि वह मान एक ही क्षण का है। यही छोटे अक्षर की परिपाटी धारा पर भी लागू होती है; छोटा अक्षर “i” किसी क्षण विशेष की धारा को दर्शाता है। किंतु अधिकांश दिष्ट धारा (DC) माप समय के साथ स्थिर रहने के कारण बड़े अक्षरों से दर्शाए जाते हैं।",
+        "simple": "किसी चीज़ को नापने के लिए इकाई (unit) चाहिए।\nजैसे द्रव्यमान के लिए किलोग्राम या ग्राम। ताप के लिए डिग्री फारेनहाइट या डिग्री सेल्सियस।\nबिजली की तीन राशियों की मानक इकाइयाँ ये हैं:\nकरंट (current): प्रतीक I, इकाई ऐम्पियर (“ऐम्प”), छोटा रूप A\nवोल्टेज (voltage): प्रतीक E या V, इकाई वोल्ट, छोटा रूप V\nप्रतिरोध (resistance): प्रतीक R, इकाई ओम, छोटा रूप Ω\nप्रतीक (symbol) वह अक्षर है जो समीकरण में राशि को दिखाता है।\nये अक्षर भौतिकी और इंजीनियरिंग में पूरी दुनिया में माने जाते हैं।\nΩ घोड़े की नाल जैसा दिखता है। यह ग्रीक भाषा का बड़ा अक्षर ओमेगा है।\nइकाइयों के नाम वैज्ञानिकों पर रखे गए हैं।\nऐम्प: फ्रांस के आंद्रे एम. ऐम्पियर। वोल्ट: इटली के अलेसांद्रो वोल्टा। ओम: जर्मनी के जॉर्ज साइमन ओम।\nR और V का मतलब साफ़ है। करंट के लिए I थोड़ा अजीब लगता है।\nमाना जाता है कि I “Intensity” (इलेक्ट्रॉन बहाव की तीव्रता) से आया है। इस पर कुछ मतभेद है।\nE का मतलब “Electromotive force” (विद्युत वाहक बल) है।\nE और V ज़्यादातर एक-दूसरे की जगह चल जाते हैं।\nकुछ किताबें स्रोत (बैटरी या जनरेटर) के वोल्टेज को E लिखती हैं। बाकी हर चीज़ के वोल्टेज को V।\nये अक्षर आम तौर पर बड़े (capital) लिखे जाते हैं।\nपर किसी एक पल का मान छोटे अक्षर में लिखते हैं। इसे तात्क्षणिक (instantaneous) मान कहते हैं।\nबैटरी का वोल्टेज देर तक एक-सा रहता है, इसलिए बड़ा “E” लिखते हैं।\nबिजली गिरकर लाइन से टकराए, उस पल का शिखर वोल्टेज छोटा “e” (या छोटा “v”) लिखते हैं।\nकरंट में भी यही नियम है। छोटा “i” किसी एक पल का करंट है।\nज़्यादातर DC (दिष्ट धारा) माप समय के साथ स्थिर रहते हैं। इसलिए इन्हें बड़े अक्षरों में लिखते हैं।"
+      },
+      "example": {
+        "english": "Current → symbol I → unit ampere (A)\nVoltage → symbol E or V → unit volt (V)\nResistance → symbol R → unit ohm (Ω)\nSteady (DC) value: capital E, I; instantaneous value: lower-case e (or v), i",
+        "original": "धारा (current) → प्रतीक I → इकाई ऐम्पियर (A)\nवोल्टेज (voltage) → प्रतीक E या V → इकाई वोल्ट (V)\nप्रतिरोध (resistance) → प्रतीक R → इकाई ओम (Ω)\nस्थिर (DC) मान: बड़े अक्षर E, I; तात्क्षणिक मान: छोटे अक्षर e (या v), i",
+        "simple": "करंट → I → ऐम्पियर (A)\nवोल्टेज → E या V → वोल्ट (V)\nप्रतिरोध → R → ओम (Ω)\nस्थिर मान: बड़ा E, I। एक पल का मान: छोटा e (या v), i"
+      }
+    },
+    {
+      "id": "s3",
+      "heading": {
+        "english": "Coulomb, joule and volt",
+        "original": "कूलॉम, जूल और वोल्ट",
+        "simple": "कूलॉम, जूल और वोल्ट"
+      },
+      "text": {
+        "english": "One foundational unit of electrical measurement, often taught in the beginnings of electronics courses but used infrequently afterwards, is the unit of the coulomb, which is a measure of electric charge proportional to the number of electrons in an imbalanced state. One coulomb of charge is equal to 6,250,000,000,000,000,000 electrons. The symbol for electric charge quantity is the capital letter “Q,” with the unit of coulombs abbreviated by the capital letter “C.” It so happens that the unit for electron flow, the amp, is equal to 1 coulomb of electrons passing by a given point in a circuit in 1 second of time. Cast in these terms, current is the rate of electric charge motion through a conductor.\nAs stated before, voltage is the measure of potential energy per unit charge available to motivate electrons from one point to another. Before we can precisely define what a “volt” is, we must understand how to measure this quantity we call “potential energy.” The general metric unit for energy of any kind is the joule, equal to the amount of work performed by a force of 1 newton exerted through a motion of 1 meter (in the same direction). In British units, this is slightly less than 3/4 pound of force exerted over a distance of 1 foot. Put in common terms, it takes about 1 joule of energy to lift a 3/4 pound weight 1 foot off the ground, or to drag something a distance of 1 foot using a parallel pulling force of 3/4 pound. Defined in these scientific terms, 1 volt is equal to 1 joule of electric potential energy per (divided by) 1 coulomb of charge. Thus, a 9 volt battery releases 9 joules of energy for every coulomb of electrons moved through a circuit.",
+        "original": "विद्युत मापन की एक मूलभूत इकाई कूलॉम (coulomb) है, जो प्रायः इलेक्ट्रॉनिकी पाठ्यक्रमों के आरंभ में पढ़ाई जाती है किंतु बाद में कम प्रयुक्त होती है। यह विद्युत आवेश (electric charge) की माप है, जो असंतुलित अवस्था में इलेक्ट्रॉनों की संख्या के समानुपाती होती है। एक कूलॉम आवेश 6,250,000,000,000,000,000 इलेक्ट्रॉनों के बराबर होता है। विद्युत आवेश की मात्रा का प्रतीक बड़ा अक्षर “Q” है, तथा कूलॉम इकाई का संक्षिप्त रूप बड़ा अक्षर “C” है। संयोग से इलेक्ट्रॉन प्रवाह की इकाई ऐम्प, परिपथ के किसी दिए गए बिंदु से 1 सेकंड में गुज़रने वाले 1 कूलॉम इलेक्ट्रॉनों के बराबर होती है। इन शब्दों में, धारा किसी चालक में विद्युत आवेश की गति की दर (rate of electric charge motion) है।\nजैसा पहले कहा गया, वोल्टेज इलेक्ट्रॉनों को एक बिंदु से दूसरे बिंदु तक प्रेरित करने के लिए उपलब्ध प्रति इकाई आवेश स्थितिज ऊर्जा (potential energy per unit charge) की माप है। “वोल्ट” को सटीक रूप से परिभाषित करने से पहले हमें यह समझना होगा कि “स्थितिज ऊर्जा” नामक राशि को कैसे मापा जाए। किसी भी प्रकार की ऊर्जा की सामान्य मीट्रिक इकाई जूल (joule) है, जो 1 न्यूटन बल द्वारा (उसी दिशा में) 1 मीटर की गति कराने में किए गए कार्य के बराबर है। ब्रिटिश इकाइयों में यह 1 फुट की दूरी पर लगाए गए 3/4 पाउंड से थोड़े कम बल के बराबर है। सामान्य भाषा में, 3/4 पाउंड के भार को धरती से 1 फुट ऊपर उठाने में, अथवा 3/4 पाउंड के समानांतर खिंचाव बल से किसी वस्तु को 1 फुट खींचने में लगभग 1 जूल ऊर्जा लगती है। इन वैज्ञानिक शब्दों में परिभाषित करने पर, 1 वोल्ट, 1 कूलॉम आवेश पर 1 जूल विद्युत स्थितिज ऊर्जा (अर्थात 1 जूल को 1 कूलॉम से भाग देने) के बराबर है। अतः 9 वोल्ट की बैटरी परिपथ में चलाए गए प्रत्येक कूलॉम इलेक्ट्रॉनों के लिए 9 जूल ऊर्जा मुक्त करती है।",
+        "simple": "कूलॉम (coulomb) बिजली नापने की एक मूल इकाई है।\nयह कोर्स की शुरुआत में पढ़ाई जाती है, बाद में कम काम आती है।\nयह विद्युत आवेश (electric charge) का माप है।\nआवेश असंतुलित इलेक्ट्रॉनों की गिनती के अनुपात में होता है।\n1 कूलॉम आवेश = 6,250,000,000,000,000,000 इलेक्ट्रॉन।\nआवेश का प्रतीक Q है। कूलॉम का छोटा रूप C है।\n1 ऐम्प का मतलब: किसी बिंदु से 1 सेकंड में 1 कूलॉम इलेक्ट्रॉन गुज़रें।\nयानी करंट चालक में आवेश बहने की दर (rate) है।\nवोल्टेज हर इकाई आवेश पर मिलने वाली स्थितिज ऊर्जा (potential energy) है।\nऊर्जा की मीट्रिक इकाई जूल (joule) है।\n1 न्यूटन बल से किसी चीज़ को उसी दिशा में 1 मीटर चलाने का काम = 1 जूल।\nब्रिटिश इकाई में यह 1 फुट तक लगे 3/4 पाउंड से थोड़े कम बल के बराबर है।\nआसान भाषा में: 3/4 पाउंड भार को ज़मीन से 1 फुट उठाने में लगभग 1 जूल लगता है।\nया 3/4 पाउंड के बल से किसी चीज़ को 1 फुट खींचने में।\n1 वोल्ट का मतलब: हर 1 कूलॉम आवेश पर 1 जूल ऊर्जा।\nइसलिए 9 वोल्ट की बैटरी हर कूलॉम इलेक्ट्रॉन पर 9 जूल ऊर्जा देती है।"
+      },
+      "example": {
+        "english": "1 coulomb = 6,250,000,000,000,000,000 electrons (symbol Q, unit C)\n1 amp = 1 coulomb passing a point in 1 second\n1 joule = 1 newton of force through 1 meter\n1 volt = 1 joule per 1 coulomb\n9 volt battery → 9 joules for every coulomb of electrons",
+        "original": "1 कूलॉम = 6,250,000,000,000,000,000 इलेक्ट्रॉन (प्रतीक Q, इकाई C)\n1 ऐम्प = किसी बिंदु से 1 सेकंड में 1 कूलॉम का गुज़रना\n1 जूल = 1 न्यूटन बल द्वारा 1 मीटर की गति\n1 वोल्ट = प्रति 1 कूलॉम 1 जूल\n9 वोल्ट बैटरी → प्रत्येक कूलॉम इलेक्ट्रॉनों पर 9 जूल",
+        "simple": "1 कूलॉम = 6,250,000,000,000,000,000 इलेक्ट्रॉन\n1 ऐम्प = 1 सेकंड में 1 कूलॉम\n1 जूल = 1 न्यूटन बल से 1 मीटर चलाना\n1 वोल्ट = हर 1 कूलॉम पर 1 जूल\n9 V बैटरी → हर 1 कूलॉम पर 9 जूल"
+      }
+    },
+    {
+      "id": "s4",
+      "heading": {
+        "english": "Ohm’s Law and worked examples",
+        "original": "ओम का नियम एवं हल किए गए उदाहरण",
+        "simple": "ओम का नियम और सवाल"
+      },
+      "text": {
+        "english": "These units and symbols for electrical quantities will become very important to know as we begin to explore the relationships between them in circuits. The first, and perhaps most important, relationship between current, voltage, and resistance is called Ohm’s Law, discovered by Georg Simon Ohm and published in his 1827 paper, The Galvanic Circuit Investigated Mathematically. Ohm’s principal discovery was that the amount of electric current through a metal conductor in a circuit is directly proportional to the voltage impressed across it, for any given temperature. Ohm expressed his discovery in the form of a simple equation, describing how voltage, current, and resistance interrelate:\n{{f:f1}}\nIn this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R). Using algebra techniques, we can manipulate this equation into two variations, solving for I and for R, respectively:\n{{f:f2}}\n{{f:f3}}\nLet’s see how these equations might work to help us analyze simple circuits:\n(Circuit: Battery on the left, Electric lamp (glowing) on the right, electron flow around the loop)\nIn the above circuit, there is only one source of voltage (the battery, on the left) and only one source of resistance to current (the lamp, on the right). This makes it very easy to apply Ohm’s Law. If we know the values of any two of the three quantities (voltage, current, and resistance) in this circuit, we can use Ohm’s Law to determine the third.\nIn this first example, we will calculate the amount of current (I) in a circuit, given values of voltage (E) and resistance (R):\n(Circuit: Battery E = 12 V; Lamp R = 3 Ω; I = ???)\nWhat is the amount of current (I) in this circuit?\n{{f:f4}}\nIn this second example, we will calculate the amount of resistance (R) in a circuit, given values of voltage (E) and current (I):\n(Circuit: Battery E = 36 V; I = 4 A; Lamp R = ???)\nWhat is the amount of resistance (R) offered by the lamp?\n{{f:f5}}\nIn the last example, we will calculate the amount of voltage supplied by a battery, given values of current (I) and resistance (R):\n(Circuit: Battery E = ???; I = 2 A; Lamp R = 7 Ω)\nWhat is the amount of voltage provided by the battery?\n{{f:f6}}",
+        "original": "जब हम परिपथों में विद्युत राशियों के पारस्परिक संबंधों का अध्ययन आरंभ करेंगे, तब इन इकाइयों और प्रतीकों का ज्ञान अत्यंत महत्त्वपूर्ण हो जाएगा। धारा, वोल्टेज और प्रतिरोध के बीच पहला, और संभवतः सबसे महत्त्वपूर्ण, संबंध ओम का नियम (Ohm’s Law) कहलाता है। इसकी खोज जॉर्ज साइमन ओम ने की थी और इसे उनके 1827 के शोध-पत्र “The Galvanic Circuit Investigated Mathematically” में प्रकाशित किया गया था। ओम की मुख्य खोज यह थी कि किसी दिए गए ताप पर, परिपथ में किसी धात्विक चालक से प्रवाहित विद्युत धारा की मात्रा उसके आर-पार आरोपित वोल्टेज के अनुक्रमानुपाती (directly proportional) होती है। ओम ने अपनी खोज को एक सरल समीकरण के रूप में व्यक्त किया, जो बताता है कि वोल्टेज, धारा और प्रतिरोध परस्पर कैसे संबंधित हैं:\n{{f:f1}}\nइस बीजगणितीय व्यंजक में वोल्टेज (E), धारा (I) और प्रतिरोध (R) के गुणनफल के बराबर है। बीजगणित की विधियों से हम इस समीकरण को क्रमशः I और R के लिए हल करके दो अन्य रूपों में बदल सकते हैं:\n{{f:f2}}\n{{f:f3}}\nआइए देखें कि ये समीकरण सरल परिपथों के विश्लेषण में कैसे सहायक होते हैं:\n(परिपथ: बाईं ओर बैटरी, दाईं ओर विद्युत लैंप (जलता हुआ), लूप में इलेक्ट्रॉन प्रवाह)\nउपर्युक्त परिपथ में वोल्टेज का केवल एक स्रोत (बाईं ओर बैटरी) और धारा के प्रतिरोध का केवल एक स्रोत (दाईं ओर लैंप) है। इससे ओम का नियम लागू करना बहुत सरल हो जाता है। यदि इस परिपथ में तीनों राशियों (वोल्टेज, धारा और प्रतिरोध) में से किन्हीं दो के मान ज्ञात हों, तो ओम के नियम से तीसरी ज्ञात की जा सकती है।\nपहले उदाहरण में, वोल्टेज (E) और प्रतिरोध (R) के मान दिए होने पर हम परिपथ में धारा (I) की गणना करेंगे:\n(परिपथ: बैटरी E = 12 V; लैंप R = 3 Ω; I = ???)\nइस परिपथ में धारा (I) का मान क्या है?\n{{f:f4}}\nदूसरे उदाहरण में, वोल्टेज (E) और धारा (I) के मान दिए होने पर हम परिपथ में प्रतिरोध (R) की गणना करेंगे:\n(परिपथ: बैटरी E = 36 V; I = 4 A; लैंप R = ???)\nलैंप द्वारा प्रस्तुत प्रतिरोध (R) का मान क्या है?\n{{f:f5}}\nअंतिम उदाहरण में, धारा (I) और प्रतिरोध (R) के मान दिए होने पर हम बैटरी द्वारा प्रदत्त वोल्टेज की गणना करेंगे:\n(परिपथ: बैटरी E = ???; I = 2 A; लैंप R = 7 Ω)\nबैटरी द्वारा प्रदान किया गया वोल्टेज कितना है?\n{{f:f6}}",
+        "simple": "करंट, वोल्टेज और प्रतिरोध का सबसे ज़रूरी संबंध ओम का नियम (Ohm’s Law) है।\nइसे जॉर्ज साइमन ओम ने खोजा। यह 1827 में उनके शोध-पत्र में छपा।\nपत्र का नाम था “The Galvanic Circuit Investigated Mathematically”।\nओम ने पाया: तय ताप पर, धातु के चालक में करंट उसके वोल्टेज के सीधे अनुपात (directly proportional) में होता है।\nयानी वोल्टेज बढ़े तो करंट उसी अनुपात में बढ़े।\nओम का समीकरण:\n{{f:f1}}\nमतलब: वोल्टेज (E) = करंट (I) गुणा प्रतिरोध (R)।\nइसी से दो और रूप बनते हैं। करंट निकालने के लिए:\n{{f:f2}}\nप्रतिरोध निकालने के लिए:\n{{f:f3}}\nएक सरल परिपथ लें। बाईं ओर बैटरी है, दाईं ओर जलता हुआ लैंप।\nइसमें वोल्टेज का एक ही स्रोत है: बैटरी।\nप्रतिरोध का भी एक ही स्रोत है: लैंप।\nतीन में से कोई दो राशियाँ पता हों, तो तीसरी ओम के नियम से निकलती है।\nपहला सवाल: बैटरी E = 12 V, लैंप R = 3 Ω। करंट I कितना?\n{{f:f4}}\nदूसरा सवाल: बैटरी E = 36 V, करंट I = 4 A। लैंप का प्रतिरोध R कितना?\n{{f:f5}}\nतीसरा सवाल: करंट I = 2 A, लैंप R = 7 Ω। बैटरी का वोल्टेज E कितना?\n{{f:f6}}"
+      },
+      "example": {
+        "english": "Example 1: E = 12 V, R = 3 Ω, I = ?\n{{f:f4}}\nExample 2: E = 36 V, I = 4 A, R = ?\n{{f:f5}}\nExample 3: I = 2 A, R = 7 Ω, E = ?\n{{f:f6}}",
+        "original": "उदाहरण 1: E = 12 V, R = 3 Ω, I = ?\n{{f:f4}}\nउदाहरण 2: E = 36 V, I = 4 A, R = ?\n{{f:f5}}\nउदाहरण 3: I = 2 A, R = 7 Ω, E = ?\n{{f:f6}}",
+        "simple": "सवाल 1: दिया है E = 12 V, R = 3 Ω। निकालना है I।\n{{f:f4}}\nसवाल 2: दिया है E = 36 V, I = 4 A। निकालना है R।\n{{f:f5}}\nसवाल 3: दिया है I = 2 A, R = 7 Ω। निकालना है E।\n{{f:f6}}"
+      }
+    },
+    {
+      "id": "s5",
+      "heading": {
+        "english": "The Ohm’s Law triangle",
+        "original": "ओम के नियम का त्रिभुज",
+        "simple": "याद रखने का त्रिभुज"
+      },
+      "text": {
+        "english": "Ohm’s Law is a very simple and useful tool for analyzing electric circuits. It is used so often in the study of electricity and electronics that it needs to be committed to memory by the serious student. For those who are not yet comfortable with algebra, there’s a trick to remembering how to solve for any one quantity, given the other two. First, arrange the letters E, I, and R in a triangle like this:\n(Triangle: E at the top; I and R at the bottom)\nIf you know E and I, and wish to determine R, just eliminate R from the picture and see what’s left:\n{{f:f3}}\nIf you know E and R, and wish to determine I, eliminate I and see what’s left:\n{{f:f2}}\nLastly, if you know I and R, and wish to determine E, eliminate E and see what’s left:\n{{f:f1}}\nEventually, you’ll have to be familiar with algebra to seriously study electricity and electronics, but this tip can make your first calculations a little easier to remember. If you are comfortable with algebra, all you need to do is commit {{f:f1}} to memory and derive the other two formulae from that when you need them!\nREVIEW:\n• Voltage measured in volts, symbolized by the letters “E” or “V”.\n• Current measured in amps, symbolized by the letter “I”.\n• Resistance measured in ohms, symbolized by the letter “R”.\n• Ohm’s Law: {{f:f1}} ; {{f:f2}} ; {{f:f3}}",
+        "original": "ओम का नियम विद्युत परिपथों के विश्लेषण का एक अत्यंत सरल और उपयोगी साधन है। विद्युत और इलेक्ट्रॉनिकी के अध्ययन में इसका प्रयोग इतनी बार होता है कि गंभीर विद्यार्थी को इसे कंठस्थ कर लेना चाहिए। जो विद्यार्थी अभी बीजगणित में सहज नहीं हैं, उनके लिए दो राशियाँ ज्ञात होने पर किसी एक राशि को ज्ञात करने का तरीका याद रखने की एक युक्ति है। पहले E, I और R अक्षरों को इस प्रकार एक त्रिभुज में व्यवस्थित कीजिए:\n(त्रिभुज: ऊपर E; नीचे I और R)\nयदि आपको E और I ज्ञात हैं और R ज्ञात करना है, तो चित्र में से R को हटा दीजिए और देखिए क्या शेष बचता है:\n{{f:f3}}\nयदि आपको E और R ज्ञात हैं और I ज्ञात करना है, तो I को हटाइए और देखिए क्या शेष बचता है:\n{{f:f2}}\nअंत में, यदि आपको I और R ज्ञात हैं और E ज्ञात करना है, तो E को हटाइए और देखिए क्या शेष बचता है:\n{{f:f1}}\nअंततः विद्युत और इलेक्ट्रॉनिकी का गंभीर अध्ययन करने के लिए आपको बीजगणित से परिचित होना ही पड़ेगा, किंतु यह युक्ति आपकी आरंभिक गणनाओं को याद रखना कुछ सरल बना सकती है। यदि आप बीजगणित में सहज हैं, तो केवल {{f:f1}} को याद रखिए और आवश्यकता पड़ने पर उसी से शेष दो सूत्र व्युत्पन्न कर लीजिए!\nपुनरावलोकन:\n• वोल्टेज वोल्ट (volts) में मापा जाता है, प्रतीक “E” या “V”।\n• धारा ऐम्प (amps) में मापी जाती है, प्रतीक “I”।\n• प्रतिरोध ओम (ohms) में मापा जाता है, प्रतीक “R”।\n• ओम का नियम: {{f:f1}} ; {{f:f2}} ; {{f:f3}}",
+        "simple": "ओम का नियम परिपथ समझने का बहुत आसान और काम का औज़ार है।\nबिजली की पढ़ाई में यह बार-बार आता है। इसे याद कर लेना चाहिए।\nअगर बीजगणित (algebra) कठिन लगे, तो एक आसान तरीका है।\nE, I और R को एक त्रिभुज में लिखें। ऊपर E, नीचे I और R।\nजो राशि निकालनी है, उसे उँगली से ढक दें। जो बचे, वही सूत्र है।\nE और I पता हैं, R निकालना है? R ढकें। E के नीचे I बचता है:\n{{f:f3}}\nE और R पता हैं, I निकालना है? I ढकें। E के नीचे R बचता है:\n{{f:f2}}\nI और R पता हैं, E निकालना है? E ढकें। I और R साथ-साथ बचते हैं, यानी गुणा:\n{{f:f1}}\nआगे चलकर बीजगणित सीखना ज़रूरी होगा। पर शुरू में यह तरीका मदद करेगा।\nबीजगणित आती है, तो बस {{f:f1}} याद रखें। बाकी दो सूत्र उसी से बना लें।\nदोहराएँ:\n• वोल्टेज की इकाई वोल्ट (volt), प्रतीक E या V।\n• करंट की इकाई ऐम्प (amp), प्रतीक I।\n• प्रतिरोध की इकाई ओम (ohm), प्रतीक R।\n• ओम का नियम: {{f:f1}} ; {{f:f2}} ; {{f:f3}}"
+      },
+      "example": {
+        "english": "Triangle: E on top, I and R at the bottom.\nCover R → {{f:f3}}\nCover I → {{f:f2}}\nCover E → {{f:f1}}",
+        "original": "त्रिभुज: ऊपर E, नीचे I और R।\nR हटाएँ → {{f:f3}}\nI हटाएँ → {{f:f2}}\nE हटाएँ → {{f:f1}}",
+        "simple": "त्रिभुज: ऊपर E, नीचे I और R।\nR ढको → {{f:f3}}\nI ढको → {{f:f2}}\nE ढको → {{f:f1}}"
+      }
+    },
+    {
+      "id": "s6",
+      "heading": {
+        "english": "An analogy for Ohm’s Law",
+        "original": "ओम के नियम की एक उपमा",
+        "simple": "पानी और पाइप से समझें"
+      },
+      "text": {
+        "english": "Ohm’s Law also makes intuitive sense if you apply it to the water-and-pipe analogy. If we have a water pump that exerts pressure (voltage) to push water around a “circuit” (current) through a restriction (resistance), we can model how the three variables interrelate. If the resistance to water flow stays the same and the pump pressure increases, the flow rate must also increase.\nPressure = increase; Flow rate = increase; Resistance = same\nVoltage = increase; Current = increase; Resistance = same\n{{f:f1}} (E up, I up)\nIf the pressure stays the same and the resistance increases (making it more difficult for the water to flow), then the flow rate must decrease:\nPressure = same; Flow rate = decrease; Resistance = increase\nVoltage = same; Current = decrease; Resistance = increase\n{{f:f1}} (I down, R up)\nIf the flow rate were to stay the same while the resistance to flow decreased, the required pressure from the pump would necessarily decrease:\nPressure = decrease; Flow rate = same; Resistance = decrease\nVoltage = decrease; Current = same; Resistance = decrease\n{{f:f1}} (E down, R down)\nAs odd as it may seem, the actual mathematical relationship between pressure, flow, and resistance is actually more complex for fluids like water than it is for electrons. If you pursue further studies in physics, you will discover this for yourself. Thankfully for the electronics student, the mathematics of Ohm’s Law is very straightforward and simple.\nREVIEW:\n• With resistance steady, current follows voltage (an increase in voltage means an increase in current, and vice versa).\n• With voltage steady, changes in current and resistance are opposite (an increase in current means a decrease in resistance, and vice versa).\n• With current steady, voltage follows resistance (an increase in resistance means an increase in voltage).",
+        "original": "यदि ओम के नियम को पानी और पाइप की उपमा (analogy) पर लागू करें, तो यह सहज रूप से समझ में आता है। मान लीजिए एक जल पंप है जो दाब (pressure) (वोल्टेज) लगाकर पानी को एक अवरोध (restriction) (प्रतिरोध) से होकर “परिपथ” में धकेलता है (धारा)। इससे हम समझ सकते हैं कि तीनों चर परस्पर कैसे संबंधित हैं। यदि जल प्रवाह का प्रतिरोध समान रहे और पंप का दाब बढ़े, तो प्रवाह दर भी अवश्य बढ़ेगी।\nदाब = वृद्धि; प्रवाह दर = वृद्धि; प्रतिरोध = समान\nवोल्टेज = वृद्धि; धारा = वृद्धि; प्रतिरोध = समान\n{{f:f1}} (E बढ़ता है, I बढ़ता है)\nयदि दाब समान रहे और प्रतिरोध बढ़ जाए (जिससे पानी का प्रवाह कठिन हो जाए), तो प्रवाह दर अवश्य घटेगी:\nदाब = समान; प्रवाह दर = कमी; प्रतिरोध = वृद्धि\nवोल्टेज = समान; धारा = कमी; प्रतिरोध = वृद्धि\n{{f:f1}} (I घटता है, R बढ़ता है)\nयदि प्रवाह दर समान रहे जबकि प्रवाह का प्रतिरोध घट जाए, तो पंप से आवश्यक दाब भी अनिवार्यतः घटेगा:\nदाब = कमी; प्रवाह दर = समान; प्रतिरोध = कमी\nवोल्टेज = कमी; धारा = समान; प्रतिरोध = कमी\n{{f:f1}} (E घटता है, R घटता है)\nयह विचित्र लग सकता है, किंतु पानी जैसे तरलों के लिए दाब, प्रवाह और प्रतिरोध का वास्तविक गणितीय संबंध इलेक्ट्रॉनों की तुलना में अधिक जटिल है। भौतिकी का आगे अध्ययन करने पर आप यह स्वयं जान लेंगे। सौभाग्य से इलेक्ट्रॉनिकी के विद्यार्थी के लिए ओम के नियम का गणित अत्यंत सीधा और सरल है।\nपुनरावलोकन:\n• प्रतिरोध स्थिर रहने पर धारा वोल्टेज का अनुसरण करती है (वोल्टेज बढ़ने का अर्थ है धारा बढ़ना, और इसका विलोम भी)।\n• वोल्टेज स्थिर रहने पर धारा और प्रतिरोध में परिवर्तन विपरीत होते हैं (धारा बढ़ने का अर्थ है प्रतिरोध घटना, और इसका विलोम भी)।\n• धारा स्थिर रहने पर वोल्टेज प्रतिरोध का अनुसरण करता है (प्रतिरोध बढ़ने का अर्थ है वोल्टेज बढ़ना)।",
+        "simple": "ओम का नियम पानी और पाइप से आसानी से समझ आता है।\nपानी का पंप दबाव (pressure) लगाता है। यह वोल्टेज जैसा है।\nपाइप में पानी का बहाव करंट (current) जैसा है।\nपाइप की रुकावट (restriction) प्रतिरोध (resistance) जैसी है।\nहालत 1: रुकावट वही रहे, पंप का दबाव बढ़े। तो बहाव भी बढ़ेगा।\nदबाव = बढ़ा; बहाव = बढ़ा; रुकावट = वही\nवोल्टेज = बढ़ा; करंट = बढ़ा; प्रतिरोध = वही\n{{f:f1}} में E और I दोनों ऊपर जाते हैं।\nहालत 2: दबाव वही रहे, रुकावट बढ़े। पानी को बहने में मुश्किल होगी। बहाव घटेगा।\nदबाव = वही; बहाव = घटा; रुकावट = बढ़ी\nवोल्टेज = वही; करंट = घटा; प्रतिरोध = बढ़ा\n{{f:f1}} में I नीचे, R ऊपर जाता है।\nहालत 3: बहाव वही रखना है, पर रुकावट घट गई। तो पंप का दबाव भी कम चाहिए।\nदबाव = घटा; बहाव = वही; रुकावट = घटी\nवोल्टेज = घटा; करंट = वही; प्रतिरोध = घटा\n{{f:f1}} में E और R दोनों नीचे जाते हैं।\nअजीब लगेगा, पर पानी का असली गणित इलेक्ट्रॉनों से ज़्यादा कठिन है।\nभौतिकी आगे पढ़ेंगे तो यह खुद समझेंगे।\nअच्छी बात: ओम के नियम का गणित बहुत सीधा और आसान है।\nदोहराएँ:\n• प्रतिरोध स्थिर हो, तो करंट वोल्टेज के साथ चलता है। वोल्टेज बढ़े तो करंट बढ़े, घटे तो घटे।\n• वोल्टेज स्थिर हो, तो करंट और प्रतिरोध उलटे चलते हैं। करंट बढ़ा मतलब प्रतिरोध घटा, और उलटा भी।\n• करंट स्थिर हो, तो वोल्टेज प्रतिरोध के साथ चलता है। प्रतिरोध बढ़े तो वोल्टेज बढ़े।"
+      },
+      "example": {
+        "english": "R same: E increases → I increases\nE same: R increases → I decreases\nI same: R decreases → E decreases",
+        "original": "R समान: E बढ़े → I बढ़े\nE समान: R बढ़े → I घटे\nI समान: R घटे → E घटे",
+        "simple": "R वही: E बढ़ा → I बढ़ा\nE वही: R बढ़ा → I घटा\nI वही: R घटा → E घटा"
+      }
+    },
+    {
+      "id": "s7",
+      "heading": {
+        "english": "Power in electric circuits",
+        "original": "विद्युत परिपथों में शक्ति",
+        "simple": "परिपथ में शक्ति (power)"
+      },
+      "text": {
+        "english": "In addition to voltage and current, there is another measure of free electron activity in a circuit: power. First, we need to understand just what power is before we analyze it in any circuits.\nPower is a measure of how much work can be performed in a given amount of time. Work is generally defined in terms of the lifting of a weight against the pull of gravity. The heavier the weight and/or the higher it is lifted, the more work has been done. Power is a measure of how rapidly a standard amount of work is done.\nFor American automobiles, engine power is rated in a unit called “horsepower,” invented initially as a way for steam engine manufacturers to quantify the working ability of their machines in terms of the most common power source of their day: horses. One horsepower is defined in British units as 550 ft-lbs of work per second of time. The power of a car’s engine won’t indicate how tall of a hill it can climb or how much weight it can tow, but it will indicate how fast it can climb a specific hill or tow a specific weight.\nThe power of a mechanical engine is a function of both the engine’s speed and its torque provided at the output shaft. Speed of an engine’s output shaft is measured in revolutions per minute, or RPM. Torque is the amount of twisting force produced by the engine, and it is usually measured in pound-feet, or lb-ft (not to be confused with foot-pounds or ft-lbs, which is the unit for work). Neither speed nor torque alone is a measure of an engine’s power.\nA 100 horsepower diesel tractor engine will turn relatively slowly, but provide great amounts of torque. A 100 horsepower motorcycle engine will turn very fast, but provide relatively little torque. Both will produce 100 horsepower, but at different speeds and different torques. The equation for shaft horsepower is simple:\n{{f:f7}}\nWhere, S = shaft speed in r.p.m.; T = shaft torque in lb-ft.\nNotice how there are only two variable terms on the right-hand side of the equation, S and T. All the other terms on that side are constant: 2, pi, and 33,000 are all constants (they do not change in value). The horsepower varies only with changes in speed and torque, nothing else. We can re-write the equation to show this relationship:\n{{f:f8}}\n(The symbol ∝ means “proportional to”.)\nBecause the unit of the “horsepower” doesn’t coincide exactly with speed in revolutions per minute multiplied by torque in pound-feet, we can’t say that horsepower equals ST. However, they are proportional to one another. As the mathematical product of ST changes, the value for horsepower will change by the same proportion.\nIn electric circuits, power is a function of both voltage and current. Not surprisingly, this relationship bears striking resemblance to the “proportional” horsepower formula above:\n{{f:f9}}\nIn this case, however, power (P) is exactly equal to current (I) multiplied by voltage (E), rather than merely being proportional to IE. When using this formula, the unit of measurement for power is the watt, abbreviated with the letter “W.”\nIt must be understood that neither voltage nor current by themselves constitute power. Rather, power is the combination of both voltage and current in a circuit. Remember that voltage is the specific work (or potential energy) per unit charge, while current is the rate at which electric charges move through a conductor. Voltage (specific work) is analogous to the work done in lifting a weight against the pull of gravity. Current (rate) is analogous to the speed at which that weight is lifted. Together as a product (multiplication), voltage (work) and current (rate) constitute power.\nJust as in the case of the diesel tractor engine and the motorcycle engine, a circuit with high voltage and low current may be dissipating the same amount of power as a circuit with low voltage and high current. Neither the amount of voltage alone nor the amount of current alone indicates the amount of power in an electric circuit.\nIn an open circuit, where voltage is present between the terminals of the source and there is zero current, there is zero power dissipated, no matter how great that voltage may be. Since {{f:f9}} and I=0 and anything multiplied by zero is zero, the power dissipated in any open circuit must be zero. Likewise, if we were to have a short circuit constructed of a loop of superconducting wire (absolutely zero resistance), we could have a condition of current in the loop with zero voltage, and likewise no power would be dissipated. Since {{f:f9}} and E=0 and anything multiplied by zero is zero, the power dissipated in a superconducting loop must be zero. (We’ll be exploring the topic of superconductivity in a later chapter).\nWhether we measure power in the unit of “horsepower” or the unit of “watt,” we’re still talking about the same thing: how much work can be done in a given amount of time. The two units are not numerically equal, but they express the same kind of thing. In fact, European automobile manufacturers typically advertise their engine power in terms of kilowatts (kW), or thousands of watts, instead of horsepower! These two units of power are related to each other by a simple conversion formula:\n{{f:f10}}\nSo, our 100 horsepower diesel and motorcycle engines could also be rated as “74570 watt” engines, or more properly, as “74.57 kilowatt” engines. In European engineering specifications, this rating would be the norm rather than the exception.\nREVIEW:\n• Power is the measure of how much work can be done in a given amount of time.\n• Mechanical power is commonly measured (in America) in “horsepower.”\n• Electrical power is almost always measured in “watts,” and it can be calculated by the formula {{f:f9}}.\n• Electrical power is a product of both voltage and current, not either one separately.\n• Horsepower and watts are merely two different units for describing the same kind of physical measurement, with 1 horsepower equaling 745.7 watts.",
+        "original": "वोल्टेज और धारा के अतिरिक्त परिपथ में मुक्त इलेक्ट्रॉनों की सक्रियता की एक और माप है: शक्ति (power)। किसी परिपथ में इसका विश्लेषण करने से पहले हमें समझना होगा कि शक्ति वास्तव में क्या है।\nशक्ति इस बात की माप है कि दिए गए समय में कितना कार्य (work) किया जा सकता है। कार्य को सामान्यतः गुरुत्व के खिंचाव के विरुद्ध किसी भार को उठाने के रूप में परिभाषित किया जाता है। भार जितना भारी हो और/या जितना ऊँचा उठाया जाए, उतना ही अधिक कार्य होता है। शक्ति इस बात की माप है कि एक मानक मात्रा का कार्य कितनी शीघ्रता से किया जाता है।\nअमेरिकी वाहनों में इंजन की शक्ति “हॉर्सपावर” (horsepower) नामक इकाई में आँकी जाती है। इसका आविष्कार आरंभ में भाप इंजन निर्माताओं ने अपनी मशीनों की कार्यक्षमता को उस समय के सबसे सामान्य शक्ति-स्रोत, घोड़ों, के रूप में व्यक्त करने के लिए किया था। ब्रिटिश इकाइयों में एक हॉर्सपावर प्रति सेकंड 550 ft-lbs कार्य के रूप में परिभाषित है। कार के इंजन की शक्ति यह नहीं बताती कि वह कितनी ऊँची पहाड़ी चढ़ सकती है या कितना भार खींच सकती है, बल्कि यह बताती है कि वह किसी विशेष पहाड़ी को कितनी तेज़ी से चढ़ सकती है या किसी विशेष भार को कितनी तेज़ी से खींच सकती है।\nयांत्रिक इंजन की शक्ति, इंजन की गति (speed) और आउटपुट शाफ्ट पर दिए गए बल-आघूर्ण (torque), दोनों का फलन है। इंजन के आउटपुट शाफ्ट की गति चक्कर प्रति मिनट (RPM) में मापी जाती है। बल-आघूर्ण इंजन द्वारा उत्पन्न ऐंठने वाले बल की मात्रा है, जिसे प्रायः पाउंड-फुट (lb-ft) में मापा जाता है (इसे फुट-पाउंड या ft-lbs से भ्रमित न करें, जो कार्य की इकाई है)। न अकेली गति और न अकेला बल-आघूर्ण इंजन की शक्ति की माप है।\n100 हॉर्सपावर का डीज़ल ट्रैक्टर इंजन अपेक्षाकृत धीमे घूमेगा, पर अधिक बल-आघूर्ण देगा। 100 हॉर्सपावर का मोटरसाइकिल इंजन बहुत तेज़ घूमेगा, पर अपेक्षाकृत कम बल-आघूर्ण देगा। दोनों 100 हॉर्सपावर उत्पन्न करेंगे, पर भिन्न गतियों और भिन्न बल-आघूर्णों पर। शाफ्ट हॉर्सपावर का समीकरण सरल है:\n{{f:f7}}\nजहाँ, S = r.p.m. में शाफ्ट की गति; T = lb-ft में शाफ्ट का बल-आघूर्ण।\nध्यान दीजिए कि समीकरण के दाएँ पक्ष में केवल दो चर पद हैं, S और T। उस पक्ष के शेष सभी पद स्थिरांक हैं: 2, पाई और 33,000 सभी स्थिरांक हैं (इनका मान नहीं बदलता)। हॉर्सपावर केवल गति और बल-आघूर्ण के परिवर्तन से बदलता है, किसी अन्य से नहीं। इस संबंध को दिखाने के लिए समीकरण को पुनः लिख सकते हैं:\n{{f:f8}}\n(चिह्न ∝ का अर्थ है “के समानुपाती”।)\nचूँकि “हॉर्सपावर” की इकाई, चक्कर प्रति मिनट में गति और पाउंड-फुट में बल-आघूर्ण के गुणनफल से ठीक-ठीक मेल नहीं खाती, इसलिए हम नहीं कह सकते कि हॉर्सपावर ST के बराबर है। तथापि वे एक-दूसरे के समानुपाती हैं। ST का गणितीय गुणनफल जिस अनुपात में बदलेगा, हॉर्सपावर का मान भी उसी अनुपात में बदलेगा।\nविद्युत परिपथों में शक्ति, वोल्टेज और धारा दोनों का फलन है। स्वाभाविक है कि यह संबंध ऊपर के “समानुपाती” हॉर्सपावर सूत्र से बहुत मिलता-जुलता है:\n{{f:f9}}\nकिंतु इस स्थिति में शक्ति (P) केवल IE के समानुपाती नहीं, बल्कि धारा (I) और वोल्टेज (E) के गुणनफल के ठीक बराबर है। इस सूत्र का प्रयोग करते समय शक्ति की मापन इकाई वाट (watt) है, जिसे अक्षर “W” से संक्षिप्त किया जाता है।\nयह समझना आवश्यक है कि न अकेला वोल्टेज और न अकेली धारा शक्ति बनाती है। शक्ति परिपथ में वोल्टेज और धारा दोनों का संयोजन है। स्मरण रखें कि वोल्टेज प्रति इकाई आवेश विशिष्ट कार्य (या स्थितिज ऊर्जा) है, जबकि धारा वह दर है जिससे विद्युत आवेश चालक में गति करते हैं। वोल्टेज (विशिष्ट कार्य) गुरुत्व के विरुद्ध भार उठाने में किए गए कार्य के समरूप है। धारा (दर) उस भार को उठाने की गति के समरूप है। गुणनफल (गुणा) के रूप में वोल्टेज (कार्य) और धारा (दर) मिलकर शक्ति बनाते हैं।\nजैसे डीज़ल ट्रैक्टर इंजन और मोटरसाइकिल इंजन के उदाहरण में, उच्च वोल्टेज और निम्न धारा वाला परिपथ उतनी ही शक्ति का क्षय कर सकता है जितना निम्न वोल्टेज और उच्च धारा वाला परिपथ। न तो केवल वोल्टेज की मात्रा और न केवल धारा की मात्रा विद्युत परिपथ में शक्ति की मात्रा बताती है।\nखुले परिपथ (open circuit) में, जहाँ स्रोत के टर्मिनलों के बीच वोल्टेज उपस्थित है और धारा शून्य है, वहाँ शक्ति का क्षय शून्य होता है, चाहे वोल्टेज कितना भी अधिक हो। चूँकि {{f:f9}} और I=0, तथा शून्य से गुणा किया गया कोई भी मान शून्य होता है, इसलिए किसी भी खुले परिपथ में क्षयित शक्ति शून्य होनी चाहिए। इसी प्रकार, यदि अतिचालक (superconducting) तार के लूप (बिलकुल शून्य प्रतिरोध) से बना लघु परिपथ (short circuit) हो, तो लूप में शून्य वोल्टेज के साथ धारा की स्थिति हो सकती है, और इसी प्रकार कोई शक्ति क्षयित नहीं होगी। चूँकि {{f:f9}} और E=0, तथा शून्य से गुणा किया गया कोई भी मान शून्य होता है, इसलिए अतिचालक लूप में क्षयित शक्ति शून्य होनी चाहिए। (अतिचालकता का विषय आगे के अध्याय में पढ़ा जाएगा।)\nचाहे हम शक्ति को “हॉर्सपावर” में मापें या “वाट” में, हम एक ही बात कह रहे हैं: दिए गए समय में कितना कार्य किया जा सकता है। दोनों इकाइयाँ संख्यात्मक रूप से बराबर नहीं हैं, पर एक ही प्रकार की राशि व्यक्त करती हैं। वास्तव में यूरोपीय वाहन निर्माता अपने इंजन की शक्ति प्रायः हॉर्सपावर के स्थान पर किलोवाट (kW), अर्थात हज़ारों वाट, में विज्ञापित करते हैं! शक्ति की ये दोनों इकाइयाँ एक सरल रूपांतरण सूत्र से संबंधित हैं:\n{{f:f10}}\nअतः हमारे 100 हॉर्सपावर के डीज़ल और मोटरसाइकिल इंजनों को “74570 वाट” इंजन, या अधिक उचित रूप से “74.57 किलोवाट” इंजन भी कहा जा सकता है। यूरोपीय इंजीनियरिंग विनिर्देशों में यही रेटिंग सामान्य नियम है, अपवाद नहीं।\nपुनरावलोकन:\n• शक्ति इस बात की माप है कि दिए गए समय में कितना कार्य किया जा सकता है।\n• यांत्रिक शक्ति (अमेरिका में) सामान्यतः “हॉर्सपावर” में मापी जाती है।\n• विद्युत शक्ति लगभग सदैव “वाट” में मापी जाती है, और इसकी गणना सूत्र {{f:f9}} से की जा सकती है।\n• विद्युत शक्ति वोल्टेज और धारा दोनों का गुणनफल है, किसी एक का अलग से नहीं।\n• हॉर्सपावर और वाट एक ही प्रकार की भौतिक माप को व्यक्त करने की केवल दो भिन्न इकाइयाँ हैं; 1 हॉर्सपावर 745.7 वाट के बराबर है।",
+        "simple": "वोल्टेज और करंट के अलावा एक और माप है: शक्ति (power)।\nशक्ति बताती है कि तय समय में कितना काम (work) हो सकता है।\nकाम को आम तौर पर भार ऊपर उठाने से समझते हैं।\nभार जितना भारी हो, या जितना ऊँचा उठे, उतना ज़्यादा काम।\nशक्ति बताती है कि काम कितनी जल्दी होता है।\nअमेरिकी गाड़ियों में इंजन की शक्ति हॉर्सपावर (horsepower) में बताते हैं।\nयह इकाई भाप इंजन बनाने वालों ने बनाई थी। उस समय काम के लिए घोड़े सबसे आम थे।\n1 हॉर्सपावर = हर सेकंड 550 ft-lbs काम (ब्रिटिश इकाई में)।\nइंजन की शक्ति यह नहीं बताती कि गाड़ी कितनी ऊँची पहाड़ी चढ़ेगी।\nयह बताती है कि कोई पहाड़ी कितनी जल्दी चढ़ेगी, या भार कितनी जल्दी खींचेगी।\nइंजन की शक्ति दो चीज़ों पर टिकी है: शाफ्ट की गति (speed) और बल-आघूर्ण (torque)।\nगति RPM यानी चक्कर प्रति मिनट में नापते हैं।\nटॉर्क घुमाने वाला बल है। इसकी इकाई lb-ft (पाउंड-फुट) है।\nइसे ft-lbs (फुट-पाउंड) से न मिलाएँ। ft-lbs काम की इकाई है।\nअकेली गति या अकेला टॉर्क शक्ति नहीं बताता।\n100 हॉर्सपावर का डीज़ल ट्रैक्टर इंजन धीरे घूमता है, पर टॉर्क बहुत देता है।\n100 हॉर्सपावर का मोटरसाइकिल इंजन बहुत तेज़ घूमता है, पर टॉर्क कम देता है।\nदोनों 100 हॉर्सपावर देते हैं, पर अलग गति और अलग टॉर्क पर।\nशाफ्ट हॉर्सपावर का सूत्र:\n{{f:f7}}\nयहाँ S = शाफ्ट की गति (r.p.m. में)। T = शाफ्ट का टॉर्क (lb-ft में)।\nदाईं ओर सिर्फ़ S और T बदलते हैं।\n2, पाई (π) और 33,000 स्थिरांक (constant) हैं। इनका मान नहीं बदलता।\nइसलिए हॉर्सपावर सिर्फ़ गति और टॉर्क से बदलता है:\n{{f:f8}}\nचिह्न ∝ का मतलब है “के समानुपाती” (proportional to)।\nइकाइयाँ ठीक मेल नहीं खातीं, इसलिए हॉर्सपावर को ST के बराबर नहीं कह सकते।\nपर ST जिस अनुपात में बदले, हॉर्सपावर भी उसी अनुपात में बदलता है।\nबिजली के परिपथ में शक्ति वोल्टेज और करंट दोनों पर टिकी है:\n{{f:f9}}\nयहाँ शक्ति (P) सच में करंट (I) गुणा वोल्टेज (E) के बराबर है। सिर्फ़ समानुपाती नहीं।\nइसकी इकाई वाट (watt) है, अक्षर W।\nअकेला वोल्टेज या अकेला करंट शक्ति नहीं है। शक्ति दोनों का गुणा है।\nवोल्टेज = हर इकाई आवेश पर काम। यह भार उठाने के काम जैसा है।\nकरंट = आवेश बहने की दर। यह भार उठाने की रफ़्तार जैसा है।\nकाम और रफ़्तार का गुणा ही शक्ति है।\nट्रैक्टर और मोटरसाइकिल की तरह परिपथ भी होते हैं।\nज़्यादा वोल्टेज और कम करंट वाला परिपथ, कम वोल्टेज और ज़्यादा करंट वाले जितनी शक्ति खर्च कर सकता है।\nखुला परिपथ (open circuit): स्रोत के सिरों पर वोल्टेज है, पर करंट शून्य है।\nतब शक्ति शून्य होती है, चाहे वोल्टेज कितना भी बड़ा हो।\nकारण: {{f:f9}} में I=0। शून्य से गुणा हमेशा शून्य।\nअतिचालक (superconducting) तार का लूप सोचें। इसका प्रतिरोध बिलकुल शून्य है। यह शॉर्ट सर्किट (short circuit) है।\nइसमें करंट बह सकता है, पर वोल्टेज शून्य होता है।\nकारण: {{f:f9}} में E=0। इसलिए शक्ति भी शून्य।\nअतिचालकता (superconductivity) आगे के अध्याय में पढ़ेंगे।\nहॉर्सपावर हो या वाट, दोनों एक ही चीज़ नापते हैं: तय समय में कितना काम।\nदोनों के अंक बराबर नहीं होते, पर चीज़ एक ही है।\nयूरोप की कार कंपनियाँ शक्ति किलोवाट (kW) में बताती हैं। किलोवाट यानी हज़ार वाट।\nदोनों का संबंध:\n{{f:f10}}\nइसलिए 100 हॉर्सपावर के इंजन = 74570 वाट = 74.57 किलोवाट।\nयूरोप के इंजीनियरिंग विवरण में यही आम तरीका है।\nदोहराएँ:\n• शक्ति = तय समय में कितना काम हो सकता है।\n• मशीनी शक्ति अमेरिका में हॉर्सपावर में नापते हैं।\n• बिजली की शक्ति लगभग हमेशा वाट में नापते हैं। सूत्र: {{f:f9}}।\n• बिजली की शक्ति वोल्टेज और करंट दोनों का गुणा है, किसी एक का नहीं।\n• हॉर्सपावर और वाट एक ही माप की दो इकाइयाँ हैं। 1 हॉर्सपावर = 745.7 वाट।"
+      },
+      "example": {
+        "english": "{{f:f7}} (S in r.p.m., T in lb-ft)\n{{f:f9}} (P in watts)\n{{f:f10}}\n100 horsepower = 100 × 745.7 W = 74570 W = 74.57 kW\nOpen circuit: I = 0 → P = 0; superconducting loop: E = 0 → P = 0",
+        "original": "{{f:f7}} (S r.p.m. में, T lb-ft में)\n{{f:f9}} (P वाट में)\n{{f:f10}}\n100 हॉर्सपावर = 100 × 745.7 W = 74570 W = 74.57 kW\nखुला परिपथ: I = 0 → P = 0; अतिचालक लूप: E = 0 → P = 0",
+        "simple": "{{f:f7}} (S: r.p.m. में, T: lb-ft में)\n{{f:f9}} (P: वाट में)\n{{f:f10}}\n100 हॉर्सपावर = 100 × 745.7 W = 74570 W = 74.57 kW\nखुला परिपथ: I = 0, इसलिए P = 0\nअतिचालक लूप: E = 0, इसलिए P = 0"
+      }
+    },
+    {
+      "id": "s8",
+      "heading": {
+        "english": "Calculating electric power",
+        "original": "विद्युत शक्ति की गणना",
+        "simple": "शक्ति कैसे निकालें"
+      },
+      "text": {
+        "english": "We’ve seen the formula for determining the power in an electric circuit: by multiplying the voltage in “volts” by the current in “amps” we arrive at an answer in “watts.” Let’s apply this to a circuit example:\n(Circuit: Battery E = 18 V; Lamp R = 3 Ω; I = ???)\nIn the above circuit, we know we have a battery voltage of 18 volts and a lamp resistance of 3 Ω. Using Ohm’s Law to determine current, we get:\n{{f:f11}}\nNow that we know the current, we can take that value and multiply it by the voltage to determine power:\n{{f:f12}}\nAnswer: the lamp is dissipating (releasing) 108 watts of power, most likely in the form of both light and heat.\nLet’s try taking that same circuit and increasing the battery voltage to see what happens. Intuition should tell us that the circuit current will increase as the voltage increases and the lamp resistance stays the same. Likewise, the power will increase as well:\n(Circuit: Battery E = 36 V; Lamp R = 3 Ω; I = ???)\nNow, the battery voltage is 36 volts instead of 18 volts. The lamp is still providing 3 Ω of electrical resistance to the flow of electrons. The current is now:\n{{f:f13}}\nThis stands to reason: if {{f:f2}}, and we double E while R stays the same, the current should double. Indeed, it has: we now have 12 amps of current instead of 6. Now, what about power?\n{{f:f14}}\nNotice that the power has increased just as we might have suspected, but it increased quite a bit more than the current. Why is this? Because power is a function of voltage multiplied by current, and both voltage and current doubled from their previous values, the power will increase by a factor of 2 x 2, or 4. You can check this by dividing 432 watts by 108 watts and seeing that the ratio between them is indeed 4.\nUsing algebra again to manipulate the formulae, we can take our original power formula and modify it for applications where we don’t know both voltage and current:\nIf we only know voltage (E) and resistance (R):\nIf, {{f:f2}} and {{f:f9}}\nThen, {{f:f15}} or {{f:f16}}\nIf we only know current (I) and resistance (R):\nIf, {{f:f1}} and {{f:f9}}\nThen, {{f:f17}} or {{f:f18}}\nA historical note: it was James Prescott Joule, not Georg Simon Ohm, who first discovered the mathematical relationship between power dissipation and current through a resistance. This discovery, published in 1841, followed the form of the last equation ({{f:f18}}), and is properly known as Joule’s Law. However, these power equations are so commonly associated with the Ohm’s Law equations relating voltage, current, and resistance ({{f:f1}} ; {{f:f2}} ; and {{f:f3}}) that they are frequently credited to Ohm.\nPower equations: {{f:f9}} ; {{f:f16}} ; {{f:f18}}\nREVIEW:\n• Power measured in watts, symbolized by the letter “W”.\n• Joule’s Law: {{f:f18}} ; {{f:f9}} ; {{f:f16}}",
+        "original": "हम विद्युत परिपथ में शक्ति ज्ञात करने का सूत्र देख चुके हैं: “वोल्ट” में वोल्टेज को “ऐम्प” में धारा से गुणा करने पर उत्तर “वाट” में प्राप्त होता है। आइए इसे एक परिपथ उदाहरण पर लागू करें:\n(परिपथ: बैटरी E = 18 V; लैंप R = 3 Ω; I = ???)\nउपर्युक्त परिपथ में हमें ज्ञात है कि बैटरी का वोल्टेज 18 वोल्ट और लैंप का प्रतिरोध 3 Ω है। ओम के नियम से धारा ज्ञात करने पर:\n{{f:f11}}\nअब धारा ज्ञात होने पर हम उस मान को वोल्टेज से गुणा करके शक्ति ज्ञात कर सकते हैं:\n{{f:f12}}\nउत्तर: लैंप 108 वाट शक्ति का क्षय (मुक्त) कर रहा है, संभवतः प्रकाश और ऊष्मा दोनों के रूप में।\nआइए उसी परिपथ में बैटरी का वोल्टेज बढ़ाकर देखें कि क्या होता है। सहज बुद्धि बताती है कि वोल्टेज बढ़ने और लैंप का प्रतिरोध समान रहने पर परिपथ की धारा बढ़ेगी। इसी प्रकार शक्ति भी बढ़ेगी:\n(परिपथ: बैटरी E = 36 V; लैंप R = 3 Ω; I = ???)\nअब बैटरी का वोल्टेज 18 वोल्ट के स्थान पर 36 वोल्ट है। लैंप अब भी इलेक्ट्रॉन प्रवाह को 3 Ω का विद्युत प्रतिरोध दे रहा है। अब धारा है:\n{{f:f13}}\nयह तर्कसंगत है: यदि {{f:f2}}, और R को समान रखते हुए E को दुगुना करें, तो धारा भी दुगुनी होनी चाहिए। वास्तव में ऐसा ही हुआ: अब 6 के स्थान पर 12 ऐम्प धारा है। अब शक्ति का क्या?\n{{f:f14}}\nध्यान दीजिए कि शक्ति हमारे अनुमान के अनुसार बढ़ी है, पर धारा की तुलना में कहीं अधिक बढ़ी है। ऐसा क्यों? क्योंकि शक्ति वोल्टेज और धारा के गुणनफल का फलन है, और वोल्टेज तथा धारा दोनों अपने पूर्व मानों से दुगुने हो गए हैं, अतः शक्ति 2 x 2, अर्थात 4 गुना बढ़ेगी। आप 432 वाट को 108 वाट से भाग देकर जाँच सकते हैं कि इनका अनुपात वास्तव में 4 है।\nबीजगणित द्वारा सूत्रों में पुनः परिवर्तन करके हम मूल शक्ति सूत्र को उन स्थितियों के लिए बदल सकते हैं जहाँ वोल्टेज और धारा दोनों ज्ञात न हों:\nयदि केवल वोल्टेज (E) और प्रतिरोध (R) ज्ञात हों:\nयदि {{f:f2}} और {{f:f9}}\nतो {{f:f15}} अथवा {{f:f16}}\nयदि केवल धारा (I) और प्रतिरोध (R) ज्ञात हों:\nयदि {{f:f1}} और {{f:f9}}\nतो {{f:f17}} अथवा {{f:f18}}\nएक ऐतिहासिक टिप्पणी: शक्ति क्षय और प्रतिरोध से प्रवाहित धारा के बीच गणितीय संबंध सबसे पहले जॉर्ज साइमन ओम ने नहीं, बल्कि जेम्स प्रेस्कॉट जूल ने खोजा था। 1841 में प्रकाशित यह खोज अंतिम समीकरण ({{f:f18}}) के रूप में थी, और इसे उचित रूप से जूल का नियम (Joule’s Law) कहा जाता है। तथापि ये शक्ति समीकरण वोल्टेज, धारा और प्रतिरोध को जोड़ने वाले ओम के नियम के समीकरणों ({{f:f1}} ; {{f:f2}} ; तथा {{f:f3}}) से इतने अधिक जुड़े हैं कि इनका श्रेय प्रायः ओम को दे दिया जाता है।\nशक्ति समीकरण: {{f:f9}} ; {{f:f16}} ; {{f:f18}}\nपुनरावलोकन:\n• शक्ति वाट (watts) में मापी जाती है, प्रतीक अक्षर “W”।\n• जूल का नियम: {{f:f18}} ; {{f:f9}} ; {{f:f16}}",
+        "simple": "शक्ति निकालने का सूत्र हमने देखा: वोल्ट में वोल्टेज × ऐम्प में करंट = वाट में शक्ति।\nअब इसे एक परिपथ पर लगाएँ।\nबैटरी का वोल्टेज 18 V है। लैंप का प्रतिरोध 3 Ω है।\nपहले ओम के नियम से करंट निकालें:\n{{f:f11}}\nअब करंट को वोल्टेज से गुणा करें:\n{{f:f12}}\nउत्तर: लैंप 108 वाट शक्ति खर्च करता (छोड़ता) है। शायद रोशनी और गर्मी दोनों के रूप में।\nअब उसी परिपथ में बैटरी का वोल्टेज बढ़ाएँ।\nप्रतिरोध वही रहे और वोल्टेज बढ़े, तो करंट बढ़ेगा। शक्ति भी बढ़ेगी।\nअब बैटरी 36 V की है, 18 V की नहीं। लैंप अब भी 3 Ω का है।\nनया करंट:\n{{f:f13}}\nयह ठीक है। {{f:f2}} में R वही रहे और E दुगुना हो, तो करंट भी दुगुना।\nसच में करंट 6 A से 12 A हो गया।\nअब शक्ति:\n{{f:f14}}\nशक्ति करंट से कहीं ज़्यादा बढ़ी। क्यों?\nक्योंकि शक्ति = वोल्टेज × करंट। दोनों दुगुने हुए।\nइसलिए शक्ति 2 × 2 = 4 गुना हुई।\nजाँच: 432 वाट ÷ 108 वाट = 4।\nकभी वोल्टेज और करंट दोनों पता नहीं होते। तब सूत्र बदलकर काम चलाते हैं।\nसिर्फ़ वोल्टेज (E) और प्रतिरोध (R) पता हों:\n{{f:f2}} और {{f:f9}} को मिलाएँ।\nतो {{f:f15}}, यानी {{f:f16}}\nसिर्फ़ करंट (I) और प्रतिरोध (R) पता हों:\n{{f:f1}} और {{f:f9}} को मिलाएँ।\nतो {{f:f17}}, यानी {{f:f18}}\nइतिहास की बात: शक्ति और करंट का यह संबंध ओम ने नहीं खोजा।\nइसे जेम्स प्रेस्कॉट जूल ने 1841 में छापा। यह {{f:f18}} के रूप में था।\nइसलिए इसे जूल का नियम (Joule’s Law) कहते हैं।\nपर ये सूत्र ओम के नियम ({{f:f1}} ; {{f:f2}} ; {{f:f3}}) के साथ इतने जुड़े हैं कि अक्सर इनका श्रेय ओम को दे देते हैं।\nशक्ति के तीन सूत्र: {{f:f9}} ; {{f:f16}} ; {{f:f18}}\nदोहराएँ:\n• शक्ति की इकाई वाट (watt), अक्षर W।\n• जूल का नियम: {{f:f18}} ; {{f:f9}} ; {{f:f16}}"
+      },
+      "example": {
+        "english": "Circuit 1: E = 18 V, R = 3 Ω\nStep 1: {{f:f11}}\nStep 2: {{f:f12}}\nCircuit 2: E = 36 V, R = 3 Ω\nStep 1: {{f:f13}}\nStep 2: {{f:f14}}\nCheck: 432 W ÷ 108 W = 4 (2 × 2, because E and I both doubled)\nPower equations: {{f:f9}} ; {{f:f16}} ; {{f:f18}}",
+        "original": "परिपथ 1: E = 18 V, R = 3 Ω\nचरण 1: {{f:f11}}\nचरण 2: {{f:f12}}\nपरिपथ 2: E = 36 V, R = 3 Ω\nचरण 1: {{f:f13}}\nचरण 2: {{f:f14}}\nजाँच: 432 W ÷ 108 W = 4 (2 × 2, क्योंकि E और I दोनों दुगुने हुए)\nशक्ति समीकरण: {{f:f9}} ; {{f:f16}} ; {{f:f18}}",
+        "simple": "परिपथ 1: E = 18 V, R = 3 Ω\nचरण 1: करंट {{f:f11}}\nचरण 2: शक्ति {{f:f12}}\nपरिपथ 2: E = 36 V, R = 3 Ω\nचरण 1: करंट {{f:f13}}\nचरण 2: शक्ति {{f:f14}}\nजाँच: 432 W ÷ 108 W = 4। (E और I दोनों दुगुने, इसलिए 2 × 2)\nशक्ति के सूत्र: {{f:f9}} ; {{f:f16}} ; {{f:f18}}"
+      }
+    },
+    {
+      "id": "s9",
+      "heading": {
+        "english": "Resistors: what they are and their symbols",
+        "original": "प्रतिरोधक: परिचय एवं प्रतीक",
+        "simple": "प्रतिरोधक (resistor) और उसके चिह्न"
+      },
+      "text": {
+        "english": "Because the relationship between voltage, current, and resistance in any circuit is so regular, we can reliably control any variable in a circuit simply by controlling the other two. Perhaps the easiest variable in any circuit to control is its resistance. This can be done by changing the material, size, and shape of its conductive components (remember how the thin metal filament of a lamp created more electrical resistance than a thick wire?).\nSpecial components called resistors are made for the express purpose of creating a precise quantity of resistance for insertion into a circuit. They are typically constructed of metal wire or carbon, and engineered to maintain a stable resistance value over a wide range of environmental conditions. Unlike lamps, they do not produce light, but they do produce heat as electric power is dissipated by them in a working circuit. Typically, though, the purpose of a resistor is not to produce usable heat, but simply to provide a precise quantity of electrical resistance.\nThe most common schematic symbol for a resistor is a zig-zag line.\nResistor values in ohms are usually shown as an adjacent number, and if several resistors are present in a circuit, they will be labeled with a unique identifier number such as {{f:f19}}, {{f:f20}}, {{f:f21}}, etc. As you can see, resistor symbols can be shown either horizontally or vertically:\nThis is resistor “{{f:f19}}” with a resistance value of 150 ohms.\nThis is resistor “{{f:f20}}” with a resistance value of 25 ohms.\nReal resistors look nothing like the zig-zag symbol. Instead, they look like small tubes or cylinders with two wires protruding for connection to a circuit. Here is a sampling of different kinds and sizes of resistors:\n(Photo labels: 200 ohm, 12 watt; 40k ohm, 30 watt; 10k ohm, 1/2 watt; 150k ohm, 1/4 watt; 1.5k ohm, 1/8 watt)\nIn keeping more with their physical appearance, an alternative schematic symbol for a resistor looks like a small, rectangular box.\nResistors can also be shown to have varying rather than fixed resistances. This might be for the purpose of describing an actual physical device designed for the purpose of providing an adjustable resistance, or it could be to show some component that just happens to have an unstable resistance:\n(Variable resistance: zig-zag symbol or box symbol with a diagonal arrow through it)\nIn fact, any time you see a component symbol drawn with a diagonal arrow through it, that component has a variable rather than a fixed value. This symbol “modifier” (the diagonal arrow) is standard electronic symbol convention.\nVariable resistors must have some physical means of adjustment, either a rotating shaft or lever that can be moved to vary the amount of electrical resistance. Here is a photograph showing some devices called potentiometers, which can be used as variable resistors.",
+        "original": "चूँकि किसी भी परिपथ में वोल्टेज, धारा और प्रतिरोध का संबंध अत्यंत नियमित है, इसलिए हम केवल अन्य दो को नियंत्रित करके परिपथ के किसी भी चर को विश्वसनीय रूप से नियंत्रित कर सकते हैं। संभवतः किसी परिपथ में नियंत्रित करने के लिए सबसे सरल चर उसका प्रतिरोध है। यह उसके चालक अवयवों के पदार्थ, आकार और आकृति को बदलकर किया जा सकता है (याद कीजिए कि लैंप के पतले धातु तंतु (filament) ने मोटे तार की अपेक्षा अधिक विद्युत प्रतिरोध उत्पन्न किया था?)।\nप्रतिरोधक (resistors) नामक विशेष अवयव परिपथ में लगाने के लिए प्रतिरोध की एक सटीक मात्रा उत्पन्न करने के विशिष्ट उद्देश्य से बनाए जाते हैं। ये प्रायः धातु के तार या कार्बन से बने होते हैं, और इस प्रकार अभिकल्पित होते हैं कि विभिन्न पर्यावरणीय परिस्थितियों में इनका प्रतिरोध मान स्थिर बना रहे। लैंप के विपरीत ये प्रकाश उत्पन्न नहीं करते, किंतु कार्यरत परिपथ में इनके द्वारा विद्युत शक्ति का क्षय होने पर ये ऊष्मा अवश्य उत्पन्न करते हैं। फिर भी सामान्यतः प्रतिरोधक का उद्देश्य उपयोगी ऊष्मा उत्पन्न करना नहीं, बल्कि केवल विद्युत प्रतिरोध की सटीक मात्रा प्रदान करना होता है।\nप्रतिरोधक का सबसे सामान्य योजनाबद्ध प्रतीक (schematic symbol) एक टेढ़ी-मेढ़ी (zig-zag) रेखा है।\nओम में प्रतिरोधक का मान प्रायः पास लिखी संख्या से दिखाया जाता है, और यदि परिपथ में कई प्रतिरोधक हों, तो उन्हें {{f:f19}}, {{f:f20}}, {{f:f21}} आदि जैसे अद्वितीय पहचान संख्या से अंकित किया जाता है। जैसा आप देख सकते हैं, प्रतिरोधक के प्रतीक क्षैतिज या ऊर्ध्वाधर दोनों प्रकार से दिखाए जा सकते हैं:\nयह प्रतिरोधक “{{f:f19}}” है, जिसका प्रतिरोध मान 150 ओम है।\nयह प्रतिरोधक “{{f:f20}}” है, जिसका प्रतिरोध मान 25 ओम है।\nवास्तविक प्रतिरोधक टेढ़ी-मेढ़ी रेखा के प्रतीक जैसे बिलकुल नहीं दिखते। वे छोटी नलियों या बेलनों जैसे दिखते हैं, जिनसे परिपथ में जोड़ने के लिए दो तार निकले होते हैं। विभिन्न प्रकार और आकार के प्रतिरोधकों के कुछ नमूने:\n(चित्र के लेबल: 200 ओम, 12 वाट; 40k ओम, 30 वाट; 10k ओम, 1/2 वाट; 150k ओम, 1/4 वाट; 1.5k ओम, 1/8 वाट)\nउनके भौतिक रूप के अधिक अनुरूप, प्रतिरोधक का एक वैकल्पिक योजनाबद्ध प्रतीक एक छोटे आयताकार बक्से जैसा होता है।\nप्रतिरोधकों को स्थिर के स्थान पर परिवर्ती प्रतिरोध वाला भी दिखाया जा सकता है। इसका उद्देश्य किसी ऐसे वास्तविक उपकरण का वर्णन हो सकता है जो समायोज्य प्रतिरोध देने के लिए बनाया गया है, अथवा किसी ऐसे अवयव को दिखाना जिसका प्रतिरोध संयोगवश अस्थिर है:\n(परिवर्ती प्रतिरोध: टेढ़ी-मेढ़ी रेखा या बक्से के प्रतीक पर तिरछा तीर)\nवस्तुतः जब भी आप किसी अवयव के प्रतीक पर तिरछा तीर बना देखें, तो उस अवयव का मान स्थिर नहीं बल्कि परिवर्ती (variable) है। यह प्रतीक “संशोधक” (modifier) (तिरछा तीर) मानक इलेक्ट्रॉनिक प्रतीक परिपाटी है।\nपरिवर्ती प्रतिरोधकों में समायोजन का कोई भौतिक साधन होना आवश्यक है, जैसे घूमने वाला शाफ्ट या लीवर, जिसे हिलाकर विद्युत प्रतिरोध की मात्रा बदली जा सके। यहाँ पोटेंशियोमीटर (potentiometers) नामक कुछ उपकरणों का चित्र है, जिन्हें परिवर्ती प्रतिरोधक के रूप में प्रयोग किया जा सकता है।",
+        "simple": "वोल्टेज, करंट और प्रतिरोध का संबंध बहुत पक्का है।\nइसलिए किन्हीं दो को काबू करके तीसरे को काबू कर सकते हैं।\nसबसे आसानी से प्रतिरोध को बदला जा सकता है।\nचालक का पदार्थ, साइज़ और आकार बदलकर प्रतिरोध बदलता है।\nयाद करें: लैंप का पतला धातु तंतु (filament) मोटे तार से ज़्यादा प्रतिरोध देता है।\nप्रतिरोधक (resistor) एक खास पुर्जा है। यह परिपथ में एकदम तय मात्रा का प्रतिरोध देता है।\nये आम तौर पर धातु के तार या कार्बन से बनते हैं।\nमौसम और माहौल बदलने पर भी इनका प्रतिरोध स्थिर रहता है।\nलैंप की तरह ये रोशनी नहीं देते। पर शक्ति खर्च होने से गर्मी पैदा करते हैं।\nफिर भी इनका काम गर्मी देना नहीं है। काम है सिर्फ़ तय प्रतिरोध देना।\nपरिपथ चित्र (schematic) में प्रतिरोधक का आम चिह्न टेढ़ी-मेढ़ी (zig-zag) रेखा है।\nइसका मान ओम में पास में लिखा जाता है।\nकई प्रतिरोधक हों, तो उन्हें {{f:f19}}, {{f:f20}}, {{f:f21}} जैसे नाम देते हैं।\nचिह्न आड़ा या खड़ा, दोनों तरह बन सकता है।\nउदाहरण: “{{f:f19}}” का मान 150 ओम है। “{{f:f20}}” का मान 25 ओम है।\nअसली प्रतिरोधक टेढ़ी रेखा जैसे नहीं दिखते।\nवे छोटी नली या बेलन जैसे होते हैं। जोड़ने के लिए दो तार निकले होते हैं।\nचित्र में कुछ प्रतिरोधक: 200 ओम, 12 वाट; 40k ओम, 30 वाट; 10k ओम, 1/2 वाट; 150k ओम, 1/4 वाट; 1.5k ओम, 1/8 वाट।\nअसली रूप से मिलता दूसरा चिह्न भी है: एक छोटा आयताकार बक्सा।\nकुछ प्रतिरोधकों का मान बदलता है। इन्हें परिवर्ती (variable) प्रतिरोध कहते हैं।\nयह ऐसा पुर्जा हो सकता है जिसे जान-बूझकर बदलने लायक बनाया गया।\nया ऐसा पुर्जा जिसका प्रतिरोध अपने-आप स्थिर नहीं रहता।\nइसका चिह्न: टेढ़ी रेखा या बक्से पर तिरछा तीर।\nकिसी भी चिह्न पर तिरछा तीर हो, तो उसका मान बदलने वाला है। यह मानक नियम है।\nपरिवर्ती प्रतिरोधक में बदलने का साधन होता है। जैसे घूमने वाला शाफ्ट या लीवर।\nपोटेंशियोमीटर (potentiometer) ऐसे पुर्जे हैं। इन्हें परिवर्ती प्रतिरोधक की तरह इस्तेमाल करते हैं।"
+      },
+      "example": {
+        "english": "Resistor “{{f:f19}}”: 150 ohms\nResistor “{{f:f20}}”: 25 ohms\nSymbols: zig-zag line, or small rectangular box; diagonal arrow through it = variable value",
+        "original": "प्रतिरोधक “{{f:f19}}”: 150 ओम\nप्रतिरोधक “{{f:f20}}”: 25 ओम\nप्रतीक: टेढ़ी-मेढ़ी रेखा, या छोटा आयताकार बक्सा; उस पर तिरछा तीर = परिवर्ती मान",
+        "simple": "“{{f:f19}}” = 150 ओम\n“{{f:f20}}” = 25 ओम\nचिह्न: टेढ़ी रेखा या छोटा बक्सा। तिरछा तीर = मान बदलने वाला।"
+      },
+      "image": "img/sec-s9.jpg",
+      "imageAlt": {
+        "english": "The picture shows four variable resistors of different sizes lying on a wooden table next to a pen for size comparison. Two of them are round with a turning shaft on top, and two are very small.",
+        "original": "चित्र में लकड़ी की मेज़ पर एक पेन के पास अलग-अलग आकार के चार परिवर्ती प्रतिरोधक रखे हैं। इनमें से दो गोल हैं और उनके ऊपर घुमाने वाली छड़ लगी है, तथा दो बहुत छोटे हैं।",
+        "simple": "चित्र में मेज़ पर एक पेन के पास चार प्रतिरोधक रखे हैं। इनका मान घुमाकर बदला जा सकता है। दो गोल और बड़े हैं। दो बहुत छोटे हैं।"
+      }
+    },
+    {
+      "id": "s10",
+      "heading": {
+        "english": "Resistor power rating, uses and load",
+        "original": "प्रतिरोधक की शक्ति रेटिंग, उपयोग एवं लोड",
+        "simple": "प्रतिरोधक की वाट रेटिंग और उपयोग"
+      },
+      "text": {
+        "english": "Because resistors dissipate heat energy as the electric currents through them overcome the “friction” of their resistance, resistors are also rated in terms of how much heat energy they can dissipate without overheating and sustaining damage. Naturally, this power rating is specified in the physical unit of “watts.” Most resistors found in small electronic devices such as portable radios are rated at 1/4 (0.25) watt or less. The power rating of any resistor is roughly proportional to its physical size. Note in the first resistor photograph how the power ratings relate with size: the bigger the resistor, the higher its power dissipation rating. Also note how resistances (in ohms) have nothing to do with size!\nAlthough it may seem pointless now to have a device doing nothing but resisting electric current, resistors are extremely useful devices in circuits. Because they are simple and so commonly used throughout the world of electricity and electronics, we’ll spend a considerable amount of time analyzing circuits composed of nothing but resistors and batteries.\nFor a practical illustration of resistors’ usefulness, examine the photograph below. It is a picture of a printed circuit board, or PCB: an assembly made of sandwiched layers of insulating phenolic fiber-board and conductive copper strips, into which components may be inserted and secured by a low-temperature welding process called “soldering.” The various components on this circuit board are identified by printed labels. Resistors are denoted by any label beginning with the letter “R”.\nThis particular circuit board is a computer accessory called a “modem,” which allows digital information transfer over telephone lines. There are at least a dozen resistors (all rated at 1/4 watt power dissipation) that can be seen on this modem’s board. Every one of the black rectangles (called “integrated circuits” or “chips”) contain their own array of resistors for their internal functions, as well.\nAnother circuit board example shows resistors packaged in even smaller units, called “surface mount devices.” This particular circuit board is the underside of a personal computer hard disk drive, and once again the resistors soldered onto it are designated with labels beginning with the letter “R”.\nThere are over one hundred surface-mount resistors on this circuit board, and this count of course does not include the number of resistors internal to the black “chips.” These two photographs should convince anyone that resistors – devices that “merely” oppose the flow of electrons – are very important components in the realm of electronics!\nIn schematic diagrams, resistor symbols are sometimes used to illustrate any general type of device in a circuit doing something useful with electrical energy. Any non-specific electrical device is generally called a load, so if you see a schematic diagram showing a resistor symbol labeled “load,” especially in a tutorial circuit diagram explaining some concept unrelated to the actual use of electrical power, that symbol may just be a kind of shorthand representation of something else more practical than a resistor.\nTo summarize what we’ve learned in this lesson, let’s analyze the following circuit, determining all that we can from the information given:\n(Circuit: Battery E = 10 V; I = 2 A; Resistor R = ???; P = ???)",
+        "original": "चूँकि प्रतिरोधकों से प्रवाहित विद्युत धाराएँ उनके प्रतिरोध के “घर्षण” पर विजय पाती हैं, इसलिए प्रतिरोधक ऊष्मा ऊर्जा का क्षय करते हैं। अतः प्रतिरोधकों की रेटिंग इस आधार पर भी की जाती है कि वे अधिक गर्म होकर क्षतिग्रस्त हुए बिना कितनी ऊष्मा ऊर्जा का क्षय कर सकते हैं। स्वाभाविक रूप से यह शक्ति रेटिंग (power rating) “वाट” नामक भौतिक इकाई में निर्दिष्ट की जाती है। पोर्टेबल रेडियो जैसे छोटे इलेक्ट्रॉनिक उपकरणों में पाए जाने वाले अधिकांश प्रतिरोधकों की रेटिंग 1/4 (0.25) वाट या उससे कम होती है। किसी भी प्रतिरोधक की शक्ति रेटिंग लगभग उसके भौतिक आकार के समानुपाती होती है। प्रतिरोधकों के पहले चित्र में देखिए कि शक्ति रेटिंग आकार से कैसे संबंधित है: प्रतिरोधक जितना बड़ा, उसकी शक्ति क्षय रेटिंग उतनी अधिक। यह भी देखिए कि प्रतिरोध (ओम में) का आकार से कोई संबंध नहीं है!\nयद्यपि अभी ऐसा उपकरण निरर्थक लग सकता है जो विद्युत धारा का विरोध करने के अतिरिक्त कुछ नहीं करता, फिर भी प्रतिरोधक परिपथों में अत्यंत उपयोगी उपकरण हैं। चूँकि ये सरल हैं और विद्युत एवं इलेक्ट्रॉनिकी के संपूर्ण क्षेत्र में बहुत अधिक प्रयुक्त होते हैं, इसलिए हम केवल प्रतिरोधकों और बैटरियों से बने परिपथों के विश्लेषण में काफ़ी समय लगाएँगे।\nप्रतिरोधकों की उपयोगिता के व्यावहारिक उदाहरण के लिए नीचे का चित्र देखिए। यह एक मुद्रित परिपथ बोर्ड (printed circuit board), या PCB का चित्र है: यह कुचालक फीनोलिक फाइबर-बोर्ड और चालक ताँबे की पट्टियों की परतों से बनी एक संरचना है, जिसमें अवयव डाले जा सकते हैं और “सोल्डरिंग” (soldering) नामक निम्न-ताप वेल्डिंग प्रक्रिया द्वारा स्थिर किए जा सकते हैं। इस परिपथ बोर्ड के विभिन्न अवयव मुद्रित लेबलों द्वारा पहचाने जाते हैं। प्रतिरोधकों को “R” अक्षर से आरंभ होने वाले किसी भी लेबल से दर्शाया जाता है।\nयह विशेष परिपथ बोर्ड “मॉडेम” (modem) नामक एक कंप्यूटर सहायक उपकरण है, जो टेलीफोन लाइनों पर डिजिटल सूचना के स्थानांतरण को संभव बनाता है। इस मॉडेम के बोर्ड पर कम से कम एक दर्जन प्रतिरोधक (सभी 1/4 वाट शक्ति क्षय रेटिंग के) देखे जा सकते हैं। प्रत्येक काला आयत (जिसे “एकीकृत परिपथ” (integrated circuit) या “चिप” कहते हैं) भी अपने आंतरिक कार्यों के लिए प्रतिरोधकों का अपना समूह रखता है।\nएक अन्य परिपथ बोर्ड का उदाहरण और भी छोटी इकाइयों में पैक प्रतिरोधक दिखाता है, जिन्हें “सतह आरोपित उपकरण” (surface mount devices) कहते हैं। यह विशेष परिपथ बोर्ड एक पर्सनल कंप्यूटर की हार्ड डिस्क ड्राइव का निचला भाग है, और इस पर भी सोल्डर किए गए प्रतिरोधक “R” अक्षर से आरंभ होने वाले लेबलों से दर्शाए गए हैं।\nइस परिपथ बोर्ड पर सौ से अधिक सतह आरोपित प्रतिरोधक हैं, और इस गणना में काली “चिपों” के भीतर के प्रतिरोधक सम्मिलित नहीं हैं। ये दोनों चित्र किसी को भी विश्वास दिला देंगे कि प्रतिरोधक, जो “केवल” इलेक्ट्रॉनों के प्रवाह का विरोध करते हैं, इलेक्ट्रॉनिकी के क्षेत्र में अत्यंत महत्त्वपूर्ण अवयव हैं!\nयोजनाबद्ध आरेखों में प्रतिरोधक के प्रतीक का प्रयोग कभी-कभी परिपथ में विद्युत ऊर्जा से कोई उपयोगी कार्य करने वाले किसी भी सामान्य प्रकार के उपकरण को दर्शाने के लिए किया जाता है। किसी भी अविशिष्ट विद्युत उपकरण को सामान्यतः लोड (load) कहा जाता है। अतः यदि आप किसी योजनाबद्ध आरेख में “load” लिखा प्रतिरोधक प्रतीक देखें, विशेषकर ऐसे शिक्षण आरेख में जो विद्युत शक्ति के वास्तविक उपयोग से असंबंधित किसी अवधारणा को समझाता हो, तो वह प्रतीक प्रतिरोधक से अधिक व्यावहारिक किसी अन्य वस्तु का संक्षिप्त निरूपण मात्र हो सकता है।\nइस पाठ में सीखी गई बातों का सारांश करने के लिए आइए निम्न परिपथ का विश्लेषण करें और दी गई जानकारी से जो कुछ ज्ञात किया जा सकता है, ज्ञात करें:\n(परिपथ: बैटरी E = 10 V; I = 2 A; प्रतिरोधक R = ???; P = ???)",
+        "simple": "प्रतिरोधक में करंट बहता है, तो प्रतिरोध की “रगड़” से गर्मी बनती है।\nइसलिए प्रतिरोधक की एक रेटिंग होती है: बिना ज़्यादा गर्म और खराब हुए कितनी गर्मी झेल सकता है।\nइसे शक्ति रेटिंग (power rating) कहते हैं। यह वाट में बताई जाती है।\nपोर्टेबल रेडियो जैसे छोटे उपकरणों के ज़्यादातर प्रतिरोधक 1/4 (0.25) वाट या कम के होते हैं।\nशक्ति रेटिंग लगभग प्रतिरोधक के साइज़ के अनुपात में होती है।\nजितना बड़ा प्रतिरोधक, उतनी ज़्यादा वाट रेटिंग।\nपर ध्यान दें: प्रतिरोध (ओम में) का साइज़ से कोई लेना-देना नहीं!\nसिर्फ़ करंट रोकने वाला पुर्जा बेकार लग सकता है। पर प्रतिरोधक परिपथ में बहुत काम के हैं।\nये सरल हैं और हर जगह इस्तेमाल होते हैं।\nइसलिए हम केवल प्रतिरोधक और बैटरी वाले परिपथ काफ़ी समय तक पढ़ेंगे।\nएक उदाहरण: मुद्रित परिपथ बोर्ड (printed circuit board), यानी PCB।\nइसमें कुचालक फीनोलिक फाइबर-बोर्ड और ताँबे की चालक पट्टियों की परतें होती हैं।\nइस पर पुर्जे लगाकर सोल्डरिंग (soldering) से जोड़ते हैं। सोल्डरिंग कम ताप वाली वेल्डिंग है।\nबोर्ड पर हर पुर्जे का लेबल छपा होता है। R से शुरू होने वाला लेबल प्रतिरोधक है।\nपहला बोर्ड मॉडेम (modem) का है। मॉडेम टेलीफोन लाइन से डिजिटल जानकारी भेजता है।\nइस पर कम से कम एक दर्जन प्रतिरोधक दिखते हैं। सभी 1/4 वाट के हैं।\nकाले आयताकार पुर्जे इंटीग्रेटेड सर्किट (integrated circuit) या चिप (chip) हैं। इनके अंदर भी प्रतिरोधक होते हैं।\nदूसरा बोर्ड कंप्यूटर की हार्ड डिस्क ड्राइव का निचला हिस्सा है।\nइसमें और भी छोटे प्रतिरोधक हैं। इन्हें सरफ़ेस माउंट डिवाइस (surface mount devices) कहते हैं। इनके लेबल भी R से शुरू होते हैं।\nइस बोर्ड पर सौ से ज़्यादा ऐसे प्रतिरोधक हैं। चिप के अंदर वाले इसमें गिने नहीं गए।\nइससे साफ़ है: प्रतिरोधक इलेक्ट्रॉनिक्स के बहुत ज़रूरी पुर्जे हैं।\nपरिपथ चित्र में कभी-कभी प्रतिरोधक का चिह्न किसी भी उपयोगी उपकरण के लिए लगाते हैं।\nबिजली से काम करने वाले किसी भी सामान्य उपकरण को लोड (load) कहते हैं।\nचित्र में “load” लिखा प्रतिरोधक चिह्न दिखे, तो वह किसी असली उपकरण का छोटा रूप हो सकता है।\nअंत में एक परिपथ: बैटरी E = 10 V, करंट I = 2 A। प्रतिरोध R और शक्ति P निकालने हैं।"
+      },
+      "example": {
+        "english": "Given: E = 10 V, I = 2 A. Find R and P.\nStep 1 (Ohm’s Law): {{f:f22}}\nStep 2 (power): {{f:f23}}",
+        "original": "दिया है: E = 10 V, I = 2 A। R और P ज्ञात करना है।\nचरण 1 (ओम का नियम): {{f:f22}}\nचरण 2 (शक्ति): {{f:f23}}",
+        "simple": "दिया है: E = 10 V, I = 2 A। निकालना है R और P।\nचरण 1 (ओम का नियम): {{f:f22}}\nचरण 2 (शक्ति): {{f:f23}}"
+      },
+      "image": "img/sec-s10.jpg",
+      "imageAlt": {
+        "english": "The picture shows five resistors. The two large ones are labelled 200 ohm 12 watt and 40 kilo ohm 30 watt. The three small ones are labelled 10 kilo ohm half watt, 150 kilo ohm quarter watt and 1.5 kilo ohm one eighth watt.",
+        "original": "चित्र में पाँच प्रतिरोधक हैं। दो बड़े प्रतिरोधकों पर 200 ओम 12 वाट और 40 किलो ओम 30 वाट लिखा है। तीन छोटे प्रतिरोधकों पर 10 किलो ओम आधा वाट, 150 किलो ओम चौथाई वाट और 1.5 किलो ओम आठवाँ भाग वाट लिखा है।",
+        "simple": "चित्र में पाँच प्रतिरोधक हैं। दो बड़े हैं, जो 12 वाट और 30 वाट के हैं। तीन छोटे हैं, जो आधा वाट, चौथाई वाट और आठवाँ भाग वाट के हैं। बड़ा प्रतिरोधक ज़्यादा वाट सहता है।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "विद्युत धारा (Current)",
+      "meaning": "तार में मुक्त इलेक्ट्रॉनों का लगातार बहना; इकाई ऐम्पियर (A), प्रतीक I।",
+      "tr": {
+        "english": {
+          "term": "Current",
+          "meaning": "The continuous flow of free electrons through a conductor; unit ampere (A), symbol I."
+        }
+      }
+    },
+    {
+      "term": "वोल्टेज (Voltage)",
+      "meaning": "इलेक्ट्रॉनों को धकेलने वाला बल; हमेशा दो बिंदुओं के बीच नापा जाता है, इकाई वोल्ट (V)।",
+      "tr": {
+        "english": {
+          "term": "Voltage",
+          "meaning": "The force that pushes electrons; always measured between two points, unit volt (V)."
+        }
+      }
+    },
+    {
+      "term": "प्रतिरोध (Resistance)",
+      "meaning": "इलेक्ट्रॉनों के बहने में आने वाली रुकावट; इकाई ओम (Ω), प्रतीक R।",
+      "tr": {
+        "english": {
+          "term": "Resistance",
+          "meaning": "The opposition to the flow of electrons; unit ohm (Ω), symbol R."
+        }
+      }
+    },
+    {
+      "term": "आवेश (Electric charge)",
+      "meaning": "बिजली की मात्रा; प्रतीक Q, इकाई कूलॉम (C)।",
+      "tr": {
+        "english": {
+          "term": "Electric charge",
+          "meaning": "The quantity of electricity; symbol Q, unit coulomb (C)."
+        }
+      }
+    },
+    {
+      "term": "कूलॉम (Coulomb)",
+      "meaning": "आवेश की इकाई; 1 कूलॉम में 6,250,000,000,000,000,000 इलेक्ट्रॉन होते हैं।",
+      "tr": {
+        "english": {
+          "term": "Coulomb",
+          "meaning": "The unit of charge; 1 coulomb contains 6,250,000,000,000,000,000 electrons."
+        }
+      }
+    },
+    {
+      "term": "जूल (Joule)",
+      "meaning": "ऊर्जा की इकाई; 1 न्यूटन बल से 1 मीटर चलाने में किया गया काम।",
+      "tr": {
+        "english": {
+          "term": "Joule",
+          "meaning": "The unit of energy; the work done when a force of 1 newton moves something through 1 metre."
+        }
+      }
+    },
+    {
+      "term": "तात्क्षणिक मान (Instantaneous value)",
+      "meaning": "किसी एक पल का मान; इसे छोटे अक्षर e, v या i से लिखते हैं।",
+      "tr": {
+        "english": {
+          "term": "Instantaneous value",
+          "meaning": "The value at a single moment; written with the lower-case letters e, v or i."
+        }
+      }
+    },
+    {
+      "term": "शक्ति (Power)",
+      "meaning": "तय समय में कितना काम होता है, उसका माप; बिजली में इकाई वाट (W)।",
+      "tr": {
+        "english": {
+          "term": "Power",
+          "meaning": "A measure of how much work is done in a given time; in electricity its unit is the watt (W)."
+        }
+      }
+    },
+    {
+      "term": "हॉर्सपावर (Horsepower)",
+      "meaning": "मशीनी शक्ति की इकाई; 1 हॉर्सपावर = 745.7 वाट।",
+      "tr": {
+        "english": {
+          "term": "Horsepower",
+          "meaning": "A unit of mechanical power; 1 horsepower = 745.7 watts."
+        }
+      }
+    },
+    {
+      "term": "बल-आघूर्ण (Torque)",
+      "meaning": "इंजन का घुमाने (ऐंठने) वाला बल; इकाई पाउंड-फुट (lb-ft)।",
+      "tr": {
+        "english": {
+          "term": "Torque",
+          "meaning": "The twisting (turning) force produced by an engine; unit pound-foot (lb-ft)."
+        }
+      }
+    },
+    {
+      "term": "खुला परिपथ (Open circuit)",
+      "meaning": "ऐसा परिपथ जिसमें वोल्टेज है पर करंट शून्य है, इसलिए शक्ति भी शून्य।",
+      "tr": {
+        "english": {
+          "term": "Open circuit",
+          "meaning": "A circuit in which voltage is present but current is zero, so power is also zero."
+        }
+      }
+    },
+    {
+      "term": "प्रतिरोधक (Resistor)",
+      "meaning": "परिपथ में तय मात्रा का प्रतिरोध देने वाला पुर्जा; धातु के तार या कार्बन से बनता है।",
+      "tr": {
+        "english": {
+          "term": "Resistor",
+          "meaning": "A component that provides a fixed amount of resistance in a circuit; made of metal wire or carbon."
+        }
+      }
+    },
+    {
+      "term": "पोटेंशियोमीटर (Potentiometer)",
+      "meaning": "शाफ्ट घुमाकर प्रतिरोध बदलने वाला पुर्जा; परिवर्ती प्रतिरोधक की तरह काम आता है।",
+      "tr": {
+        "english": {
+          "term": "Potentiometer",
+          "meaning": "A component whose resistance is changed by turning a shaft; used as a variable resistor."
+        }
+      }
+    },
+    {
+      "term": "मुद्रित परिपथ बोर्ड (PCB)",
+      "meaning": "कुचालक फाइबर-बोर्ड और ताँबे की पट्टियों की परतों वाला बोर्ड, जिस पर पुर्जे सोल्डर होते हैं।",
+      "tr": {
+        "english": {
+          "term": "Printed circuit board (PCB)",
+          "meaning": "A board made of layers of insulating fibre-board and copper strips, on which components are soldered."
+        }
+      }
+    },
+    {
+      "term": "लोड (Load)",
+      "meaning": "परिपथ में बिजली से कोई उपयोगी काम करने वाला कोई भी सामान्य उपकरण।",
+      "tr": {
+        "english": {
+          "term": "Load",
+          "meaning": "Any general device in a circuit that does some useful work with electrical energy."
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "वोल्टेज (voltage) के बारे में कौन-सी बात सही है?",
+      "options": [
+        "यह इलेक्ट्रॉनों के चलने में आने वाली रुकावट है",
+        "यह हमेशा दो बिंदुओं के बीच नापा जाता है",
+        "यह परिपथ के किसी एक बिंदु पर अकेले नापा जाता है",
+        "यह आवेश बहने की दर है"
+      ],
+      "answer": 1,
+      "explanation": "वोल्टेज एक बिंदु से दूसरे बिंदु तक इलेक्ट्रॉन ले जाने की ऊर्जा बताता है। दो बिंदुओं के बिना वोल्टेज का कोई मतलब नहीं।",
+      "section": "s1",
+      "tr": {
+        "english": {
+          "question": "Which statement about voltage is correct?",
+          "options": [
+            "It is the opposition to the motion of electrons",
+            "It is always measured between two points",
+            "It is measured at a single point of the circuit alone",
+            "It is the rate of flow of charge"
+          ],
+          "explanation": "Voltage tells the energy available to move electrons from one point to another. Without two points, voltage has no meaning."
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "बिजली गिरकर लाइन से टकराए, उस पल का शिखर वोल्टेज किस अक्षर से लिखा जाएगा?",
+      "options": [
+        "बड़ा E",
+        "बड़ा I",
+        "छोटा e (या छोटा v)",
+        "बड़ा R"
+      ],
+      "answer": 2,
+      "explanation": "किसी एक पल का (तात्क्षणिक) मान छोटे अक्षर से लिखते हैं। स्थिर बैटरी वोल्टेज को बड़ा E लिखते हैं।",
+      "section": "s2",
+      "tr": {
+        "english": {
+          "question": "Which letter is used for the peak voltage of a lightning strike at the very instant it hits a power line?",
+          "options": [
+            "Capital E",
+            "Capital I",
+            "Lower-case e (or lower-case v)",
+            "Capital R"
+          ],
+          "explanation": "A value at a single moment (instantaneous value) is written with a lower-case letter. The stable voltage of a battery is written as capital E."
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "12 V की बैटरी से 3 Ω का लैंप जुड़ा है। करंट कितना होगा?",
+      "options": [
+        "4 A",
+        "36 A",
+        "0.25 A",
+        "4 V"
+      ],
+      "answer": 0,
+      "explanation": "{{f:f4}}। 36 A गुणा करने की गलती है, और 4 V में इकाई गलत है।",
+      "section": "s4",
+      "tr": {
+        "english": {
+          "question": "A 3 Ω lamp is connected to a 12 V battery. What will the current be?",
+          "options": [
+            "4 A",
+            "36 A",
+            "0.25 A",
+            "4 V"
+          ],
+          "explanation": "{{f:f4}}. 36 A comes from wrongly multiplying, and 4 V has the wrong unit."
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "9 V की बैटरी हर 1 कूलॉम इलेक्ट्रॉन पर कितनी ऊर्जा देती है?",
+      "options": [
+        "1 जूल",
+        "9 कूलॉम",
+        "9 वाट",
+        "9 जूल"
+      ],
+      "answer": 3,
+      "explanation": "1 वोल्ट का मतलब है हर 1 कूलॉम पर 1 जूल। इसलिए 9 V बैटरी हर कूलॉम पर 9 जूल देती है।",
+      "section": "s3",
+      "tr": {
+        "english": {
+          "question": "How much energy does a 9 V battery give for every 1 coulomb of electrons?",
+          "options": [
+            "1 joule",
+            "9 coulombs",
+            "9 watts",
+            "9 joules"
+          ],
+          "explanation": "1 volt means 1 joule for every 1 coulomb. So a 9 V battery gives 9 joules for every coulomb."
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "36 V की बैटरी से लैंप में 4 A करंट बहता है। लैंप का प्रतिरोध कितना है?",
+      "options": [
+        "144 Ω",
+        "9 Ω",
+        "9 A",
+        "0.11 Ω"
+      ],
+      "answer": 1,
+      "explanation": "{{f:f5}}। 144 Ω गुणा करने की गलती है और 0.11 Ω उलटा भाग है।",
+      "section": "s4",
+      "tr": {
+        "english": {
+          "question": "A 36 V battery sends a current of 4 A through a lamp. What is the resistance of the lamp?",
+          "options": [
+            "144 Ω",
+            "9 Ω",
+            "9 A",
+            "0.11 Ω"
+          ],
+          "explanation": "{{f:f5}}. 144 Ω comes from wrongly multiplying, and 0.11 Ω is the division done the wrong way round."
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "वोल्टेज वही रहे और प्रतिरोध बढ़ जाए, तो करंट का क्या होगा?",
+      "options": [
+        "बढ़ेगा",
+        "वही रहेगा",
+        "घटेगा",
+        "हमेशा शून्य हो जाएगा"
+      ],
+      "answer": 2,
+      "explanation": "वोल्टेज स्थिर हो तो करंट और प्रतिरोध उलटे चलते हैं। जैसे पाइप की रुकावट बढ़ने पर पानी का बहाव घटता है।",
+      "section": "s6",
+      "tr": {
+        "english": {
+          "question": "If the voltage stays the same and the resistance increases, what happens to the current?",
+          "options": [
+            "It increases",
+            "It stays the same",
+            "It decreases",
+            "It always becomes zero"
+          ],
+          "explanation": "With voltage steady, current and resistance change in opposite ways. Just as water flow decreases when the restriction in a pipe increases."
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "खुले परिपथ (open circuit) में शक्ति शून्य क्यों होती है, चाहे वोल्टेज कितना भी हो?",
+      "options": [
+        "क्योंकि करंट शून्य है, और {{f:f9}}",
+        "क्योंकि वोल्टेज हमेशा शून्य होता है",
+        "क्योंकि प्रतिरोध शून्य होता है",
+        "क्योंकि बैटरी में ऊर्जा नहीं बचती"
+      ],
+      "answer": 0,
+      "explanation": "खुले परिपथ में I = 0 होता है। शून्य से गुणा करने पर शक्ति भी शून्य आती है।",
+      "section": "s7",
+      "tr": {
+        "english": {
+          "question": "Why is the power zero in an open circuit, no matter how great the voltage is?",
+          "options": [
+            "Because the current is zero, and {{f:f9}}",
+            "Because the voltage is always zero",
+            "Because the resistance is zero",
+            "Because no energy is left in the battery"
+          ],
+          "explanation": "In an open circuit, I = 0. Anything multiplied by zero is zero, so the power is also zero."
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "उसी 3 Ω लैंप पर वोल्टेज 18 V से 36 V कर दिया। शक्ति कितने गुना हो गई?",
+      "options": [
+        "2 गुना",
+        "वही रही",
+        "8 गुना",
+        "4 गुना"
+      ],
+      "answer": 3,
+      "explanation": "वोल्टेज और करंट दोनों दुगुने हुए, इसलिए शक्ति 2 × 2 = 4 गुना हुई। 108 W से 432 W।",
+      "section": "s8",
+      "tr": {
+        "english": {
+          "question": "The voltage across the same 3 Ω lamp is changed from 18 V to 36 V. By how many times does the power increase?",
+          "options": [
+            "2 times",
+            "It stays the same",
+            "8 times",
+            "4 times"
+          ],
+          "explanation": "Both voltage and current doubled, so the power became 2 × 2 = 4 times. From 108 W to 432 W."
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "प्रतिरोधक का कौन-सा गुण उसके साइज़ (size) से जुड़ा है?",
+      "options": [
+        "प्रतिरोध का मान (ओम में)",
+        "शक्ति रेटिंग (वाट में)",
+        "उसके लेबल का अक्षर R",
+        "उसमें लगे तारों की संख्या"
+      ],
+      "answer": 1,
+      "explanation": "जितना बड़ा प्रतिरोधक, उतनी ज़्यादा वाट रेटिंग। पर ओम में प्रतिरोध का साइज़ से कोई संबंध नहीं।",
+      "section": "s10",
+      "tr": {
+        "english": {
+          "question": "Which property of a resistor is related to its size?",
+          "options": [
+            "Resistance value (in ohms)",
+            "Power rating (in watts)",
+            "The letter R on its label",
+            "The number of wires on it"
+          ],
+          "explanation": "The bigger the resistor, the higher its watt rating. But resistance in ohms has nothing to do with size."
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "100 हॉर्सपावर का इंजन कितने किलोवाट का होगा?",
+      "options": [
+        "745.7 kW",
+        "7.457 kW",
+        "74.57 kW",
+        "74570 kW"
+      ],
+      "answer": 2,
+      "explanation": "1 हॉर्सपावर = 745.7 W, तो 100 हॉर्सपावर = 74570 W = 74.57 kW। 74570 kW में वाट को किलोवाट में बदलना भूल गए।",
+      "section": "s7",
+      "tr": {
+        "english": {
+          "question": "How many kilowatts is a 100 horsepower engine?",
+          "options": [
+            "745.7 kW",
+            "7.457 kW",
+            "74.57 kW",
+            "74570 kW"
+          ],
+          "explanation": "1 horsepower = 745.7 W, so 100 horsepower = 74570 W = 74.57 kW. 74570 kW forgets to convert watts into kilowatts."
+        }
+      }
+    }
+  ],
+  "formulas": {
+    "f1": {
+      "mathml": "<math display=\"block\"><mi>E</mi><mo>=</mo><mi>I</mi><mi>R</mi></math>",
+      "speech": {
+        "english": "E equals I times R",
+        "original": "E बराबर I गुणा R",
+        "simple": "E बराबर I गुणा R"
+      }
+    },
+    "f2": {
+      "mathml": "<math display=\"block\"><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac></math>",
+      "speech": {
+        "english": "I equals E by R",
+        "original": "I बराबर E बटा R",
+        "simple": "I बराबर E बटा R"
+      }
+    },
+    "f3": {
+      "mathml": "<math display=\"block\"><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac></math>",
+      "speech": {
+        "english": "R equals E by I",
+        "original": "R बराबर E बटा I",
+        "simple": "R बराबर E बटा I"
+      }
+    },
+    "f4": {
+      "mathml": "<math display=\"block\"><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mtext> V</mtext></mrow><mrow><mn>3</mn><mtext> Ω</mtext></mrow></mfrac><mo>=</mo><mn>4</mn><mtext> A</mtext></math>",
+      "speech": {
+        "english": "I equals E by R equals 12 volts by 3 ohms equals 4 amperes",
+        "original": "I बराबर E बटा R बराबर 12 वोल्ट बटा 3 ओम बराबर 4 ऐम्पियर",
+        "simple": "I बराबर E बटा R, यानी 12 वोल्ट बटा 3 ओम, बराबर 4 ऐम्पियर"
+      }
+    },
+    "f5": {
+      "mathml": "<math display=\"block\"><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac><mo>=</mo><mfrac><mrow><mn>36</mn><mtext> V</mtext></mrow><mrow><mn>4</mn><mtext> A</mtext></mrow></mfrac><mo>=</mo><mn>9</mn><mtext> Ω</mtext></math>",
+      "speech": {
+        "english": "R equals E by I equals 36 volts by 4 amperes equals 9 ohms",
+        "original": "R बराबर E बटा I बराबर 36 वोल्ट बटा 4 ऐम्पियर बराबर 9 ओम",
+        "simple": "R बराबर E बटा I, यानी 36 वोल्ट बटा 4 ऐम्पियर, बराबर 9 ओम"
+      }
+    },
+    "f6": {
+      "mathml": "<math display=\"block\"><mi>E</mi><mo>=</mo><mi>I</mi><mi>R</mi><mo>=</mo><mo>(</mo><mn>2</mn><mtext> A</mtext><mo>)</mo><mo>(</mo><mn>7</mn><mtext> Ω</mtext><mo>)</mo><mo>=</mo><mn>14</mn><mtext> V</mtext></math>",
+      "speech": {
+        "english": "E equals I times R equals 2 amperes times 7 ohms equals 14 volts",
+        "original": "E बराबर I गुणा R बराबर 2 ऐम्पियर गुणा 7 ओम बराबर 14 वोल्ट",
+        "simple": "E बराबर I गुणा R, यानी 2 ऐम्पियर गुणा 7 ओम, बराबर 14 वोल्ट"
+      }
+    },
+    "f7": {
+      "mathml": "<math display=\"block\"><mtext>Horsepower</mtext><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>S</mi><mi>T</mi></mrow><mn>33,000</mn></mfrac></math>",
+      "speech": {
+        "english": "Horsepower equals 2 times pi times S times T by 33,000",
+        "original": "हॉर्सपावर बराबर 2 गुणा पाई गुणा S गुणा T बटा 33,000",
+        "simple": "हॉर्सपावर बराबर 2 गुणा पाई गुणा S गुणा T, बटा 33,000"
+      }
+    },
+    "f8": {
+      "mathml": "<math display=\"block\"><mtext>Horsepower</mtext><mo>∝</mo><mi>S</mi><mi>T</mi></math>",
+      "speech": {
+        "english": "Horsepower is proportional to S times T",
+        "original": "हॉर्सपावर S गुणा T के समानुपाती है",
+        "simple": "हॉर्सपावर S गुणा T के समानुपाती है"
+      }
+    },
+    "f9": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mi>I</mi><mi>E</mi></math>",
+      "speech": {
+        "english": "P equals I times E",
+        "original": "P बराबर I गुणा E",
+        "simple": "P बराबर I गुणा E"
+      }
+    },
+    "f10": {
+      "mathml": "<math display=\"block\"><mn>1</mn><mtext> Horsepower</mtext><mo>=</mo><mn>745.7</mn><mtext> Watts</mtext></math>",
+      "speech": {
+        "english": "1 horsepower equals 745.7 watts",
+        "original": "1 हॉर्सपावर बराबर 745.7 वाट",
+        "simple": "1 हॉर्सपावर बराबर 745.7 वाट"
+      }
+    },
+    "f11": {
+      "mathml": "<math display=\"block\"><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mo>=</mo><mfrac><mrow><mn>18</mn><mtext> V</mtext></mrow><mrow><mn>3</mn><mtext> Ω</mtext></mrow></mfrac><mo>=</mo><mn>6</mn><mtext> A</mtext></math>",
+      "speech": {
+        "english": "I equals E by R equals 18 volts by 3 ohms equals 6 amperes",
+        "original": "I बराबर E बटा R बराबर 18 वोल्ट बटा 3 ओम बराबर 6 ऐम्पियर",
+        "simple": "I बराबर E बटा R, यानी 18 वोल्ट बटा 3 ओम, बराबर 6 ऐम्पियर"
+      }
+    },
+    "f12": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mi>I</mi><mi>E</mi><mo>=</mo><mo>(</mo><mn>6</mn><mtext> A</mtext><mo>)</mo><mo>(</mo><mn>18</mn><mtext> V</mtext><mo>)</mo><mo>=</mo><mn>108</mn><mtext> W</mtext></math>",
+      "speech": {
+        "english": "P equals I times E equals 6 amperes times 18 volts equals 108 watts",
+        "original": "P बराबर I गुणा E बराबर 6 ऐम्पियर गुणा 18 वोल्ट बराबर 108 वाट",
+        "simple": "P बराबर I गुणा E, यानी 6 ऐम्पियर गुणा 18 वोल्ट, बराबर 108 वाट"
+      }
+    },
+    "f13": {
+      "mathml": "<math display=\"block\"><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mo>=</mo><mfrac><mrow><mn>36</mn><mtext> V</mtext></mrow><mrow><mn>3</mn><mtext> Ω</mtext></mrow></mfrac><mo>=</mo><mn>12</mn><mtext> A</mtext></math>",
+      "speech": {
+        "english": "I equals E by R equals 36 volts by 3 ohms equals 12 amperes",
+        "original": "I बराबर E बटा R बराबर 36 वोल्ट बटा 3 ओम बराबर 12 ऐम्पियर",
+        "simple": "I बराबर E बटा R, यानी 36 वोल्ट बटा 3 ओम, बराबर 12 ऐम्पियर"
+      }
+    },
+    "f14": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mi>I</mi><mi>E</mi><mo>=</mo><mo>(</mo><mn>12</mn><mtext> A</mtext><mo>)</mo><mo>(</mo><mn>36</mn><mtext> V</mtext><mo>)</mo><mo>=</mo><mn>432</mn><mtext> W</mtext></math>",
+      "speech": {
+        "english": "P equals I times E equals 12 amperes times 36 volts equals 432 watts",
+        "original": "P बराबर I गुणा E बराबर 12 ऐम्पियर गुणा 36 वोल्ट बराबर 432 वाट",
+        "simple": "P बराबर I गुणा E, यानी 12 ऐम्पियर गुणा 36 वोल्ट, बराबर 432 वाट"
+      }
+    },
+    "f15": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mi>E</mi></math>",
+      "speech": {
+        "english": "P equals E by R, times E",
+        "original": "P बराबर E बटा R, गुणा E",
+        "simple": "P बराबर E बटा R, गुणा E"
+      }
+    },
+    "f16": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mfrac><msup><mi>E</mi><mn>2</mn></msup><mi>R</mi></mfrac></math>",
+      "speech": {
+        "english": "P equals E squared by R",
+        "original": "P बराबर E का वर्ग बटा R",
+        "simple": "P बराबर E का वर्ग बटा R"
+      }
+    },
+    "f17": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mi>I</mi><mo>(</mo><mi>I</mi><mi>R</mi><mo>)</mo></math>",
+      "speech": {
+        "english": "P equals I times, I times R",
+        "original": "P बराबर I गुणा, I गुणा R",
+        "simple": "P बराबर I गुणा, I गुणा R"
+      }
+    },
+    "f18": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></math>",
+      "speech": {
+        "english": "P equals I squared times R",
+        "original": "P बराबर I का वर्ग गुणा R",
+        "simple": "P बराबर I का वर्ग गुणा R"
+      }
+    },
+    "f19": {
+      "mathml": "<math><msub><mi>R</mi><mn>1</mn></msub></math>",
+      "speech": {
+        "english": "R one",
+        "original": "R एक",
+        "simple": "R एक"
+      }
+    },
+    "f20": {
+      "mathml": "<math><msub><mi>R</mi><mn>2</mn></msub></math>",
+      "speech": {
+        "english": "R two",
+        "original": "R दो",
+        "simple": "R दो"
+      }
+    },
+    "f21": {
+      "mathml": "<math><msub><mi>R</mi><mn>3</mn></msub></math>",
+      "speech": {
+        "english": "R three",
+        "original": "R तीन",
+        "simple": "R तीन"
+      }
+    },
+    "f22": {
+      "mathml": "<math display=\"block\"><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac><mo>=</mo><mfrac><mrow><mn>10</mn><mtext> V</mtext></mrow><mrow><mn>2</mn><mtext> A</mtext></mrow></mfrac><mo>=</mo><mn>5</mn><mtext> Ω</mtext></math>",
+      "speech": {
+        "english": "R equals E by I equals 10 volts by 2 amperes equals 5 ohms",
+        "original": "R बराबर E बटा I बराबर 10 वोल्ट बटा 2 ऐम्पियर बराबर 5 ओम",
+        "simple": "R बराबर E बटा I, यानी 10 वोल्ट बटा 2 ऐम्पियर, बराबर 5 ओम"
+      }
+    },
+    "f23": {
+      "mathml": "<math display=\"block\"><mi>P</mi><mo>=</mo><mi>I</mi><mi>E</mi><mo>=</mo><mo>(</mo><mn>2</mn><mtext> A</mtext><mo>)</mo><mo>(</mo><mn>10</mn><mtext> V</mtext><mo>)</mo><mo>=</mo><mn>20</mn><mtext> W</mtext></math>",
+      "speech": {
+        "english": "P equals I times E equals 2 amperes times 10 volts equals 20 watts",
+        "original": "P बराबर I गुणा E बराबर 2 ऐम्पियर गुणा 10 वोल्ट बराबर 20 वाट",
+        "simple": "P बराबर I गुणा E, यानी 2 ऐम्पियर गुणा 10 वोल्ट, बराबर 20 वाट"
+      }
+    }
+  },
+  "files": [
+    "img/sec-s10.jpg",
+    "img/sec-s9.jpg"
+  ],
+  "bytes": 238069
+}

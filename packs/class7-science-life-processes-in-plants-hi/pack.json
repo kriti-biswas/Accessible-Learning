@@ -1,0 +1,764 @@
+{
+  "schema": 1,
+  "id": "class7-science-life-processes-in-plants-hi",
+  "version": 4,
+  "title": "पादपों में जैव प्रक्रम",
+  "subject": "विज्ञान",
+  "grade": 7,
+  "lang": "hi-IN",
+  "quizLang": "hi-IN",
+  "source": {
+    "title": "NCERT Class 7 Science, Ch. 10 Life Processes in Plants (Curiosity / Jigyasa, 2024+)",
+    "copiedLevels": [
+      "english",
+      "original"
+    ],
+    "generatedBy": "global.anthropic.claude-opus-5-5",
+    "checkedBy": "global.anthropic.claude-haiku-5-5",
+    "generatedAt": "2026-12-21T09:49:01Z"
+  },
+  "review": {
+    "status": "pending",
+    "note": "quiz translation added; check it in the app"
+  },
+  "levels": [
+    {
+      "id": "english",
+      "label": "English — textbook",
+      "lang": "en-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "original",
+      "label": "हिंदी — पाठ्यपुस्तक",
+      "lang": "hi-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "simple",
+      "label": "आसान हिंदी — AI सरल रूप",
+      "lang": "hi-IN",
+      "source": "simplified"
+    }
+  ],
+  "defaultLevel": "simple",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": {
+        "english": "Introduction",
+        "original": "परिचय",
+        "simple": "शुरुआत"
+      },
+      "text": {
+        "english": "In Grade 6, we learnt that all living beings grow and need food for their growth. Also, in the previous chapter, we discussed the process through which animals obtain nutrition.\nWe know that animals eat food to grow, but what about plants? Have you ever seen plants eating food like animals do? As animals grow, their size and weight usually increase, and their bodies undergo various changes. What changes do you notice in plants when they grow?\nWe learnt that food provides nutrients like carbohydrates, fats, proteins, vitamins, and minerals, which, along with water, are all essential for growth. Let us explore how plants obtain nutrients for their growth.",
+        "original": "कक्षा 6 में हमने सीखा कि सभी सजीवों में वृद्धि होती है और उन्हें वृद्धि के लिए भोजन की आवश्यकता होती है। साथ ही पिछले अध्याय में हमने उस प्रक्रिया के विषय में भी चर्चा की जिसके द्वारा जंतु पोषण प्राप्त करते हैं।\nहम जानते हैं कि जंतु वृद्धि के लिए भोजन ग्रहण करते हैं परंतु पादपों में वृद्धि कैसे होती है? क्या आपने कभी जंतुओं की भाँति पादपों को भोजन ग्रहण करते देखा है? जंतुओं में वृद्धि होने पर सामान्यत: उनके आकार और भार में वृद्धि होती है तथा उनके शरीर में विविध परिवर्तन होते हैं। पादपों में वृद्धि होने पर आपको उनमें क्या परिवर्तन दिखाई देते हैं?\nहमने सीखा कि भोजन से हमें महत्वपूर्ण पोषक, जैसे — कार्बोहाइड्रेट, वसा, प्रोटीन, विटामिन और खनिज प्राप्त होते हैं। जल के साथ-साथ ये सब भी हमारी वृद्धि के लिए अनिवार्य होते हैं। आइए, अन्वेषण करें कि पादप अपनी वृद्धि के लिए किस प्रकार पोषक प्राप्त करते हैं?",
+        "simple": "कक्षा 6 में हमने पढ़ा था। सभी जीव बढ़ते हैं। बढ़ने के लिए उन्हें खाना चाहिए।\nपिछले पाठ में हमने पढ़ा कि जानवर पोषण कैसे पाते हैं। पोषण यानी शरीर के लिए ज़रूरी चीज़ें।\nजानवर बढ़ने के लिए खाना खाते हैं। पर पौधे क्या करते हैं? क्या आपने पौधों को जानवरों की तरह खाते देखा है?\nजानवर बढ़ते हैं तो उनका आकार और वज़न बढ़ता है। उनके शरीर में कई बदलाव आते हैं। पौधे बढ़ते हैं तो उनमें क्या बदलता है?\nखाने से हमें पोषक मिलते हैं। जैसे — कार्बोहाइड्रेट, वसा (चिकनाई), प्रोटीन, विटामिन और खनिज। पानी के साथ ये सब बढ़ने के लिए ज़रूरी हैं।\nआइए, जानें कि पौधे बढ़ने के लिए पोषक कैसे पाते हैं।"
+      }
+    },
+    {
+      "id": "s2",
+      "heading": {
+        "english": "How Do Plants Grow?",
+        "original": "पादपों में वृद्धि कैसे होती है?",
+        "simple": "पौधे कैसे बढ़ते हैं?"
+      },
+      "text": {
+        "english": "Look around your neighbourhood. Have you observed any changes in a plant during its life span? As a plant grows, new leaves and branches emerge, its height increases, and its stem thickens. What do you think causes these changes? Discuss with your friends and provide your explanation as well.\n“When we water plants regularly, they grow better. So, I think water also contributes to its growth.”\n“I think sunlight plays some role in the growth of plants.”\n“Maybe plants take up food from the soil through their roots.”\n“I think, maybe, ________ plays some role!”\nLet us perform an experiment to test some of these explanations.\nActivity 10.1: Let us test some explanations\nTake three earthen pots (or used bottles/containers) of the same size filled with garden soil. Plant saplings of similar sizes of a fast-growing plant like chilli or tomato in each pot (Fig. 10.1).\nLabel the pots A, B, and C.\nCount the number of leaves on each sapling and record your observations.\nPlace pot A in direct sunlight. Keep the soil in this pot slightly moist by adding an adequate amount of water every day (Fig. 10.1a).\nPlace pot B in direct sunlight, without adding water to the soil (Fig. 10.1b).\nPlace pot C in the dark. Keep the soil in this pot slightly moist by adding an adequate amount of water every day (Fig. 10.1c).\nObserve the plants for two weeks and record changes in their height, number of leaves, colour of leaves, and any other changes that may appear.\nRecord your observations in Table 10.1.\nWhat differences did you observe between the plants in the three pots?\nWhich pot has the plant with the maximum growth?\nWhich pot has the plant with the least growth?\nAnalyse the observations recorded in Table 10.1, and discuss them with your teacher and friends.\nYou are likely to find that the plant in Pot A, kept in direct sunlight with adequate water, grows better than the plant in Pot C, which gets adequate water but no sunlight. The plant in Pot B may have died as it did not get water even though it received adequate sunlight.\nWhat do you infer from the observations made in this activity? The results indicate that plants require both sunlight and water for their growth.\nFASCINATING FACTS\nफलकुसुमसंपदुचिता रोपणतो भवति केवलान्न यत:।\n“Trees do not produce fruits and flowers merely because they are planted.”\nThis line is from an ancient Indian text named Vrikshayurveda. It records useful observations about plant growth, soil, and agricultural practices to help improve crop health, growth and production. The knowledge in the text seems to be based on practical experiences and patterns seen over time. These ideas were then systematically documented to guide farming practices. For instance, there are references to different methods of organic manure preparation, such as mixing water, barley, and various seeds, like green, black, and horse grams.",
+        "original": "अपने आस-पास देखिए। क्या आपने पौधे के जीवनकाल में उसमें कुछ परिवर्तन देखे हैं? उदाहरणार्थ जब पौधे में वृद्धि होती है तो उसमें नवीन पत्तियाँ और शाखाएँ निकलती हैं तथा पौधे की लंबाई बढ़ती है और तना मोटा हो जाता है। आपके विचार से इन परिवर्तनों के क्या कारण हैं? इस विषय पर अपने मित्रों से चर्चा कीजिए और इन कारणों के स्पष्टीकरण भी दीजिए।\n“जब हम पौधे को नियमित रूप से सींचते हैं तो उसकी अच्छी वृद्धि होती है। अतः मुझे लगता है कि जल भी पौधे की वृद्धि में योगदान देता है।”\n“मेरे विचार से पौधों की वृद्धि में सूर्य के प्रकाश की कुछ भूमिका होती है।”\n“हो सकता है कि पौधे अपनी जड़ों के माध्यम से मिट्टी से भोजन ग्रहण करते हों।”\n“मेरे विचार से _____________ की कुछ भूमिका हो सकती है।”\nआइए, इनमें से कुछ कारणों की जाँच के लिए एक प्रयोग करें।\nक्रियाकलाप 10.1 — आइए, कुछ कारणों की जाँच के लिए परीक्षण करें\n• उद्यान की मिट्टी से भरे हुए एक जैसे तीन गमले लीजिए। आप गमलों के स्थान पर प्रयोग की गई बोतलें अथवा खाली डिब्बे भी ले सकते हैं। प्रत्येक गमले में एक ही पौधे के समान आमाप के तीव्र गति से वृद्धि करने वाले नवोद्भिद रोपिए, जैसे — टमाटर, मिर्च इत्यादि (चित्र 10.1)।\n• गमलों को ‘क’, ‘ख’ और ‘ग’ से नामांकित कीजिए।\n• प्रत्येक नवोद्भिद की पत्तियों की संख्या गिनिए और अपने अवलोकनों को अभिलेखित कीजिए।\n• गमला ‘क’ को सूर्य के प्रकाश में रखिए। इस गमले की मिट्टी में प्रतिदिन उपयुक्त जल डालकर इसमें हल्की नमी बनाए रखिए [चित्र 10.1(क)]।\n• गमला ‘ख’ को सूर्य के प्रकाश में रखिए परंतु इस गमले की मिट्टी में जल मत डालिए [चित्र 10.1(ख)]।\n• गमला ‘ग’ को अँधेरे स्थान में रखिए। इस गमले की मिट्टी में प्रतिदिन उपयुक्त मात्रा में जल डालकर इसमें हल्की नमी बनाए रखिए [चित्र 10.1(ग)]।\n• दो सप्ताह तक पौधों का अवलोकन कीजिए और उनकी ऊँचाई, पत्तियों की संख्या, पत्तियों के रंग और पौधों में दिखने वाले अन्य परिवर्तनों को भी अभिलेखित कीजिए।\n• अपने अवलोकनों को तालिका 10.1 में अभिलेखित कीजिए।\n• तीनों गमलों के पौधों में आपने क्या अंतर देखे?\n• किस गमले के पौधे में अधिकतम वृद्धि हुई है?\n• किस गमले के पौधे में सबसे कम वृद्धि हुई है?\nतालिका 10.1 में अभिलेखित अवलोकनों का विश्लेषण कीजिए और अपने शिक्षक और मित्रों के साथ इस विषय पर चर्चा कीजिए।\nसंभवत: आप पाएँगे कि उपयुक्त मात्रा में जलयुक्त किंतु अँधेरे में रखा गया गमला ‘ग’ की तुलना में सूर्य के प्रकाश में रखा गया उपयुक्त मात्रा में जलयुक्त गमला ‘क’ के पौधे में अधिक वृद्धि हुई। गमला ‘ख’ में लगाया गया पौधा संभवत: नष्ट हो गया होगा जिसे सूर्य का पर्याप्त प्रकाश तो मिला किंतु जल नहीं मिला।\nइस क्रियाकलाप में किए गए अवलोकनों से आप क्या निष्कर्ष निकालते हैं? इस क्रियाकलाप के परिणाम से यह प्रतीत होता है कि पौधों को अपनी वृद्धि के लिए जल एवं सूर्य के प्रकाश दोनों की आवश्यकता होती है।\nरोचक तथ्य\nफलकुसुमसंपदुचिता रोपणतो भवति केवलान्न यत:।\n‘वृक्ष फलों और फूलों का उत्पादन मात्र इसलिए नहीं करते हैं कि उन्हें रोपा गया है’\nयह उक्ति वृक्षायुर्वेद नामक प्राचीन भारतीय मूल ग्रंथ की है। इसमें पौधों की वृद्धि, मृदा और कृषि-पद्धतियों के विषय में उन उपयोगी अवलोकनों को अभिलेखित किया गया है जिनसे फसल-उत्पादन को उन्नत करने में सहायता मिलती है। इस ग्रंथ में उपलब्ध जानकारी प्रायोगिक अनुभवों और लंबे समय में देखे गए प्रतिरूपों (पैटर्न) पर आधारित प्रतीत होती है। इन विचारों को कृषि-पद्धतियों के संबंध में मार्गदर्शन के लिए व्यवस्थित रूप से प्रलेखित किया गया था। उदाहरण के लिए इसमें जल, जौ, मूंग, उड़द और कुल्थी जैसे बीजों के मिश्रण से जैविक खाद तैयार करने के अनेक संदर्भ उपलब्ध हैं।",
+        "simple": "अपने आस-पास के पौधे देखो। पौधा बढ़ता है तो उसमें बदलाव आते हैं।\nनई पत्तियाँ और डालियाँ निकलती हैं। पौधा लंबा होता है। उसका तना मोटा होता है।\nये बदलाव क्यों होते हैं? बच्चों ने अलग-अलग सोचा:\n• एक ने कहा — रोज़ पानी देने से पौधा अच्छा बढ़ता है। तो पानी ज़रूरी है।\n• दूसरे ने कहा — धूप की भी कोई भूमिका है।\n• तीसरे ने कहा — शायद पौधे जड़ों से मिट्टी का खाना लेते हैं।\nआओ, एक प्रयोग से जाँचें।\nप्रयोग 10.1:\n• एक जैसे तीन गमले लो। उनमें बगीचे की मिट्टी भरो। पुरानी बोतल या डिब्बा भी चलेगा।\n• हर गमले में एक जैसा छोटा पौधा लगाओ। जैसे मिर्च या टमाटर। ये जल्दी बढ़ते हैं।\n• गमलों पर नाम लिखो — क, ख और ग।\n• हर पौधे की पत्तियाँ गिनो और लिख लो।\n• गमला क: सीधी धूप में रखो। रोज़ सही मात्रा में पानी दो। मिट्टी हल्की गीली रहे।\n• गमला ख: सीधी धूप में रखो। पानी मत दो।\n• गमला ग: अँधेरे में रखो। रोज़ सही मात्रा में पानी दो।\n• दो हफ़्ते तक देखो। पौधे की ऊँचाई लिखो। पत्तियों की गिनती और रंग लिखो। दूसरे बदलाव भी लिखो।\nनतीजा:\n• गमला क (धूप + पानी) का पौधा सबसे अच्छा बढ़ता है।\n• गमला ग (पानी है, धूप नहीं) का पौधा कम बढ़ता है।\n• गमला ख (धूप है, पानी नहीं) का पौधा शायद मर जाता है।\nमतलब — पौधे को बढ़ने के लिए धूप और पानी दोनों चाहिए।\nरोचक बात:\nवृक्षायुर्वेद भारत की एक पुरानी किताब है। उसमें लिखा है — ‘पेड़ सिर्फ़ लगाने से फल-फूल नहीं देते।’\nइस किताब में पौधों की बढ़त, मिट्टी और खेती की बातें हैं। इनसे फसल अच्छी होती है।\nये बातें लंबे समय के अनुभव से सीखी गईं। फिर खेती में मदद के लिए इन्हें लिखा गया।\nजैसे, इसमें जैविक खाद बनाने के तरीके हैं। पानी, जौ, मूंग, उड़द और कुल्थी मिलाकर खाद बनती है।"
+      },
+      "example": {
+        "english": "Pot A: sunlight + water → best growth\nPot C: water, no sunlight → less growth\nPot B: sunlight, no water → plant may die",
+        "original": "गमला ‘क’: सूर्य का प्रकाश + जल → अधिक वृद्धि\nगमला ‘ग’: जल, सूर्य का प्रकाश नहीं → कम वृद्धि\nगमला ‘ख’: सूर्य का प्रकाश, जल नहीं → पौधा संभवत: नष्ट",
+        "simple": "धूप + पानी → पौधा अच्छा बढ़ा\nपानी, पर धूप नहीं → कम बढ़ा\nधूप, पर पानी नहीं → पौधा शायद मर गया"
+      },
+      "image": "img/sec-s2.jpg",
+      "imageAlt": {
+        "english": "The picture shows three potted plants. Pot ka in direct sunlight is watered, pot kha in sunlight gets no water, and pot ga is watered but kept inside a dark box.",
+        "original": "चित्र में तीन गमले हैं। सीधे सूर्य के प्रकाश में रखे गमले ‘क’ को जल दिया जा रहा है, गमला ‘ख’ धूप में है पर जलरहित है, और गमला ‘ग’ अँधेरे डिब्बे में रखा जलयुक्त गमला है।",
+        "simple": "चित्र में तीन गमले हैं। गमला क धूप में है और उसे पानी मिलता है। गमला ख धूप में है पर उसे पानी नहीं मिलता। गमला ग अँधेरे में है और उसे पानी मिलता है।"
+      }
+    },
+    {
+      "id": "s3",
+      "heading": {
+        "english": "How Do Plants Get Food?",
+        "original": "पादप भोजन कैसे प्राप्त करते हैं?",
+        "simple": "पौधों को खाना कैसे मिलता है?"
+      },
+      "text": {
+        "english": "We know that animals get their food from plants, either directly by eating plants or indirectly by eating animals that in turn eat plants for their nutrition and growth. But how do plants obtain the food they need to grow? Unlike animals, plants do not eat food.\n10.2.1 Leaves: the ‘food factories’ of plants\nPlants store food in the form of starch, a type of carbohydrate. This starch is produced in the leaves of a plant which, by design, are generally broad and flat. These are mostly green because of the presence of a green pigment called chlorophyll, that helps in capturing sunlight efficiently.\nLet us find out the role chlorophyll plays in the preparation of food in the form of starch in plants.\nActivity 10.2: Let us check (demonstration activity)\nThe teacher may demonstrate this activity.\nKeep a leaf in boiling water for five minutes to soften it.\nDip this leaf in a test tube containing alcohol.\nPlace the test tube in a beaker containing boiling water. Wait until the leaf becomes colourless (Fig. 10.2a).\nTake out the leaf and place it on a plate.\nNow, put a few drops of diluted iodine solution with the help of a dropper on the decolourised leaf (Fig. 10.2b). Wait for a few minutes and observe.\nIf the colour of the leaf changes to blue-black, it indicates the presence of starch.\nCaution — Alcohol should never be placed near a heat source directly, as it is highly flammable and can easily lead to fire and burns.\nDIVE DEEPER\nDid you wonder why we decolourise the leaf in the beginning of this activity?\nDecolourisation of a leaf enables us to easily observe colour change and, thus, the presence of starch.",
+        "original": "हम जानते हैं कि जंतु अपने पोषण और वृद्धि के लिए प्रत्यक्ष रूप से पादपों को खाकर अथवा परोक्ष रूप से पौधे खाने वाले जंतुओं को खाकर पौधों पर निर्भर होते हैं। इसके साथ ही पादप अपनी वृद्धि के लिए आवश्यक भोजन कैसे प्राप्त करते हैं? जंतुओं की भाँति पौधे भोजन नहीं खाते हैं।\n10.2.1 पत्तियाँ — पौधों की ‘भोजन निर्माणशाला’\nपौधे भोजन का भंडारण मंड (स्टार्च) के रूप में करते हैं जो एक प्रकार का कार्बोहाइड्रेट है। मंड का उत्पादन पौधों की पत्तियों में होता है जिनकी संरचना सामान्यत: चौड़ी और चपटी होती है। पत्तियाँ पर्णहरित (क्लोरोफिल) नामक हरित वर्णक की उपस्थिति के कारण अधिकांशत: हरी होती हैं। पर्णहरित की उपस्थिति सूर्य के प्रकाश को प्रभावी रूप से प्रग्रहण करने में सहायता करती है।\nआइए, पता लगाएँ कि मंड के रूप में भोजन निर्मित करने में पर्णहरित की क्या भूमिका है?\nक्रियाकलाप 10.2 — आइए, जाँच करें (निदर्शन क्रियाकलाप)\nइस क्रियाकलाप का निदर्शन शिक्षक के द्वारा किया जा सकता है।\n• एक पत्ती को नरम करने के लिए 5 मिनट तक पानी में उबालिए।\n• एक परखनली में एल्कोहॉल लें और उसमें पत्ती को डुबाइए।\n• उबलते हुए जल वाले बीकर में परखनली को रखिए। पत्ती के वर्ण-विहीन होने तक प्रतीक्षा कीजिए [चित्र 10.2 (क)]।\n• पत्ती को बाहर निकाल लीजिए और उसे एक प्लेट पर रख दीजिए।\n• अब एक बिंदुपाती (ड्रॉपर) की सहायता से वर्णविहीन पत्ती पर आयोडीन के तनुकृत विलयन की कुछ बूँदें डालिए [चित्र 10.2 (ख)]। कुछ मिनट प्रतीक्षा कीजिए और अवलोकन करिए।\n• यदि पत्ती का वर्ण परिवर्तित होकर नीला-काला हो जाता है तो यह पत्ती में मंड की उपस्थिति को इंगित करता है।\nसावधानी — एल्कोहॉल को कदापि ऊष्मा के स्रोत के पास नहीं रखें क्योंकि यह अत्यधिक ज्वलनशील द्रव पदार्थ होता है और सरलता से आग पकड़ सकता है और जला सकता है।\nगहन चिंतन\nक्या आपको आश्चर्य हुआ कि इस क्रियाकलाप के आरंभ में हमने पत्ती को वर्णविहीन क्यों किया?\nपत्ती के वर्णविहीन होने पर उसमें वर्ण-परिवर्तन तथा मंड की उपस्थिति का अवलोकन स्पष्ट रूप से किया जा सकता है।",
+        "simple": "जानवर अपना खाना पौधों से पाते हैं। कुछ जानवर सीधे पौधे खाते हैं। कुछ उन जानवरों को खाते हैं जो पौधे खाते हैं।\nपर पौधे जानवरों की तरह खाना नहीं खाते। तो उन्हें खाना कैसे मिलता है?\nपत्तियाँ — पौधे की रसोई\nपौधे अपना खाना मंड के रूप में जमा करते हैं। मंड को स्टार्च भी कहते हैं। यह एक तरह का कार्बोहाइड्रेट है।\nयह मंड पत्तियों में बनता है। पत्तियाँ आमतौर पर चौड़ी और चपटी होती हैं।\nज़्यादातर पत्तियाँ हरी होती हैं। इनमें एक हरा रंग होता है। इसे पर्णहरित या क्लोरोफिल कहते हैं।\nपर्णहरित धूप को अच्छी तरह पकड़ता है।\nप्रयोग 10.2: पत्ती में मंड की जाँच (शिक्षक करके दिखाएँगे)\n• पत्ती को 5 मिनट पानी में उबालो। इससे वह नरम हो जाती है।\n• पत्ती को एल्कोहॉल वाली परखनली में डालो। परखनली कांच की पतली नली होती है।\n• परखनली को उबलते पानी वाले बीकर में रखो। पत्ती का रंग उड़ने तक रुको।\n• पत्ती निकालकर प्लेट पर रखो।\n• ड्रॉपर से पत्ती पर हल्के आयोडीन घोल की कुछ बूँदें डालो। कुछ मिनट रुककर देखो।\n• पत्ती नीली-काली हो जाए तो उसमें मंड है।\nसावधान! एल्कोहॉल को कभी सीधे आग के पास मत रखो। यह बहुत जल्दी आग पकड़ता है। इससे आग लग सकती है और तुम जल सकते हो।\nसोचो: पहले पत्ती का रंग क्यों हटाया?\nरंग हटाने से रंग का बदलना साफ़ दिखता है। इससे मंड है या नहीं, यह आसानी से पता चलता है।"
+      },
+      "example": {
+        "english": "Leaf + diluted iodine solution → blue-black colour = starch present",
+        "original": "पत्ती + आयोडीन का तनुकृत विलयन → नीला-काला रंग = मंड उपस्थित",
+        "simple": "पत्ती + आयोडीन → नीला-काला रंग = मंड है"
+      },
+      "image": "img/sec-s3.jpg",
+      "imageAlt": {
+        "english": "The picture shows a leaf inside a test tube filled with alcohol. The test tube stands in a beaker of water kept on a wire gauze, heated by a spirit lamp below.",
+        "original": "चित्र में एल्कोहॉल से भरी परखनली में एक पत्ती रखी है। परखनली पानी भरे बीकर में है, जो तार जाली पर रखा है और नीचे स्पिरिट लैंप से गरम किया जा रहा है।",
+        "simple": "चित्र में एक पत्ती परखनली में है। परखनली में एल्कोहॉल है। परखनली पानी के बीकर में रखी है। नीचे स्पिरिट लैंप जल रहा है।"
+      }
+    },
+    {
+      "id": "s4",
+      "heading": {
+        "english": "Sunlight, Chlorophyll and Starch",
+        "original": "सूर्य का प्रकाश, पर्णहरित और मंड",
+        "simple": "धूप, हरा रंग और मंड"
+      },
+      "text": {
+        "english": "In Activity 10.1, we have learnt that water and sunlight are essential for plant growth. In Activity 10.2, we have discovered that green leaves store starch as food.\nBhaskar loves gardening during his free time. Being a curious student, he often looks around his garden and wonders how plants produce food. From his experiences, Bhaskar knows that water and sunlight are essential for plant growth. But he wonders if sunlight contributes to the production of food in the form of starch in plants.\nHow does sunlight contribute in the production of starch in plants?\nActivity 10.3: Let us check\nBhaskar took a leaf having both green and non-green patches from each of two similar potted plants — one kept in sunlight and the other kept in the dark for 36 hours. He wanted to compare the leaves before and after the starch test.\nHe made a sketch of the leaves to record the location of the green and the non-green patches on them with the help of a tracing paper. After that, he performed an iodine test (as shown in Activity 10.2) on the leaves. Bhaskar recorded his observations in Table 10.2.\nIn Table 10.2, Bhaskar recorded a blue-black colour (indicating the presence of starch) on the green patches of the leaf obtained from the plant placed in sunlight. Bhaskar also recorded that the leaf obtained from the plant kept in the dark does not show a blue-black colour, even on the green patches, indicating that no starch has been produced. Non-green patches of the leaf obtained from the plant placed in sunlight do not turn blue-black. Does it indicate that there is no chlorophyll present in those patches? The non-green patches may not have sufficient chlorophyll to prepare enough starch to be detected using the iodine test.\nFASCINATING FACTS\nSome plant leaves appear red, violet, or brown because they contain more of these coloured pigments than the green-coloured chlorophyll. This hides the green colour. Some of these pigments also help in photosynthesis. You can use an iodine test to check for the presence of starch in these leaves, indicating that photosynthesis has indeed taken place.\nWhat do we infer from the observations listed in Table 10.2? As we know, leaves are mostly green because of the presence of chlorophyll. We have also seen that the starch is produced where green patches of the leaf are present. We can infer that chlorophyll helps in preparing starch in the presence of sunlight. In fact, it is essential for the preparation of starch. Hence, the leaves are also called ‘food factories’ of plants.\nWhat else is essential for the preparation of food in plants? Let us find out.",
+        "original": "क्रियाकलाप 10.1 में हमने सीखा कि पौधों की वृद्धि के लिए जल और सूर्य का प्रकाश अनिवार्य है। क्रियाकलाप 10.2 के द्वारा हमने पता लगाया कि हरी पत्तियाँ भोजन के रूप में मंड का भंडारण करती हैं।\nभास्कर अपने अवकाश के समय में बागवानी करना पसंद करता है। एक जिज्ञासु विद्यार्थी होने के कारण वह अपने उद्यान में चारों ओर देख कर प्राय: चकित होता है कि पौधे भोजन का उत्पादन कैसे करते हैं। भास्कर अपने अनुभव से जानता है कि पौधे की वृद्धि के लिए जल और सूर्य का प्रकाश अनिवार्य है परंतु वह यह जानने के लिए उत्सुक है कि क्या सूर्य का प्रकाश पौधों में भोजन (मंड) के उत्पादन में योगदान देता है?\nसूर्य का प्रकाश पौधों में मंड के उत्पादन में किस प्रकार योगदान देता है?\nक्रियाकलाप 10.3 — आइए, जाँच करें\nभास्कर ने अलग-अलग गमलों में लगे दो एक जैसे पौधों की हरित और अहरित धब्बों वाली एक-एक पत्ती ली। दोनों गमलों में से एक गमले को सूर्य के प्रकाश में रखा गया था और दूसरे गमले को अँधेरे स्थान पर 36 घंटों तक रखा गया था। वह मंड-परीक्षण से पहले और बाद में पत्तियों की तुलना करना चाहता था।\nउसने ट्रेसिंग पेपर की सहायता से पत्तियों के हरित और अहरित भागों के स्थान को अभिलेखित करने के लिए चित्र बनाए। इसके बाद उसने पत्तियों पर आयोडीन परीक्षण किया (क्रियाकलाप 10.2 में दर्शाए अनुसार)। भास्कर ने अपने अवलोकनों को तालिका 10.2 में अभिलेखित किया।\nतालिका 10.2 में भास्कर ने अभिलेखित किया कि सूर्य के प्रकाश में रखे पौधे से प्राप्त पत्ती के हरित धब्बे नीले-काले रंग के हो गए जो मंड की उपस्थिति का संकेत देते हैं। भास्कर ने यह भी अभिलेखित किया कि अँधेरे स्थान में रखे पौधे की पत्ती के हरित धब्बों पर नीला-काला रंग दिखाई नहीं दिया जो इंगित करता है कि इसमें मंड नहीं बना है। सूर्य के प्रकाश में रखे गए पौधे से ली गई पत्ती के अहरित धब्बे नीले-काले रंग के नहीं हुए। क्या यह इंगित करता है कि उन धब्बों में पर्णहरित उपस्थित नहीं है? संभवत: इन अहरित धब्बों में आयोडीन परीक्षण के द्वारा पता लगाए जाने के लिए पर्याप्त मंड तैयार करने हेतु उचित मात्रा में पर्णहरित नहीं है।\nरोचक तथ्य\nकुछ पौधों की पत्तियाँ लाल, बैंगनी अथवा भूरी दिखाई देती हैं क्योंकि उनमें हरे रंग के पर्णहरित की अपेक्षा इन रंगों के वर्णक अधिक होते हैं। ये हरे रंग को दबा देते हैं। इनमें से कुछ वर्णक प्रकाश संश्लेषण में भी सहायक होते हैं। आप इन पत्तियों में मंड की उपस्थिति का पता लगाने के लिए आयोडीन परीक्षण कर सकते हैं जो इंगित करता है कि वास्तव में प्रकाश संश्लेषण हुआ है।\nतालिका 10.2 में सूचीबद्ध अवलोकनों से हम क्या निष्कर्ष निकाल सकते हैं? जैसा कि हम जानते हैं पर्णहरित की उपस्थिति के कारण अधिकतर पत्तियाँ हरी होती हैं। हमने यह भी देखा कि पत्तियों के हरे भाग में मंड का उत्पादन होता है। हम निष्कर्ष निकाल सकते हैं कि सूर्य के प्रकाश की उपस्थिति में पर्णहरित मंड निर्मित होता है। वास्तव में मंड के निर्माण के लिए यह अनिवार्य है इसीलिए पत्तियों को पौधों की ‘भोजन-निर्माण-शाला’ (फूड फैक्ट्री) भी कहा जाता है।\nपौधों द्वारा भोजन निर्मित करने के लिए और क्या अनिवार्य है? आइए, पता लगाते हैं।",
+        "simple": "प्रयोग 10.1 से पता चला: पौधे को बढ़ने के लिए पानी और धूप चाहिए।\nप्रयोग 10.2 से पता चला: हरी पत्तियों में मंड के रूप में खाना जमा होता है।\nभास्कर को खाली समय में बागवानी पसंद है। वह सोचता है कि पौधे खाना कैसे बनाते हैं।\nउसका सवाल है — क्या धूप से पौधे में मंड बनता है?\nप्रयोग 10.3:\n• भास्कर ने गमलों में लगे दो एक जैसे पौधे लिए।\n• एक पौधा धूप में रखा था। दूसरा 36 घंटे अँधेरे में रखा था।\n• दोनों से एक-एक पत्ती ली। इन पत्तियों पर हरे और बिना हरे धब्बे थे।\n• ट्रेसिंग पेपर से उसने पत्तियों का चित्र बनाया। इससे धब्बों की जगह दर्ज हो गई।\n• फिर उसने पत्तियों पर आयोडीन से जाँच की।\nनतीजा:\n• धूप वाली पत्ती के हरे धब्बे नीले-काले हुए। यानी वहाँ मंड बना।\n• अँधेरे वाली पत्ती के हरे धब्बे भी नीले-काले नहीं हुए। यानी मंड नहीं बना।\n• धूप वाली पत्ती के बिना हरे धब्बे नीले-काले नहीं हुए।\nक्या वहाँ पर्णहरित बिल्कुल नहीं है? शायद वहाँ पर्णहरित बहुत कम है। इतना कम कि आयोडीन से दिखने लायक मंड नहीं बनता।\nरोचक बात:\nकुछ पत्तियाँ लाल, बैंगनी या भूरी दिखती हैं। उनमें इन रंगों के वर्णक ज़्यादा होते हैं। वर्णक यानी रंग देने वाली चीज़।\nये वर्णक हरे रंग को छिपा देते हैं। इनमें से कुछ भी खाना बनाने में मदद करते हैं।\nआयोडीन जाँच से इन पत्तियों में भी मंड मिल सकता है। इससे पता चलता है कि खाना सच में बना।\nहमने क्या सीखा?\nपत्ती का हरा रंग पर्णहरित से होता है। मंड वहीं बनता है जहाँ पत्ती हरी है।\nपर्णहरित धूप में मंड बनाने में मदद करता है। मंड बनने के लिए यह ज़रूरी है।\nइसीलिए पत्तियों को पौधे की ‘भोजन बनाने की फ़ैक्टरी’ कहते हैं।\nखाना बनाने के लिए और क्या चाहिए? आगे देखते हैं।"
+      },
+      "example": {
+        "english": "Table 10.2:\n1. Plant kept in sunlight: green and non-green patches on the leaf → green patches of leaf turned blue-black\n2. Plant kept in the dark: green and non-green patches on the leaf → no change in colour",
+        "original": "तालिका 10.2:\n1. सूर्य के प्रकाश में रखा पौधा: पत्ती पर हरित और अहरित रंग के धब्बे हैं → पत्ती के हरित धब्बे नीले-काले रंग के हो गए\n2. अँधेरे में रखा पौधा: पत्ती पर हरित और अहरित रंग के धब्बे हैं → रंग में कोई परिवर्तन नहीं हुआ",
+        "simple": "धूप वाला पौधा: हरे धब्बे → नीले-काले (मंड बना)\nअँधेरे वाला पौधा: रंग नहीं बदला (मंड नहीं बना)\nहरा रंग + धूप → मंड"
+      },
+      "image": "img/sec-s4.jpg",
+      "imageAlt": {
+        "english": "The picture shows leaves with green and non-green patches before and after the iodine test. In the top row the green patches turn blue-black. In the bottom row the leaf stays yellowish with no blue-black colour.",
+        "original": "चित्र में आयोडीन परीक्षण से पहले और बाद की पत्तियाँ हैं। ऊपर की पत्ती पर हरित और अहरित धब्बे हैं, परीक्षण के बाद हरित धब्बे नीले-काले हो गए। नीचे की पत्ती परीक्षण के बाद पीली ही रही।",
+        "simple": "चित्र में हरे और सफेद धब्बों वाली पत्तियाँ हैं। आयोडीन डालने पर ऊपर वाली पत्ती के हरे भाग नीले-काले हो गए। नीचे वाली पत्ती पीली ही रही।"
+      }
+    },
+    {
+      "id": "s5",
+      "heading": {
+        "english": "Role of Air in Preparing Food",
+        "original": "भोजन निर्मित करने में वायु की भूमिका",
+        "simple": "खाना बनाने में हवा का काम"
+      },
+      "text": {
+        "english": "“While reading contributions of scientists in plant nutrition, my sister told me that air plays a role in the process of food preparation in plants.”\nWhich gas from the air is essential in the process of food preparation in plants?\nActivity 10.4: Let us experiment (demonstration activity)\nThe teacher may demonstrate this activity.\nTake a potted green plant and keep it in the dark for two to three days to allow it to destarch (i.e., lose any stored starch). Then, locate one leaf of this plant for this experiment.\nTake a wide-mouthed bottle and pour some caustic soda (sodium hydroxide) into it (caustic soda absorbs carbon dioxide from the air).\nCaution — Caustic soda is a strong chemical that can cause skin burns; only teachers should handle it.\nInsert half of the destarched leaf into the bottle through a split cork, leaving the other half of the leaf outside, and place the bottle as shown in Fig. 10.3a.\nPlace the set-up in sunlight for a few hours.\nObserve and record the availability of water, sunlight, chlorophyll, and carbon dioxide in Table 10.3.\nRemove the leaf and test it for starch using the iodine test, as was done in Activity 10.2.\nRecord your observations in Table 10.3.\nWe notice that the part of the leaf that was outside the bottle turns blue-black, indicating the presence of starch. However, the part of the leaf inside the bottle does not turn blue-black in colour, indicating that food is not made in that part of the leaf. This is because the caustic soda solution inside the flask absorbs the carbon dioxide present in the air. What does this experiment show?\nThis experiment shows that carbon dioxide present in the air is essential for plants to prepare starch.\nBased on Activities 10.3 and 10.4, what do you conclude? Which part of the plant is involved in the synthesis of starch?\nBased on our learnings so far, we have found that sunlight, water, chlorophyll and carbon dioxide are essential for the synthesis of food in plants. This process by which plants prepare food in the presence of sunlight and chlorophyll is called photosynthesis. A leaf is the primary site for photosynthesis. Do other green parts of the plant also perform photosynthesis? Yes, other parts of the plants which have chlorophyll also perform photosynthesis.",
+        "original": "“पौधों के पोषण में वैज्ञानिकों के योगदान के विषय में पढ़ते हुए मेरी बहन ने बताया कि पौधों में भोजन निर्माण की प्रक्रिया में वायु की भूमिका रहती है।”\nपौधों द्वारा भोजन निर्माण की प्रक्रिया के अंतर्गत वायु में उपस्थित कौन-सी गैस अनिवार्य है?\nक्रियाकलाप 10.4 — आइए, जाँच करें (निदर्शन क्रियाकलाप)\nइस क्रियाकलाप का निदर्शन शिक्षक द्वारा किया जा सकता है।\n• गमले में लगा एक हरा पौधा लीजिए और उसे दो से तीन दिन के लिए अँधेरे में रखिए जिससे वह मंड रहित हो जाए (अर्थात यदि भंडारित मंड हो तो वह पौधे द्वारा उपयोग के पश्चात समाप्त हो जाए)। तत्पश्चात यह प्रयोग करने के लिए इस पौधे की एक पत्ती लीजिए।\n• एक चौड़े मुँह वाली बोतल लीजिए और उसमें थोड़ा कास्टिक सोडा (सोडियम हाइड्रॉक्साइड) डालिए (यह वायु से कार्बन डाइऑक्साइड अवशोषित कर लेता है)।\nसावधानी — कास्टिक सोडा एक प्रबल रसायन है जिससे त्वचा जल सकती है। इस रसायन का प्रयोग केवल शिक्षकों द्वारा ही किया जाए।\n• विपाटित कॉर्क के माध्यम से मंडरहित पत्ती का आधा भाग बोतल के अंदर और शेष आधा भाग बोतल के बाहर रखिए और बोतल को चित्र 10.3(क) में दर्शाए अनुसार रखिए।\n• इस व्यवस्थापन को कुछ घंटों के लिए सूर्य के प्रकाश में रखिए।\n• अवलोकन कीजिए और तालिका 10.3 में जल, सूर्य के प्रकाश, पर्णहरित और कार्बन डाइऑक्साइड की उपलब्धता को अभिलेखित कीजिए।\n• पत्ती को तोड़ लीजिए और क्रियाकलाप 10.2 में किए गए अनुसार आयोडीन परीक्षण का उपयोग करके मंड की उपस्थिति की जाँच कीजिए।\n• अपने अवलोकन तालिका 10.3 में अभिलेखित कीजिए।\nहमने देखा कि पत्ती का जो भाग बोतल के बाहर है वह नीला-काला हो गया है। यह मंड की उपस्थिति को दर्शाता है। इसके अतिरिक्त पत्ती का जो भाग बोतल के अंदर है उसका रंग नीला-काला नहीं होता है। यह दर्शाता है कि पत्ती के उस भाग में भोजन नहीं बना है। ऐसा इसलिए संभव है क्योंकि बोतल के अंदर रखा कास्टिक सोडा विलयन वायु में उपस्थित कार्बन डाइऑक्साइड को अवशोषित कर लेता है। यह प्रयोग क्या दर्शाता है?\nयह प्रयोग दर्शाता है कि मंड बनाने के लिए वायु में उपस्थित कार्बन डाइऑक्साइड पौधों के लिए अनिवार्य है।\nक्रियाकलाप 10.3 और 10.4 के आधार पर आप क्या निष्कर्ष निकालेंगे? पौधे का कौन-सा भाग मंड के संश्लेषण में सम्मिलित है?\nअब तक हमने जो सीखा है उसके आधार पर हमने पाया है कि पौधों में भोजन के संश्लेषण के लिए सूर्य का प्रकाश, जल, पर्णहरित और कार्बन डाइऑक्साइड अनिवार्य हैं। यह प्रक्रिया जिसके द्वारा पौधे सूर्य के प्रकाश और पर्णहरित की उपस्थिति में भोजन निर्मित करते हैं, वह प्रकाश संश्लेषण कहलाती है। पत्ती प्रकाश संश्लेषण का प्रमुख स्थान है। क्या पौधे के अन्य हरे भाग भी प्रकाश संश्लेषण करते हैं? हाँ, पौधे के अन्य भाग जिनमें पर्णहरित होता है, वे भी प्रकाश संश्लेषण करते हैं।",
+        "simple": "एक बच्चे की बहन ने बताया — पौधे का खाना बनाने में हवा का भी काम है।\nहवा की कौन-सी गैस ज़रूरी है? आओ, जाँचें।\nप्रयोग 10.4 (शिक्षक करके दिखाएँगे):\n• एक हरे पौधे का गमला 2-3 दिन अँधेरे में रखो। इससे पौधे में जमा मंड खत्म हो जाता है।\n• फिर इस पौधे की एक पत्ती चुनो।\n• एक चौड़े मुँह की बोतल लो। उसमें थोड़ा कास्टिक सोडा डालो। इसे सोडियम हाइड्रॉक्साइड भी कहते हैं।\n• कास्टिक सोडा हवा से कार्बन डाइऑक्साइड सोख लेता है।\nसावधान! कास्टिक सोडा तेज़ रसायन है। इससे त्वचा जल सकती है। इसे सिर्फ़ शिक्षक ही छुएँ।\n• पत्ती का आधा भाग बोतल के अंदर डालो। बाकी आधा बाहर रहे। इसके लिए बीच से चिरा कॉर्क लगाओ।\n• इसे कुछ घंटे धूप में रखो।\n• फिर पत्ती तोड़कर आयोडीन से मंड की जाँच करो।\nनतीजा:\n• बोतल के बाहर वाला भाग नीला-काला हुआ। यानी वहाँ मंड बना।\n• बोतल के अंदर वाला भाग नीला-काला नहीं हुआ। यानी वहाँ खाना नहीं बना।\n• क्यों? अंदर कास्टिक सोडा ने हवा की कार्बन डाइऑक्साइड सोख ली।\nमतलब — मंड बनाने के लिए हवा की कार्बन डाइऑक्साइड ज़रूरी है।\nपौधे को खाना बनाने के लिए चार चीज़ें चाहिए: धूप, पानी, पर्णहरित और कार्बन डाइऑक्साइड।\nपौधे धूप और पर्णहरित की मदद से खाना बनाते हैं। इसे प्रकाश संश्लेषण कहते हैं।\nपत्ती खाना बनाने की मुख्य जगह है।\nपौधे के दूसरे भाग भी खाना बनाते हैं, अगर उनमें पर्णहरित हो।"
+      },
+      "example": {
+        "english": "Part of the leaf outside the bottle: water, chlorophyll, sunlight, carbon dioxide → starch present (Yes)\nPart of the leaf inside the bottle: water, chlorophyll, sunlight, but no carbon dioxide → starch present (No)",
+        "original": "पत्ती का वह भाग जो बोतल के बाहर है: जल, पर्णहरित, सूर्य का प्रकाश, कार्बन डाइऑक्साइड → मंड उपस्थित (हाँ)\nपत्ती का वह भाग जो बोतल के अंदर है: जल, पर्णहरित, सूर्य का प्रकाश, कार्बन डाइऑक्साइड नहीं → मंड उपस्थित (नहीं)",
+        "simple": "बाहर वाला भाग: धूप + पानी + पर्णहरित + कार्बन डाइऑक्साइड → मंड बना\nअंदर वाला भाग: कार्बन डाइऑक्साइड नहीं → मंड नहीं बना"
+      }
+    },
+    {
+      "id": "s6",
+      "heading": {
+        "english": "Oxygen Is Released",
+        "original": "ऑक्सीजन की निर्मुक्ति",
+        "simple": "पौधे ऑक्सीजन छोड़ते हैं"
+      },
+      "text": {
+        "english": "So far, we have learnt that plants take in carbon dioxide from the air and water, and use sunlight to prepare their food by the process of photosynthesis. But have you ever thought about what more happens during this process? Do plants only take in substances from their surroundings, or do they also release something? Let us explore this through an experiment performed by Barkha didi.\nActivity 10.5: Let us explore\nLook at Fig. 10.4. Compare the two set-ups labelled as A and B, and analyse.\nIn Fig. 10.4, set-up A is placed in sunlight, and set-up B is placed in the dark. What difference do you observe in the two set-ups? Do you observe air bubbles emerging in the inverted test tube in set-up A? The gas produced in this set-up caused bubbles to emerge and get accumulated in the inverted test tube. Which gas is this?\nWhen sufficient gas was accumulated in the inverted test tube, Barkha didi placed her thumb on the mouth of the test tube while taking the test tube off the set-up. She then quickly inserted a lit matchstick into the tube and the matchstick produced an intense flame.\nShe inferred that the gas in the test tube is rich in oxygen. It indicates that oxygen is released during the process of photosynthesis. It also indicates that photosynthesis occurs in the presence of sunlight.\n“Oh yes! I remember. In our science lab, I have seen a similar set-up placed under sunlight near a window.”\nBased on Barkha didi’s experiment, we can conclude that oxygen is released during photosynthesis.",
+        "original": "यहाँ हमने यह सीखा है कि पौधे प्रकाश संश्लेषण की प्रक्रिया द्वारा अपना भोजन निर्मित करने के लिए जल, सूर्य का प्रकाश और वायु से कार्बन डाइऑक्साइड लेते हैं। परंतु क्या आपने कभी सोचा है कि इस प्रक्रिया के दौरान और क्या होता है? क्या पौधे अपने परिवेश से पदार्थों को केवल ग्रहण करते हैं अथवा वे कुछ निर्मुक्त भी करते हैं। आइए, बरखा दीदी द्वारा किए गए एक क्रियाकलाप के द्वारा इसका पता लगाएँ।\nक्रियाकलाप 10.5 — आइए, पता लगाएँ\n• चित्र 10.4 को देखिए। ‘क’ और ‘ख’ के रूप में नामांकित दोनों व्यवस्थापनों की तुलना कीजिए और विश्लेषण कीजिए।\n• चित्र 10.4 में व्यवस्थापन ‘क’ सूर्य के प्रकाश में रखा गया है और व्यवस्थापन ‘ख’ अँधेरे में रखा गया है। इन दोनों व्यवस्थापनों में आप क्या अंतर देखते हैं? क्या आप सूर्य के प्रकाश में रखे गए व्यवस्थापन ‘क’ में उलट कर रखी परखनली से निकलते हुए वायु के बुलबुले देखते हैं? इस व्यवस्थापन में उत्पन्न गैस के कारण बुलबुले निकले और उलट कर रखी गई परखनली में एकत्रित हो गए। यह कौन-सी गैस है?\nजब उलट कर रखी गई परखनली में गैस एकत्रित हो गई तो बरखा दीदी ने परखनली के मुँह पर अपना अँगूठा रख कर उसे बंद कर दिया और परखनली को व्यवस्थापन से बाहर निकाल दिया। उन्होंने अपना अँगूठा हटा कर तत्काल एक जलती हुई तीली परखनली में डाली और तीली से तीव्र ज्वाला उत्पन्न हुई।\nतब उन्होंने यह निष्कर्ष निकाला कि परखनली में एकत्रित गैस ऑक्सीजन से समृद्ध है। यह इंगित करता है कि प्रकाश संश्लेषण की प्रक्रिया के दौरान ऑक्सीजन निर्मुक्त होती है। यह इसे भी इंगित करता है कि प्रकाश संश्लेषण सूर्य के प्रकाश की उपस्थिति में संपन्न होता है।\n“अरे हाँ! मुझे याद है मैंने विज्ञान प्रयोगशाला में खिड़की के पास सूर्य के प्रकाश में रखा हुआ ऐसा व्यवस्थापन देखा है।”\nबरखा दीदी के प्रयोग के आधार पर हम निष्कर्ष निकाल सकते हैं कि प्रकाश संश्लेषण के दौरान ऑक्सीजन निर्मुक्त होती है।",
+        "simple": "पौधे खाना बनाने के लिए पानी, धूप और हवा की कार्बन डाइऑक्साइड लेते हैं।\nपर क्या पौधे कुछ बाहर भी छोड़ते हैं? बरखा दीदी के प्रयोग से जानें।\nप्रयोग 10.5:\n• दो सेट-अप हैं — क और ख। दोनों में बीकर के पानी में एक जलीय पौधा है। उस पर कीप और उल्टी परखनली रखी है।\n• सेट-अप क धूप में रखा है। सेट-अप ख अँधेरे में रखा है।\n• धूप वाले सेट-अप क में बुलबुले निकलते हैं। ये एक गैस के बुलबुले हैं।\n• यह गैस उल्टी परखनली में जमा हो जाती है।\n• गैस जमा होने पर दीदी ने परखनली का मुँह अँगूठे से बंद किया। फिर उसे बाहर निकाला।\n• फिर तुरंत एक जलती तीली परखनली में डाली। तीली की लौ बहुत तेज़ हो गई।\nनतीजा:\n• परखनली की गैस में ऑक्सीजन ज़्यादा है।\n• यानी खाना बनाते समय पौधे ऑक्सीजन छोड़ते हैं।\n• यह भी पता चला कि प्रकाश संश्लेषण धूप में होता है।"
+      },
+      "example": {
+        "english": "Lit matchstick + gas from the inverted test tube → intense flame → gas is rich in oxygen",
+        "original": "जलती हुई तीली + उलट कर रखी परखनली की गैस → तीव्र ज्वाला → गैस ऑक्सीजन से समृद्ध है",
+        "simple": "जलती तीली + परखनली की गैस → तेज़ लौ → गैस में ऑक्सीजन ज़्यादा है"
+      },
+      "image": "img/sec-s6.jpg",
+      "imageAlt": {
+        "english": "The first part shows a beaker of water in sunlight with an aquatic plant under a funnel and an upturned test tube on top collecting air bubbles. The second part shows the same set-up in the dark with no bubbles.",
+        "original": "चित्र के पहले भाग में सूर्य के प्रकाश में रखा बीकर है, जिसमें कीप के नीचे जलीय पौधा है और ऊपर उलटी परखनली में वायु के बुलबुले जमा हैं। दूसरे भाग में यही व्यवस्था अँधेरे में है और बुलबुले नहीं हैं।",
+        "simple": "चित्र के पहले भाग में पानी के बीकर में एक जलीय पौधा धूप में रखा है। ऊपर की नली में हवा के बुलबुले हैं। दूसरे भाग में यही पौधा अँधेरे में है। इसमें बुलबुले नहीं हैं।"
+      }
+    },
+    {
+      "id": "s7",
+      "heading": {
+        "english": "Photosynthesis: in a Nutshell",
+        "original": "प्रकाश संश्लेषण — संक्षेप में",
+        "simple": "प्रकाश संश्लेषण एक नज़र में"
+      },
+      "text": {
+        "english": "We know that water, sunlight, carbon dioxide from the air, and chlorophyll are necessary to carry out the process of photosynthesis that produces carbohydrates (Fig. 10.5). During photosynthesis, food is actually produced in the form of glucose, a simple carbohydrate. This glucose not only serves as an instant source of energy but also later gets converted into starch for storage. The word equation of photosynthesis is given below —\nCarbon dioxide + Water —(Sunlight, Chlorophyll)→ Glucose + Oxygen\nKNOW A SCIENTIST\nMany scientists across the world contributed to develop an understanding of photosynthesis. In India, Rustom Hormusji Dastur (1896–1961) studied the process of photosynthesis. He was a plant scientist and served as the head of the Botany Department at the Royal Institute of Science, Bombay (now the Institute of Science, Mumbai), from 1921–1935. He studied effects of the amount of water and temperature on photosynthesis. He examined the importance of water, temperature, and the colour of light in the process of photosynthesis.",
+        "original": "हम जानते हैं कि प्रकाश संश्लेषण की प्रक्रिया के लिए जल, सूर्य का प्रकाश, पर्णहरित और वायु से कार्बन डाइऑक्साइड अनिवार्य हैं (चित्र 10.5)। प्रकाश संश्लेषण के दौरान भोजन एक सरल कार्बोहाइड्रेट यानी ग्लूकोस के रूप में उत्पादित होता है। यह ग्लूकोस न केवल ऊर्जा के तात्कालिक स्रोत के रूप में कार्य करता है अपितु बाद में भंडारण हेतु मंड में रूपांतरित हो जाता है। प्रकाश संश्लेषण के लिए शब्द समीकरण नीचे दिया गया है।\nकार्बन डाइऑक्साइड + जल —(सूर्य का प्रकाश, पर्णहरित)→ ग्लूकोस + ऑक्सीजन\nवैज्ञानिक से परिचय\nविश्वभर में अनेक वैज्ञानिकों ने प्रकाश संश्लेषण को समझने में योगदान दिया है। भारत में रुस्तम होरमुसजी दस्तूर (1896–1961) ने प्रकाश संश्लेषण की प्रक्रिया का अध्ययन किया था। वे एक पादप विज्ञानी थे और उन्होंने 1921 से 1935 तक रॉयल इंस्टीट्यूट ऑफ साइंस, बॉम्बे (अब विज्ञान संस्थान, मुंबई) के वनस्पति विज्ञान विभाग में विभागाध्यक्ष के रूप में कार्य किया। उन्होंने प्रकाश संश्लेषण की प्रक्रिया पर जल की मात्रा और तापमान के प्रभाव का अध्ययन किया। उन्होंने प्रकाश संश्लेषण की प्रक्रिया में जल, तापमान और प्रकाश के रंग के महत्त्व की भी जाँच की।",
+        "simple": "प्रकाश संश्लेषण के लिए चार चीज़ें चाहिए: पानी, धूप, पर्णहरित और हवा की कार्बन डाइऑक्साइड।\nइससे कार्बोहाइड्रेट बनता है। असल में खाना ग्लूकोस के रूप में बनता है। ग्लूकोस एक सरल कार्बोहाइड्रेट है।\nग्लूकोस पौधे को तुरंत ऊर्जा (ताकत) देता है।\nबाद में ग्लूकोस मंड में बदल जाता है। मंड के रूप में खाना जमा रहता है।\nइसे शब्दों में ऐसे लिखते हैं:\nकार्बन डाइऑक्साइड + पानी → ग्लूकोस + ऑक्सीजन (धूप और पर्णहरित की मदद से)\nएक वैज्ञानिक को जानो:\nदुनिया के कई वैज्ञानिकों ने प्रकाश संश्लेषण को समझने में मदद की।\nभारत में रुस्तम होरमुसजी दस्तूर (1896–1961) ने इस पर काम किया। वे पौधों के वैज्ञानिक थे।\n1921 से 1935 तक वे बॉम्बे के रॉयल इंस्टीट्यूट ऑफ साइंस में थे। वहाँ वे वनस्पति विज्ञान विभाग के मुखिया थे। अब इसे विज्ञान संस्थान, मुंबई कहते हैं।\nउन्होंने देखा कि पानी की मात्रा और तापमान का प्रकाश संश्लेषण पर क्या असर होता है।\nउन्होंने पानी, तापमान और रोशनी के रंग का महत्व भी जाँचा।"
+      },
+      "example": {
+        "english": "Carbon dioxide + Water —(Sunlight, Chlorophyll)→ Glucose + Oxygen",
+        "original": "कार्बन डाइऑक्साइड + जल —(सूर्य का प्रकाश, पर्णहरित)→ ग्लूकोस + ऑक्सीजन",
+        "simple": "कार्बन डाइऑक्साइड + पानी —(धूप, पर्णहरित)→ ग्लूकोस + ऑक्सीजन\nग्लूकोस → तुरंत ऊर्जा, बाद में मंड बनकर जमा"
+      },
+      "image": "img/sec-s7.jpg",
+      "imageAlt": {
+        "english": "The picture shows a sunflower plant. Light energy from the sun falls on the leaf with chlorophyll pigment, carbon dioxide enters the leaf, and roots take in water and minerals. The leaf makes glucose and gives out oxygen.",
+        "original": "चित्र में सूरजमुखी का पौधा है। सूर्य की प्रकाश ऊर्जा पर्णहरित वर्णक वाली पत्ती पर पड़ती है, कार्बन डाइऑक्साइड पत्ती में जाती है और जड़ें जल एवं खनिज लेती हैं। पत्ती कार्बोहाइड्रेट यानी ग्लूकोस बनाती है और ऑक्सीजन छोड़ती है।",
+        "simple": "चित्र में सूरजमुखी का पौधा है। धूप पत्ती पर पड़ती है। पत्ती हवा से कार्बन डाइऑक्साइड लेती है। जड़ें मिट्टी से पानी लेती हैं। पत्ती ग्लूकोस बनाती है और ऑक्सीजन छोड़ती है।"
+      }
+    },
+    {
+      "id": "s8",
+      "heading": {
+        "english": "How Leaves Exchange Gases",
+        "original": "पत्तियाँ गैसों का विनिमय कैसे करती हैं?",
+        "simple": "पत्ती गैसें कैसे लेती-छोड़ती है?"
+      },
+      "text": {
+        "english": "We now know that photosynthesis requires carbon dioxide, and oxygen is released in the process. Which part of the plant helps in the exchange of carbon dioxide and oxygen? Let us conduct an activity to understand where the exchange of gases takes place.\nActivity 10.6: Let us examine (demonstration activity)\nThe teacher may demonstrate this activity.\nCollect a leaf from a plant such as rhoeo, money plant, onion, hibiscus, coleus, or any grass.\nPut it in a beaker filled with water.\nCarefully peel a thin layer from the lower surface of the leaf.\nPlace the peel in a watch glass with water.\nNow, take a microscope slide and carefully put a drop of water on it.\nUsing forceps, transfer the peel of the leaf from the watch glass to the slide with the help of forceps.\nPut a drop of ink on the leaf peel with the help of a dropper.\nCover the peel with a coverslip and observe it under a microscope.\nWhat do you observe? Do you notice tiny pores on the peel, as shown in Fig. 10.6? These pores are called stomata. Stomata, present on the surface of leaves, help in the exchange of gases.",
+        "original": "अब हम यह जानते हैं कि प्रकाश संश्लेषण के लिए कार्बन डाइऑक्साइड की आवश्यकता होती है और इस प्रक्रिया में ऑक्सीजन निर्मुक्त होती है। पौधे का कौन-सा भाग कार्बन डाइऑक्साइड और ऑक्सीजन के विनिमय (आदान-प्रदान) में सहायता करता है? आइए, एक क्रियाकलाप का संचालन करके यह समझें कि गैसों का विनिमय कहाँ पर होता है।\nक्रियाकलाप 10.6 — आइए, जाँच करें (निदर्शन क्रियाकलाप)\nइस क्रियाकलाप का निदर्शन शिक्षक द्वारा किया जा सकता है।\n• रोइओ, मनी प्लांट, प्याज, गुड़हल, कोलियस जैसे किसी पौधे की अथवा किसी घास की एक पत्ती लीजिए।\n• जल से भरे एक बीकर में इसे रखिए।\n• सावधानी से पत्ती की निचली सतह से एक पतली परत को निकालिए।\n• वॉच ग्लास में जल लें और उसमें इस परत को रखिए।\n• अब एक काँच की स्लाइड लीजिए और उसपर सावधानी से पानी की एक बूँद डालिए।\n• पत्ती की परत को चिमटी की सहायता से वॉच ग्लास से निकाल कर स्लाइड पर रखिए।\n• पत्ती की पतली परत पर बिंदुपाती (ड्रॉपर) की सहायता से स्याही की एक बूँद डालिए।\n• परत को कवर स्लिप से ढक कर सूक्ष्मदर्शी में स्लाइड का अवलोकन कीजिए।\nआपने क्या देखा? क्या आपको इस पतली परत पर सूक्ष्म छिद्र दिखाई दिए जैसा कि चित्र 10.6 में दर्शाया गया है? इन छिद्रों को रंध्र कहते हैं। पत्ती की सतह पर उपस्थित रंध्र गैसों के विनिमय में सहायता करते हैं।",
+        "simple": "खाना बनाने में पौधा कार्बन डाइऑक्साइड लेता है। और ऑक्सीजन छोड़ता है।\nगैसों का यह लेन-देन पौधे के किस भाग से होता है? आओ, देखें।\nप्रयोग 10.6 (शिक्षक करके दिखाएँगे):\n• किसी पौधे की एक पत्ती लो। जैसे रोइओ, मनी प्लांट, प्याज, गुड़हल, कोलियस या कोई घास।\n• उसे पानी भरे बीकर में रखो।\n• पत्ती की निचली सतह से एक पतली परत ध्यान से छीलो।\n• इस परत को पानी वाले वॉच ग्लास में रखो।\n• एक कांच की स्लाइड पर पानी की एक बूँद डालो।\n• चिमटी से परत उठाकर स्लाइड पर रखो।\n• ड्रॉपर से परत पर स्याही की एक बूँद डालो।\n• कवर स्लिप से ढको। फिर सूक्ष्मदर्शी से देखो। सूक्ष्मदर्शी छोटी चीज़ों को बड़ा दिखाने वाला यंत्र है।\nनतीजा:\nपरत पर बहुत छोटे-छोटे छेद दिखते हैं। इन्हें रंध्र कहते हैं। अंग्रेज़ी में इन्हें स्टोमेटा कहते हैं।\nरंध्र पत्ती की सतह पर होते हैं। इनसे गैसों का लेन-देन होता है।"
+      },
+      "example": {
+        "english": "Stomata (tiny pores on the leaf surface): carbon dioxide goes in, oxygen comes out during photosynthesis",
+        "original": "रंध्र (पत्ती की सतह पर सूक्ष्म छिद्र): प्रकाश संश्लेषण के समय कार्बन डाइऑक्साइड अंदर, ऑक्सीजन बाहर",
+        "simple": "रंध्र = पत्ती के छोटे छेद\nखाना बनाते समय: कार्बन डाइऑक्साइड अंदर → ऑक्सीजन बाहर"
+      },
+      "image": "img/sec-s8.jpg",
+      "imageAlt": {
+        "english": "The picture shows the lower surface of a leaf seen under a microscope. Many tiny pores called stomata are spread among the cells, with a scale of 0.1 millimetre.",
+        "original": "चित्र में सूक्ष्मदर्शी से दिखती पत्ती की निचली सतह है। कोशिकाओं के बीच कई छोटे छिद्र हैं जिन्हें रंध्र कहा गया है। पैमाना 0.1 मिलीमीटर का है।",
+        "simple": "चित्र में पत्ती की निचली सतह बहुत बड़ी करके दिखाई गई है। इसमें बहुत सारे छोटे छेद हैं। इन छेदों को रंध्र कहते हैं।"
+      }
+    },
+    {
+      "id": "s9",
+      "heading": {
+        "english": "Transport of Water and Minerals",
+        "original": "जल और खनिजों का परिवहन",
+        "simple": "पानी और खनिज कैसे ऊपर जाते हैं"
+      },
+      "text": {
+        "english": "All living beings need water to grow. Plants use water in the process of photosynthesis. Water, along with minerals present in the soil, is taken up by the roots of a plant. Minerals are important nutrients for the growth of plants. How do water and minerals taken up by the roots move to all parts of the plant?\nWe can study water transport in plants by carrying out an activity. For this activity, we require two glass tumblers, some water, red ink, and twigs of two similar tender plants, preferably with white-coloured flowers (for example, white sadabahar, balsam), as shown in Fig. 10.7.\nActivity 10.7: Let us experiment\nTake two tumblers and label them A and B.\nFill one-third of each tumbler with water.\nAdd a few drops of red ink to tumbler B.\nObliquely cut the stems of both plants at their base while keeping them inside the water and immediately place one plant in each tumbler, as shown in Fig. 10.7a and Fig. 10.7b.\nObserve these plants the next day.\nWhat do you notice? Compare the plant stems placed in the tumblers. Do you observe red colour in the stem, leaves, and flowers of the plant from Tumbler B? Fig. 10.7c and Fig. 10.7d show the plants after one day. Compare the plant in Fig. 10.7c with that in Fig. 10.7d. A red colour is visible in the stem, leaves, and flowers of the plant in Fig. 10.7d. How did different parts of the plant acquire this red colour?\nCut the stem from the upper part of the plant that is not immersed in the red-coloured water. Observe the cut stem using a magnifying glass. Do you spot the red colour in the stem (Fig. 10.7e)? How does the red colour ink move upwards? This is due to the thin tube-like structure called the xylem present in the stem, branches, and leaves of plants. Just like red ink, minerals dissolved in water also move up the stem through the xylem.\nNow, we know that water and minerals are transported to the leaves and other parts of plants through the xylem (Fig. 10.8). The water transported through the xylem is used to perform various functions. How does food get transported to other parts of a plant?",
+        "original": "सभी सजीवों को वृद्धि के लिए जल की आवश्यकता होती है। पौधे प्रकाश संश्लेषण की प्रक्रिया में जल का उपयोग करते हैं। पौधे अपनी जड़ों से जल के साथ-साथ मृदा में उपस्थित खनिजों को भी ग्रहण करते हैं। खनिज पौधों की वृद्धि के लिए प्रमुख पोषक हैं। जड़ों द्वारा ग्रहण किए जाने वाले जल और खनिज पौधे के सभी भागों में कैसे परिवहन करते हैं?\nहम एक क्रियाकलाप द्वारा पौधे में जल के परिवहन का अध्ययन कर सकते हैं। इस क्रियाकलाप के लिए हमें दो काँच के गिलास, थोड़ा सा जल, लाल स्याही और एक जैसे कोमल पौधों की ऐसी दो टहनियों की आवश्यकता होगी जिनमें सफेद रंग के फूल हों (जैसे — सफेद सदाबहार, गुलमेंहदी इत्यादि) जैसा कि चित्र 10.7 में दर्शाया गया है।\nक्रियाकलाप 10.7 — आइए, प्रयोग करें\n• दो गिलास लीजिए और उन्हें ‘क’ और ‘ख’ से नामांकित कीजिए।\n• प्रत्येक गिलास को पानी से एक तिहाई भर लीजिए।\n• गिलास ‘ख’ में लाल स्याही की कुछ बूँदें डालिए।\n• पौधों के तनों को उनके आधार से तिर्यक रूप से काटिए और तत्काल प्रत्येक गिलास में एक-एक पौधा रख दीजिए जैसा कि चित्र 10.7 (क) और चित्र 10.7 (ख) में दर्शाया गया है।\n• अगले दिन इन पौधों का अवलोकन कीजिए।\nआपने क्या देखा? दोनों गिलासों में रखे पौधों की तुलना कीजिए। क्या आपको गिलास ‘ख’ में रखे पौधे के तने, पत्तियों और फूल में लाल रंग दिखाई दिया? चित्र 10.7 (ग) और चित्र 10.7 (घ) में एक दिन के बाद के पौधों को दर्शाया गया है। चित्र 10.7 (ग) के पौधे की चित्र 10.7 (घ) के पौधे से तुलना कीजिए। चित्र 10.7 (घ) में पौधे के तने, पत्तियों और फूलों में लाल रंग दिखाई देता है। पौधे के विभिन्न भागों ने किस प्रकार इस लाल रंग को अर्जित किया?\nपौधे के तने के ऊपरी भाग को काटिए जो लाल रंग के पानी में डूबा हुआ नहीं है। कटे हुए तने को आवर्धक लेंस से देखिए। क्या आपको तने में लाल रंग दिखाई दिया [चित्र 10.7 (ङ)]? लाल रंग की स्याही कैसे ऊपर की ओर परिवहन करती है? ऐसा तने, शाखाओं और पत्तियों में उपस्थित दारु (जाइलम) नामक पतली नलियों के कारण होता है। लाल स्याही की तरह ही जल में घुले हुए खनिज भी जल के साथ दारु द्वारा तने में ऊपर की ओर परिवहन करते हैं।\nआइए, अब हम जानते हैं कि जल और खनिज, पत्तियों तथा अन्य भागों में दारु द्वारा जाते हैं (चित्र 10.8)। दारु द्वारा परिवहन करने वाले जल का उपयोग अनेक प्रकार्यों को संपन्न करने में किया जाता है। पौधे के अन्य भागों में भोजन का परिवहन कैसे होता है?",
+        "simple": "सभी जीवों को बढ़ने के लिए पानी चाहिए। पौधे खाना बनाने में पानी इस्तेमाल करते हैं।\nजड़ें मिट्टी से पानी लेती हैं। पानी के साथ खनिज भी लेती हैं।\nखनिज पौधे के बढ़ने के लिए ज़रूरी पोषक हैं।\nयह पानी और खनिज पौधे के हर भाग तक कैसे पहुँचते हैं?\nप्रयोग 10.7:\nसामान: दो कांच के गिलास, पानी, लाल स्याही। दो एक जैसी कोमल टहनियाँ, जिनमें सफ़ेद फूल हों। जैसे सफ़ेद सदाबहार या गुलमेंहदी।\n• दोनों गिलासों पर नाम लिखो — क और ख।\n• हर गिलास में एक-तिहाई पानी भरो।\n• गिलास ख में लाल स्याही की कुछ बूँदें डालो।\n• टहनियों के तने नीचे से तिरछे काटो। पानी के अंदर ही काटो।\n• तुरंत हर गिलास में एक टहनी रखो।\n• अगले दिन देखो।\nनतीजा:\n• गिलास ख वाली टहनी के तने, पत्तियों और फूलों में लाल रंग दिखता है।\n• तने का ऊपर वाला हिस्सा काटो, जो लाल पानी में डूबा नहीं था। इसे लेंस से देखो। उसमें भी लाल रंग दिखता है।\nलाल स्याही ऊपर कैसे चढ़ी?\nतने, डालियों और पत्तियों में पतली नलियाँ होती हैं। इन्हें दारु या जाइलम कहते हैं।\nपानी में घुले खनिज भी इन्हीं नलियों से ऊपर जाते हैं। ठीक लाल स्याही की तरह।\nयानी जाइलम पानी और खनिज को पत्तियों और बाकी भागों तक ले जाता है। जाइलम पौधे की पानी की पाइप जैसा है।\nयह पानी पौधे में कई काम आता है।\nअब सवाल — खाना बाकी भागों तक कैसे जाता है?"
+      },
+      "example": {
+        "english": "Roots → xylem (stem, branches) → leaves and other parts: water + minerals",
+        "original": "जड़ें → दारु (जाइलम) (तना, शाखाएँ) → पत्तियाँ और अन्य भाग: जल + खनिज",
+        "simple": "जड़ → जाइलम → तना → पत्तियाँ\nक्या जाता है? पानी + खनिज"
+      },
+      "image": "img/sec-s9.jpg",
+      "imageAlt": {
+        "english": "The first part shows a twig with white flowers kept in a glass of plain water. The second part shows a similar twig in a glass where a hand drops red ink into the water from a dropper.",
+        "original": "चित्र के पहले भाग में सफेद फूलों वाली टहनी सादे जल से भरे गिलास में रखी है। दूसरे भाग में वैसी ही टहनी रंगयुक्त जल में है, जिसमें एक हाथ ड्रॉपर से लाल स्याही डाल रहा है।",
+        "simple": "चित्र के पहले भाग में सफेद फूलों वाली टहनी सादे पानी में है। दूसरे भाग में वैसी ही टहनी लाल स्याही वाले पानी में है।"
+      }
+    },
+    {
+      "id": "s10",
+      "heading": {
+        "english": "Transport of Food",
+        "original": "भोजन का परिवहन",
+        "simple": "खाना कैसे पहुँचता है"
+      },
+      "text": {
+        "english": "We know that leaves are the primary site for photosynthesis. The food prepared by plants in the leaves is transported to all parts of the plant. This food is transported through another set of thin tube-like structures called the phloem (Fig. 10.8). The transported food may also be stored in some other parts of a plant, such as seeds and roots.",
+        "original": "हम जानते हैं कि प्रकाश संश्लेषण का प्रमुख स्थल पत्तियाँ हैं। पौधों द्वारा पत्तियों में निर्मित भोजन को पौधे के सभी भागों में ले जाया जाता है। इस भोजन का परिवहन पतली नली जैसी संरचनाओं के एक अन्य समूह द्वारा होता है, जिन्हें पोषवाह (फ्लोएम) कहते हैं (चित्र 10.8)। परिवहित भोजन पौधे के अन्य भागों जैसे बीज और जड़ों में भी भंडारित हो सकता है।",
+        "simple": "पत्तियाँ खाना बनाने की मुख्य जगह हैं।\nपत्तियों में बना खाना पौधे के हर भाग तक जाता है।\nखाना दूसरी तरह की पतली नलियों से जाता है। इन्हें पोषवाह या फ्लोएम कहते हैं।\nयह खाना कुछ भागों में जमा भी हो सकता है। जैसे बीज और जड़ें।\nयाद रखो: जाइलम — पानी और खनिज। फ्लोएम — खाना।"
+      },
+      "example": {
+        "english": "Xylem: water and minerals from roots → leaves and other parts\nPhloem: food from leaves → all parts of the plant (may be stored in seeds and roots)",
+        "original": "दारु (जाइलम): जड़ों से जल और खनिज → पत्तियाँ और अन्य भाग\nपोषवाह (फ्लोएम): पत्तियों से भोजन → पौधे के सभी भाग (बीज और जड़ों में भंडारण)",
+        "simple": "जाइलम: जड़ → ऊपर (पानी + खनिज)\nफ्लोएम: पत्ती → सब भाग (खाना)"
+      },
+      "image": "img/sec-s10.jpg",
+      "imageAlt": {
+        "english": "The picture shows a plant stem with two leaves and roots. Red arrows show food moving through phloem from the leaves to all parts, and blue arrows show water moving up through xylem from the roots.",
+        "original": "चित्र में दो पत्तियों और जड़ों वाला तना है। लाल तीर पोषवाह के माध्यम से भोजन का परिवहन दिखाते हैं और नीले तीर दारु के माध्यम से जड़ों से ऊपर जल का परिवहन दिखाते हैं।",
+        "simple": "चित्र में पौधे का तना, पत्तियाँ और जड़ें हैं। लाल तीर दिखाते हैं कि भोजन पत्तियों से पूरे पौधे में जाता है। नीले तीर दिखाते हैं कि पानी जड़ों से ऊपर जाता है।"
+      }
+    },
+    {
+      "id": "s11",
+      "heading": {
+        "english": "Do Plants Respire?",
+        "original": "क्या पौधे श्वसन करते हैं?",
+        "simple": "क्या पौधे श्वसन करते हैं?"
+      },
+      "text": {
+        "english": "In the Grade 6 Science textbook Curiosity, chapter ‘Living Creatures: Exploring their Characteristics’, you learnt that all living beings respire. Do plants also respire like we do?\nActivity 10.8: Let us find out (demonstration activity)\nSoak some moong bean seeds in water overnight.\nPut a layer of cotton in a conical flask (Fig. 10.9) and moisten the cotton with water to keep it wet.\nPlace the soaked seeds over the wet cotton in the conical flask.\nCover the mouth of the conical flask with a cork having two holes.\nFit two tubes A and B through the two holes on the cork, as shown in Fig. 10.9.\nLeave it undisturbed for 24 hours in the dark.\nTake two test tubes and fill them with lime water.\nCover the mouth of one test tube with a cork having one hole in it.\nDip one glass tube in the test tube through a hole in the cork.\nConnect the flask and test tube with a rubber pipe as shown in Fig. 10.9.\nCompare both the test tubes for any change in colour. Does the lime water turn milky in both the test tubes? Why does the lime water turn milky in the test tube connected to the flask?\nLime water turns milky due to the presence of more carbon dioxide in the flask. But where does this carbon dioxide come from? As we know, carbon dioxide is naturally present in very small quantities in the air. In the flask, additional carbon dioxide is produced by the seeds as they respire.\nDuring respiration, glucose is broken down in the presence of oxygen, releasing carbon dioxide, water, and energy. The word equation for the process of respiration, is as follows —\nGlucose + Oxygen → Carbon dioxide + Water + Energy\nThe energy produced during respiration is used by plants for their growth and development. All parts of a plant, green or non-green, carry out respiration.\nThus, plants have different mechanisms for synthesising, transporting, and utilising food to get energy.",
+        "original": "कक्षा 6 विज्ञान की पुस्तक जिज्ञासा के अध्याय ‘सजीव — विशेषताओं का अन्वेषण’ में आपने पढ़ा कि सभी सजीव श्वसन करते हैं। क्या पौधे भी हमारी तरह श्वसन करते हैं?\nक्रियाकलाप 10.8 — आइए, पता लगाएँ (निदर्शन क्रियाकलाप)\n• मूंग के कुछ दानों को रातभर के लिए पानी में भिगोइए।\n• एक शंकु (कॉनिकल) फ्लास्क में रुई की एक परत बिछाइए (चित्र 10.9) और रुई को नम रखने के लिए उस पर थोड़ा सा पानी छिड़किए।\n• भीगे हुए बीजों को शंकु फ्लास्क में रखी नम रुई पर रखिए।\n• शंकु फ्लास्क के मुख को एक ऐसे कॉर्क से बंद कर दीजिए जिसमें दो छिद्र हों।\n• कॉर्क के दोनों छिद्रों में दो नलियाँ ‘क’ और ‘ख’ लगा दीजिए जैसा कि चित्र 10.9 में दर्शाया गया है।\n• इसे 24 घंटे के लिए अंधेरे में ऐसे ही रखा रहने दीजिए।\n• दो परखनलियाँ लीजिए और उनमें चूने का पानी भर दीजिए।\n• एक परखनली के मुँह को एक छिद्र वाले कॉर्क से ढक दीजिए।\n• कॉर्क के छिद्र के माध्यम से परखनली में एक काँच की नली डुबाइए।\n• एक रबड़ की नली से फ्लास्क को और परखनली को जोड़ दीजिए जैसा कि चित्र 10.9 में दर्शाया गया है।\nदोनों परखनलियों की तुलना कीजिए और देखिए कि क्या रंग में कोई परिवर्तन हुआ है? क्या दोनों परखनलियों में चूने का पानी दूधिया हो गया है? फ्लास्क से जुड़ी परखनली में चूने का पानी दूधिया हो गया? चूने का पानी फ्लास्क में कार्बन डाइऑक्साइड की उपस्थिति के कारण दूधिया हो गया है। परंतु यह कार्बन डाइऑक्साइड कहाँ से आई है? जैसा कि हम जानते हैं कि वायु में कार्बन डाइऑक्साइड प्राकृतिक रूप से बहुत कम मात्रा में उपस्थित है। फ्लास्क में अतिरिक्त कार्बन डाइऑक्साइड बीजों द्वारा उत्पन्न की गई है क्योंकि वे श्वसन करते हैं।\nश्वसन के समय ऑक्सीजन की उपस्थिति में ग्लूकोस का विघटन होता है जिससे कार्बन डाइऑक्साइड, जल और ऊर्जा निर्मुक्त होते हैं। श्वसन की प्रक्रिया के लिए शब्द समीकरण नीचे दिया गया है —\nग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + जल + ऊर्जा\nश्वसन के दौरान उत्पन्न ऊर्जा का उपयोग पौधे अपनी वृद्धि और विकास के लिए करते हैं। पौधे के हरित और अहरित सभी भाग श्वसन करते हैं।\nअतः पौधों में ऊर्जा प्राप्ति हेतु भोजन के संश्लेषण, परिवहन और उपयोग के लिए विभिन्न क्रियाविधियाँ होती हैं।",
+        "simple": "कक्षा 6 में पढ़ा था — सभी जीव श्वसन करते हैं। क्या पौधे भी हमारी तरह श्वसन करते हैं?\nप्रयोग 10.8 (शिक्षक करके दिखाएँगे):\n• मूंग के कुछ दाने रात भर पानी में भिगोओ।\n• एक शंकु के आकार की कांच की बोतल लो। इसे कॉनिकल फ्लास्क कहते हैं।\n• इसमें रुई की परत बिछाओ। रुई को पानी से गीला रखो।\n• भीगे दाने गीली रुई पर रखो।\n• फ्लास्क का मुँह दो छेद वाले कॉर्क से बंद करो। दोनों छेदों में दो नलियाँ (क और ख) लगाओ।\n• इसे 24 घंटे अँधेरे में बिना छेड़े रखो।\n• दो परखनलियों में चूने का पानी भरो।\n• एक परखनली को एक छेद वाले कॉर्क से बंद करो। छेद से एक कांच की नली अंदर डालो।\n• रबड़ की नली से फ्लास्क को इस परखनली से जोड़ो।\nनतीजा:\n• फ्लास्क से जुड़ी परखनली का चूने का पानी दूधिया हो जाता है।\n• ऐसा फ्लास्क में ज़्यादा कार्बन डाइऑक्साइड होने से होता है।\n• हवा में कार्बन डाइऑक्साइड बहुत कम होती है।\n• फ्लास्क की ज़्यादा कार्बन डाइऑक्साइड बीजों ने बनाई। क्योंकि बीज श्वसन करते हैं।\nश्वसन में क्या होता है?\nऑक्सीजन की मदद से ग्लूकोस टूटता है। इससे कार्बन डाइऑक्साइड, पानी और ऊर्जा निकलते हैं।\nग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + पानी + ऊर्जा\nपौधे इस ऊर्जा से बढ़ते और विकसित होते हैं।\nपौधे के सभी भाग श्वसन करते हैं — हरे भी और बिना हरे भी।\nतो पौधे खाना बनाते हैं, उसे हर भाग तक पहुँचाते हैं, और उससे ऊर्जा पाते हैं।"
+      },
+      "example": {
+        "english": "Glucose + Oxygen → Carbon dioxide + Water + Energy",
+        "original": "ग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + जल + ऊर्जा",
+        "simple": "ग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + पानी + ऊर्जा\nचूने का पानी दूधिया = कार्बन डाइऑक्साइड ज़्यादा है"
+      },
+      "image": "img/sec-s11.jpg",
+      "imageAlt": {
+        "english": "The picture shows a conical flask with germinating seeds, closed by a cork holding tube ka and tube kha. A pipe from the flask goes into a test tube of lime water in a stand, next to another test tube of lime water.",
+        "original": "चित्र में अंकुरणशील बीजों वाला शंकु फ्लास्क है, जिसके कॉर्क में नली ‘क’ और नली ‘ख’ लगी हैं। एक नली स्टैंड में रखी चूने के पानी वाली परखनली में जाती है, पास में चूने के पानी की एक और परखनली है।",
+        "simple": "चित्र में एक फ्लास्क है जिसमें अंकुरित बीज रखे हैं। फ्लास्क के मुँह पर दो नलियाँ लगी हैं। एक नली चूने के पानी वाली परखनली में जाती है। पास में चूने के पानी की एक और परखनली है।"
+      }
+    },
+    {
+      "id": "s12",
+      "heading": {
+        "english": "In a Nutshell",
+        "original": "संक्षेप में",
+        "simple": "याद रखने की बातें"
+      },
+      "text": {
+        "english": "All living organisms require food that provide energy for their growth and development.\nPlants use carbon dioxide and water in the presence of sunlight and chlorophyll to produce glucose and oxygen. This process of synthesis of food is known as photosynthesis.\nLeaves are the ‘food factories’ of a plant.\nTiny pores on the surface of leaves, called stomata, help in the exchange of oxygen and carbon dioxide during photosynthesis and respiration.\nThe xylem transports water and minerals from roots, while the phloem carries food from leaves to all parts of the plants.\nPlants break down glucose and release energy by a process called respiration. They use oxygen and release carbon dioxide in this process.",
+        "original": "• सभी सजीवों को भोजन की आवश्यकता होती है जो वृद्धि और विकास के लिए ऊर्जा प्रदान करता है।\n• पादप सूर्य के प्रकाश और पर्णहरित की उपस्थिति में कार्बन डाइऑक्साइड और जल का उपयोग करके ग्लूकोस और ऑक्सीजन बनाते हैं। भोजन के संश्लेषण की यह प्रक्रिया प्रकाश संश्लेषण कहलाती है।\n• पत्तियाँ पौधे की ‘भोजन निर्माणशाला’ हैं।\n• पत्ती की सतह पर उपस्थित सूक्ष्म छिद्रों को रंध्र कहते हैं जो प्रकाश संश्लेषण और श्वसन के दौरान ऑक्सीजन और कार्बन डाइऑक्साइड के विनिमय में सहायक होते हैं।\n• दारु (जाइलम) जड़ों से जल और खनिजों को पौधे के ऊपरी भागों में ले जाता है जबकि पोषवाह (फ्लोएम) भोजन को पत्तियों से पौधे के सभी भागों में पहुँचाता है।\n• पौधे श्वसन नामक प्रक्रिया द्वारा ग्लूकोस का विघटन करके ऊर्जा निर्मुक्त करते हैं। इस प्रक्रिया में वे ऑक्सीजन का उपयोग करते हैं और कार्बन डाइऑक्साइड निर्मुक्त करते हैं।",
+        "simple": "• सभी जीवों को खाना चाहिए। खाने से बढ़ने के लिए ऊर्जा मिलती है।\n• पौधे कार्बन डाइऑक्साइड और पानी लेते हैं। धूप और पर्णहरित की मदद से ग्लूकोस और ऑक्सीजन बनाते हैं। इसे प्रकाश संश्लेषण कहते हैं।\n• पत्तियाँ पौधे की ‘भोजन बनाने की फ़ैक्टरी’ हैं।\n• पत्ती पर बहुत छोटे छेद होते हैं। इन्हें रंध्र कहते हैं।\n• रंध्रों से ऑक्सीजन और कार्बन डाइऑक्साइड का लेन-देन होता है। यह खाना बनाते समय भी होता है और श्वसन में भी।\n• जाइलम जड़ों से पानी और खनिज ऊपर ले जाता है।\n• फ्लोएम पत्तियों से खाना सब भागों तक ले जाता है।\n• श्वसन में पौधे ग्लूकोस तोड़कर ऊर्जा पाते हैं। इसमें ऑक्सीजन लगती है। कार्बन डाइऑक्साइड निकलती है।"
+      },
+      "example": {
+        "english": "Photosynthesis: Carbon dioxide + Water → Glucose + Oxygen (sunlight, chlorophyll)\nRespiration: Glucose + Oxygen → Carbon dioxide + Water + Energy",
+        "original": "प्रकाश संश्लेषण: कार्बन डाइऑक्साइड + जल → ग्लूकोस + ऑक्सीजन (सूर्य का प्रकाश, पर्णहरित)\nश्वसन: ग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + जल + ऊर्जा",
+        "simple": "खाना बनाना: कार्बन डाइऑक्साइड + पानी → ग्लूकोस + ऑक्सीजन\nश्वसन: ग्लूकोस + ऑक्सीजन → कार्बन डाइऑक्साइड + पानी + ऊर्जा"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "पादप",
+      "meaning": "पौधा।",
+      "tr": {
+        "english": {
+          "term": "Plant",
+          "meaning": "A living thing that grows in soil and makes its own food."
+        }
+      }
+    },
+    {
+      "term": "नवोद्भिद (सैपलिंग)",
+      "meaning": "छोटा, नया उगा पौधा।",
+      "tr": {
+        "english": {
+          "term": "Sapling",
+          "meaning": "A small, young plant that has just started growing."
+        }
+      }
+    },
+    {
+      "term": "पर्णहरित (क्लोरोफिल)",
+      "meaning": "पत्ती का हरा रंग, जो धूप पकड़कर खाना बनाने में मदद करता है।",
+      "tr": {
+        "english": {
+          "term": "Chlorophyll",
+          "meaning": "The green colouring in leaves that captures sunlight and helps the plant make food."
+        }
+      }
+    },
+    {
+      "term": "वर्णक (पिगमेंट)",
+      "meaning": "किसी चीज़ को रंग देने वाला पदार्थ।",
+      "tr": {
+        "english": {
+          "term": "Pigment",
+          "meaning": "A substance that gives colour to something."
+        }
+      }
+    },
+    {
+      "term": "मंड (स्टार्च)",
+      "meaning": "एक तरह का कार्बोहाइड्रेट; पौधे इसी रूप में खाना जमा करते हैं।",
+      "tr": {
+        "english": {
+          "term": "Starch",
+          "meaning": "A type of carbohydrate; plants store their food in this form."
+        }
+      }
+    },
+    {
+      "term": "ग्लूकोस",
+      "meaning": "एक सरल कार्बोहाइड्रेट; प्रकाश संश्लेषण में खाना पहले इसी रूप में बनता है।",
+      "tr": {
+        "english": {
+          "term": "Glucose",
+          "meaning": "A simple carbohydrate; during photosynthesis, food is first made in this form."
+        }
+      }
+    },
+    {
+      "term": "प्रकाश संश्लेषण (फोटोसिंथेसिस)",
+      "meaning": "धूप और पर्णहरित की मदद से पौधे का अपना खाना बनाना।",
+      "tr": {
+        "english": {
+          "term": "Photosynthesis",
+          "meaning": "The process by which a plant makes its own food with the help of sunlight and chlorophyll."
+        }
+      }
+    },
+    {
+      "term": "रंध्र (स्टोमेटा)",
+      "meaning": "पत्ती की सतह पर बहुत छोटे छेद, जिनसे गैसें आती-जाती हैं।",
+      "tr": {
+        "english": {
+          "term": "Stomata",
+          "meaning": "Very tiny pores on the surface of a leaf through which gases move in and out."
+        }
+      }
+    },
+    {
+      "term": "विनिमय",
+      "meaning": "लेन-देन; एक चीज़ लेना और दूसरी देना।",
+      "tr": {
+        "english": {
+          "term": "Exchange",
+          "meaning": "Giving and taking; taking in one thing and giving out another."
+        }
+      }
+    },
+    {
+      "term": "निर्मुक्त करना",
+      "meaning": "बाहर छोड़ना।",
+      "tr": {
+        "english": {
+          "term": "Release",
+          "meaning": "To give out or let out."
+        }
+      }
+    },
+    {
+      "term": "खनिज",
+      "meaning": "मिट्टी में मिलने वाले पोषक, जो पौधे के बढ़ने के लिए ज़रूरी हैं।",
+      "tr": {
+        "english": {
+          "term": "Minerals",
+          "meaning": "Nutrients found in the soil that plants need for their growth."
+        }
+      }
+    },
+    {
+      "term": "दारु (जाइलम)",
+      "meaning": "पतली नलियाँ जो जड़ों से पानी और खनिज ऊपर ले जाती हैं।",
+      "tr": {
+        "english": {
+          "term": "Xylem",
+          "meaning": "Thin tube-like structures that carry water and minerals up from the roots."
+        }
+      }
+    },
+    {
+      "term": "पोषवाह (फ्लोएम)",
+      "meaning": "पतली नलियाँ जो पत्तियों में बना खाना पौधे के सब भागों तक ले जाती हैं।",
+      "tr": {
+        "english": {
+          "term": "Phloem",
+          "meaning": "Thin tube-like structures that carry food made in the leaves to all parts of the plant."
+        }
+      }
+    },
+    {
+      "term": "श्वसन",
+      "meaning": "ऑक्सीजन की मदद से ग्लूकोस तोड़कर ऊर्जा पाना; इसमें कार्बन डाइऑक्साइड निकलती है।",
+      "tr": {
+        "english": {
+          "term": "Respiration",
+          "meaning": "Breaking down glucose with the help of oxygen to get energy; carbon dioxide is released in this process."
+        }
+      }
+    },
+    {
+      "term": "निदर्शन",
+      "meaning": "करके दिखाना; शिक्षक प्रयोग करके दिखाते हैं।",
+      "tr": {
+        "english": {
+          "term": "Demonstration",
+          "meaning": "Showing by doing; the teacher performs the experiment to show it to the class."
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "गमला क धूप में है और उसे पानी मिलता है। गमला ख धूप में है पर पानी नहीं मिलता। गमला ग अँधेरे में है पर पानी मिलता है। किस गमले का पौधा सबसे अच्छा बढ़ेगा?",
+      "options": [
+        "गमला ख",
+        "गमला क",
+        "गमला ग",
+        "तीनों बराबर बढ़ेंगे"
+      ],
+      "answer": 1,
+      "explanation": "पौधे को बढ़ने के लिए धूप और पानी दोनों चाहिए। सिर्फ़ गमला क को दोनों मिलते हैं।",
+      "section": "s2",
+      "image": "img/q1.jpg",
+      "imageAlt": "चित्र में तीन गमले हैं। गमला क धूप में है और उस पर पानी डाला जा रहा है, गमला ख धूप में है पर पानी नहीं, गमला ग अँधेरे डिब्बे में है और उस पर पानी डाला जा रहा है।",
+      "tr": {
+        "english": {
+          "question": "Pot A is in sunlight and gets water. Pot B is in sunlight but gets no water. Pot C is in the dark but gets water. The plant in which pot will grow the best?",
+          "options": [
+            "Pot B",
+            "Pot A",
+            "Pot C",
+            "All three will grow equally"
+          ],
+          "explanation": "Plants need both sunlight and water to grow. Only Pot A gets both.",
+          "imageAlt": "The picture shows three pots. Pot A is in sunlight and is being watered, Pot B is in sunlight but gets no water, and Pot C is in a dark box and is being watered."
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "आयोडीन की बूँदें डालने पर पत्ती नीली-काली हो गई। इससे क्या पता चलता है?",
+      "options": [
+        "पत्ती में पानी है",
+        "पत्ती में ऑक्सीजन है",
+        "पत्ती में एल्कोहॉल बचा है",
+        "पत्ती में मंड है"
+      ],
+      "answer": 3,
+      "explanation": "आयोडीन से नीला-काला रंग आना मंड होने की निशानी है।",
+      "section": "s3",
+      "image": "img/q2.jpg",
+      "imageAlt": "चित्र में तश्तरी में रखी एक पत्ती पर ड्रॉपर से आयोडीन की बूँदें डाली जा रही हैं और बूँद वाली जगह गहरी काली हो गई है। पास में आयोडीन घोल की शीशी रखी है।",
+      "tr": {
+        "english": {
+          "question": "When drops of iodine solution were put on a leaf, it turned blue-black. What does this show?",
+          "options": [
+            "The leaf has water",
+            "The leaf has oxygen",
+            "The leaf still has alcohol",
+            "The leaf has starch"
+          ],
+          "explanation": "A blue-black colour with iodine indicates the presence of starch.",
+          "imageAlt": "The picture shows a leaf on a plate with drops of iodine solution being put on it using a dropper, and the spot where the drop falls has turned dark black. A bottle of iodine solution is kept nearby."
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "भास्कर के प्रयोग में अँधेरे में रखे पौधे की पत्ती के हरे धब्बे भी नीले-काले नहीं हुए। क्यों?",
+      "options": [
+        "धूप न मिलने से मंड नहीं बना",
+        "पत्ती में पर्णहरित बिल्कुल नहीं था",
+        "आयोडीन घोल खराब था",
+        "पत्ती में पानी बहुत ज़्यादा था"
+      ],
+      "answer": 0,
+      "explanation": "पर्णहरित धूप की मौजूदगी में ही मंड बनाता है। अँधेरे में धूप नहीं थी, इसलिए मंड नहीं बना।",
+      "section": "s4",
+      "image": "img/q3.jpg",
+      "imageAlt": "चित्र में दो पंक्तियाँ हैं। पहली पंक्ति में हरे सफ़ेद धब्बों वाली पत्ती आयोडीन के बाद हरे भागों में नीली काली हो गई है, दूसरी पंक्ति में वैसी पत्ती आयोडीन के बाद पूरी पीली रह गई है।",
+      "tr": {
+        "english": {
+          "question": "In Bhaskar's experiment, even the green patches of the leaf from the plant kept in the dark did not turn blue-black. Why?",
+          "options": [
+            "No starch was made without sunlight",
+            "The leaf had no chlorophyll at all",
+            "The iodine solution was spoilt",
+            "The leaf had too much water"
+          ],
+          "explanation": "Chlorophyll prepares starch only in the presence of sunlight. There was no sunlight in the dark, so no starch was made.",
+          "imageAlt": "The picture has two rows. In the first row, a leaf with green and white patches has turned blue-black in the green parts after the iodine test. In the second row, a similar leaf has stayed fully yellow after the iodine test."
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "प्रयोग 10.4 में बोतल के अंदर वाले पत्ती के भाग में मंड क्यों नहीं बना?",
+      "options": [
+        "उसे धूप नहीं मिली",
+        "उसमें पर्णहरित नहीं था",
+        "कास्टिक सोडा ने हवा की कार्बन डाइऑक्साइड सोख ली",
+        "उसे पानी नहीं मिला"
+      ],
+      "answer": 2,
+      "explanation": "बोतल के अंदर कास्टिक सोडा ने कार्बन डाइऑक्साइड सोख ली। कार्बन डाइऑक्साइड के बिना पौधा मंड नहीं बना सकता।",
+      "section": "s5",
+      "image": "img/q4.jpg",
+      "imageAlt": "चित्र में मेज़ पर लेटी हुई काँच की बोतल है, जिसके मुँह में पास रखे गमले के पौधे की एक पत्ती का हिस्सा अंदर डाला गया है।",
+      "tr": {
+        "english": {
+          "question": "In Activity 10.4, why was no starch made in the part of the leaf inside the bottle?",
+          "options": [
+            "It did not get sunlight",
+            "It had no chlorophyll",
+            "Caustic soda absorbed the carbon dioxide from the air",
+            "It did not get water"
+          ],
+          "explanation": "Inside the bottle, caustic soda absorbed the carbon dioxide. Without carbon dioxide, the plant cannot make starch.",
+          "imageAlt": "The picture shows a glass bottle lying on a table, with part of a leaf of a nearby potted plant put inside through its mouth."
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "बरखा दीदी ने परखनली में जमा गैस में जलती तीली डाली तो लौ तेज़ हो गई। उस गैस में कौन-सी गैस ज़्यादा थी?",
+      "options": [
+        "ऑक्सीजन",
+        "कार्बन डाइऑक्साइड",
+        "भाप",
+        "धुआँ"
+      ],
+      "answer": 0,
+      "explanation": "तीली की लौ तेज़ होने से पता चला कि गैस में ऑक्सीजन ज़्यादा है। यानी खाना बनाते समय पौधे ऑक्सीजन छोड़ते हैं।",
+      "section": "s6",
+      "image": "img/q5.jpg",
+      "imageAlt": "चित्र में पानी भरे दो बीकर हैं, जिनमें कीप के नीचे जलीय पौधा और कीप पर उलटी परखनली है। पहला बीकर धूप में है और परखनली में बुलबुले जमा हैं, दूसरा अँधेरे में है।",
+      "tr": {
+        "english": {
+          "question": "Barkha didi put a lit matchstick into the gas collected in the test tube, and the flame became intense. Which gas was this gas rich in?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Steam",
+            "Smoke"
+          ],
+          "explanation": "The intense flame of the matchstick showed that the gas is rich in oxygen. This means plants release oxygen while making food.",
+          "imageAlt": "The picture shows two beakers filled with water, each with a water plant under a funnel and an inverted test tube over the funnel. The first beaker is in sunlight with air bubbles collected in the test tube, and the second is in the dark."
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "प्रकाश संश्लेषण में खाना सबसे पहले किस रूप में बनता है?",
+      "options": [
+        "मंड",
+        "प्रोटीन",
+        "ग्लूकोस",
+        "वसा"
+      ],
+      "answer": 2,
+      "explanation": "खाना पहले ग्लूकोस के रूप में बनता है। बाद में ग्लूकोस मंड में बदलकर जमा होता है।",
+      "section": "s7",
+      "tr": {
+        "english": {
+          "question": "During photosynthesis, in which form is food first produced?",
+          "options": [
+            "Starch",
+            "Protein",
+            "Glucose",
+            "Fat"
+          ],
+          "explanation": "Food is first produced in the form of glucose. Later, glucose is converted into starch for storage."
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "पत्ती में कार्बन डाइऑक्साइड और ऑक्सीजन का लेन-देन किससे होता है?",
+      "options": [
+        "जाइलम",
+        "रंध्र",
+        "जड़",
+        "फ्लोएम"
+      ],
+      "answer": 1,
+      "explanation": "पत्ती की सतह पर छोटे छेद होते हैं, जिन्हें रंध्र कहते हैं। इन्हीं से गैसों का लेन-देन होता है।",
+      "section": "s8",
+      "tr": {
+        "english": {
+          "question": "Through what does the exchange of carbon dioxide and oxygen take place in a leaf?",
+          "options": [
+            "Xylem",
+            "Stomata",
+            "Root",
+            "Phloem"
+          ],
+          "explanation": "The surface of a leaf has tiny pores called stomata. The exchange of gases takes place through them."
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "लाल स्याही वाले पानी में रखी टहनी के फूल और पत्तियाँ लाल हो गईं। ऐसा क्यों हुआ?",
+      "options": [
+        "फ्लोएम से खाना नीचे गया",
+        "रंध्रों से हवा अंदर गई",
+        "पत्तियों ने खुद लाल रंग बनाया",
+        "जाइलम नलियों से रंगीन पानी ऊपर चढ़ा"
+      ],
+      "answer": 3,
+      "explanation": "जाइलम नाम की पतली नलियाँ पानी को ऊपर ले जाती हैं। पानी के साथ लाल स्याही भी ऊपर पहुँच गई।",
+      "section": "s9",
+      "image": "img/q8.jpg",
+      "imageAlt": "चित्र के पहले भाग क में सादे पानी के गिलास में फूलों वाली टहनी रखी है। दूसरे भाग ख में वैसी ही टहनी वाले गिलास के पानी में ड्रॉपर से लाल स्याही डाली जा रही है।",
+      "tr": {
+        "english": {
+          "question": "The flowers and leaves of a twig kept in water with red ink turned red. Why did this happen?",
+          "options": [
+            "Food moved down through the phloem",
+            "Air went in through the stomata",
+            "The leaves made the red colour themselves",
+            "Coloured water moved up through the xylem"
+          ],
+          "explanation": "Thin tube-like structures called xylem carry water upwards. The red ink also moved up along with the water.",
+          "imageAlt": "In the first part A of the picture, a twig with flowers is kept in a tumbler of plain water. In the second part B, red ink is being added with a dropper to the water of a tumbler with a similar twig."
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "पत्तियों में बना खाना बीज और जड़ तक कैसे पहुँचता है?",
+      "options": [
+        "जाइलम से",
+        "फ्लोएम से",
+        "रंध्रों से",
+        "हवा से"
+      ],
+      "answer": 1,
+      "explanation": "फ्लोएम (पोषवाह) नाम की नलियाँ पत्तियों का खाना पौधे के सब भागों तक ले जाती हैं। कुछ खाना बीज और जड़ों में जमा होता है।",
+      "section": "s10",
+      "tr": {
+        "english": {
+          "question": "How does the food made in the leaves reach the seeds and roots?",
+          "options": [
+            "Through the xylem",
+            "Through the phloem",
+            "Through the stomata",
+            "Through the air"
+          ],
+          "explanation": "Tube-like structures called phloem carry food from the leaves to all parts of the plant. Some food is stored in the seeds and roots."
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "भीगे मूंग के दानों वाले फ्लास्क से जुड़ा चूने का पानी दूधिया क्यों हो गया?",
+      "options": [
+        "दानों ने ऑक्सीजन छोड़ी",
+        "दानों ने अँधेरे में खाना बनाया",
+        "दानों ने श्वसन करके कार्बन डाइऑक्साइड छोड़ी",
+        "रुई का पानी परखनली में चला गया"
+      ],
+      "answer": 2,
+      "explanation": "बीज श्वसन करते हैं और कार्बन डाइऑक्साइड छोड़ते हैं। ज़्यादा कार्बन डाइऑक्साइड से चूने का पानी दूधिया हो जाता है।",
+      "section": "s11",
+      "image": "img/q10.jpg",
+      "imageAlt": "चित्र में अंकुरित बीजों से भरा एक फ्लास्क है, जिसकी नली से एक परखनली के चूने के पानी तक पाइप जुड़ा है। पास में चूने के पानी की एक और परखनली रखी है।",
+      "tr": {
+        "english": {
+          "question": "Why did the lime water connected to the flask with soaked moong bean seeds turn milky?",
+          "options": [
+            "The seeds released oxygen",
+            "The seeds made food in the dark",
+            "The seeds respired and released carbon dioxide",
+            "Water from the cotton went into the test tube"
+          ],
+          "explanation": "Seeds respire and release carbon dioxide. More carbon dioxide turns lime water milky.",
+          "imageAlt": "The picture shows a flask filled with germinating seeds, with a pipe connecting its tube to the lime water in a test tube. Another test tube of lime water is kept nearby."
+        }
+      }
+    }
+  ],
+  "files": [
+    "img/q1.jpg",
+    "img/q10.jpg",
+    "img/q2.jpg",
+    "img/q3.jpg",
+    "img/q4.jpg",
+    "img/q5.jpg",
+    "img/q8.jpg",
+    "img/sec-s10.jpg",
+    "img/sec-s11.jpg",
+    "img/sec-s2.jpg",
+    "img/sec-s3.jpg",
+    "img/sec-s4.jpg",
+    "img/sec-s6.jpg",
+    "img/sec-s7.jpg",
+    "img/sec-s8.jpg",
+    "img/sec-s9.jpg"
+  ],
+  "bytes": 768239,
+  "titles": {
+    "english": "Life Processes in Plants",
+    "original": "पादपों में जैव प्रक्रम",
+    "simple": "पौधे कैसे जीते और बढ़ते हैं"
+  },
+  "subjects": {
+    "english": "Science"
+  }
+}

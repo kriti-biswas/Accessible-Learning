@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="theme-color" content="#1a5fb4">
+  <meta name="description" content="Textbook chapters in your own language, at your reading level, with audio and quizzes. Works offline.">
+  <title>सरल सीख</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" id="skip" href="#main">मुख्य सामग्री पर जाएँ</a>
+  <header class="bar">
+    <a href="#/" class="brand" id="brand">सरल सीख</a>
+    <span id="net" class="net" role="status"></span>
+    <button id="install" class="btn" type="button" hidden>Install</button>
+  </header>
+  <details id="settings" class="settings">
+    <summary id="settings-label">सेटिंग्स</summary>
+    <div id="settings-body"></div>
+  </details>
+  <main id="main" tabindex="-1">
+    <noscript>This app needs JavaScript. / इस ऐप के लिए JavaScript चालू करें।</noscript>
+  </main>
+  <div id="player" class="player" hidden>
+    <span id="player-label" aria-hidden="true">🔊</span>
+    <button id="player-stop" class="btn primary" type="button">रोकें</button>
+  </div>
+  <div id="live" class="sr-only" aria-live="polite"></div>
+</body>
+</html>

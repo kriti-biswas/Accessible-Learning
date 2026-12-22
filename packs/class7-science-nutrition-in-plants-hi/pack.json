@@ -1,0 +1,726 @@
+{
+  "schema": 1,
+  "id": "class7-science-nutrition-in-plants-hi",
+  "version": 4,
+  "title": "पादपों में पोषण",
+  "subject": "विज्ञान",
+  "grade": 7,
+  "lang": "hi-IN",
+  "quizLang": "hi-IN",
+  "source": {
+    "title": "NCERT Class 7 Science, Ch. 1 Nutrition in Plants (English edition)",
+    "copiedLevels": [
+      "english"
+    ],
+    "generatedBy": "global.anthropic.claude-opus-5-5",
+    "checkedBy": "global.anthropic.claude-haiku-5-5",
+    "generatedAt": "2026-12-21T09:05:03Z"
+  },
+  "review": {
+    "status": "pending",
+    "note": "quiz translation added; check it in the app"
+  },
+  "levels": [
+    {
+      "id": "english",
+      "label": "English — textbook",
+      "lang": "en-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "original",
+      "label": "हिंदी — AI अनुवाद",
+      "lang": "hi-IN",
+      "source": "translation"
+    },
+    {
+      "id": "simple",
+      "label": "आसान हिंदी — AI सरल रूप",
+      "lang": "hi-IN",
+      "source": "simplified"
+    }
+  ],
+  "defaultLevel": "simple",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": {
+        "english": "Introduction",
+        "original": "प्रस्तावना",
+        "simple": "शुरुआत"
+      },
+      "text": {
+        "english": "In Class VI you learnt that food is essential for all living organisms. You also learnt that carbohydrates, proteins, fats, vitamins and minerals are components of food. These components of food are called nutrients and are necessary for our body.\nAll living organisms require food. Plants can synthesise food for themselves but animals including humans cannot. They get it from plants or animals that eat plants. Thus, humans and animals are directly or indirectly dependent on plants.",
+        "original": "कक्षा 6 में आपने सीखा था कि सभी सजीवों के लिए भोजन आवश्यक है। आपने यह भी सीखा था कि कार्बोहाइड्रेट, प्रोटीन, वसा, विटामिन तथा खनिज भोजन के घटक हैं। भोजन के इन घटकों को पोषक कहते हैं और ये हमारे शरीर के लिए आवश्यक हैं।\nसभी सजीवों को भोजन की आवश्यकता होती है। पादप अपना भोजन स्वयं संश्लेषित कर सकते हैं, परंतु मनुष्य सहित जंतु ऐसा नहीं कर सकते। वे इसे पादपों से अथवा पादपों को खाने वाले जंतुओं से प्राप्त करते हैं। अतः मनुष्य तथा जंतु प्रत्यक्ष अथवा परोक्ष रूप से पादपों पर निर्भर हैं।",
+        "simple": "कक्षा 6 में आपने पढ़ा था कि सभी जीवों को खाना चाहिए।\nखाने में कई चीज़ें होती हैं। जैसे कार्बोहाइड्रेट, प्रोटीन, वसा (चिकनाई), विटामिन और खनिज। इन्हें पोषक कहते हैं। ये हमारे शरीर के लिए ज़रूरी हैं।\nपौधे अपना खाना खुद बनाते हैं। जानवर और इंसान अपना खाना खुद नहीं बना सकते। वे पौधों से खाना लेते हैं। या उन जानवरों से, जो पौधे खाते हैं।\nइसलिए इंसान और जानवर पौधों पर टिके हैं। कभी सीधे, कभी किसी और जीव के ज़रिए।"
+      },
+      "example": {
+        "english": "Components of food (nutrients): carbohydrates, proteins, fats, vitamins, minerals",
+        "original": "भोजन के घटक (पोषक): कार्बोहाइड्रेट, प्रोटीन, वसा, विटामिन, खनिज",
+        "simple": "खाने के पोषक: कार्बोहाइड्रेट, प्रोटीन, वसा, विटामिन, खनिज"
+      }
+    },
+    {
+      "id": "s2",
+      "heading": {
+        "english": "1.1 Mode of Nutrition in Plants",
+        "original": "1.1 पादपों में पोषण की विधि",
+        "simple": "पौधे खाना कैसे पाते हैं"
+      },
+      "text": {
+        "english": "Plants are the only organisms that can prepare food for themselves by using water, carbon dioxide and minerals. The raw materials are present in their surroundings.\nThe nutrients enable living organisms to build their bodies, to grow, to repair damaged parts of their bodies and provide the energy to carry out life processes. Nutrition is the mode of taking food by an organism and its utilisation by the body. The mode of nutrition in which organisms make food themselves from simple substances is called autotrophic (auto = self; trophos = nourishment) nutrition. Therefore, plants are called autotrophs. Animals and most other organisms take in food prepared by plants. They are called heterotrophs (heteros = other).\nNow we may ask where the food factories of plants are located: whether food is made in all parts of a plant or only in certain parts? How do plants obtain the raw materials from the surroundings? How do they transport them to the food factories of plants?",
+        "original": "पादप ही ऐसे जीव हैं जो जल, कार्बन डाइऑक्साइड तथा खनिजों का उपयोग करके अपना भोजन स्वयं बना सकते हैं। ये कच्चे पदार्थ उनके परिवेश में उपस्थित होते हैं।\nपोषक सजीवों को अपने शरीर का निर्माण करने, वृद्धि करने, शरीर के क्षतिग्रस्त भागों की मरम्मत करने में सक्षम बनाते हैं तथा जैव प्रक्रमों को संपन्न करने के लिए ऊर्जा प्रदान करते हैं। किसी जीव द्वारा भोजन ग्रहण करने तथा शरीर द्वारा उसके उपयोग की विधि को पोषण कहते हैं। पोषण की वह विधि जिसमें जीव सरल पदार्थों से अपना भोजन स्वयं बनाते हैं, स्वपोषी (ऑटो = स्वयं; ट्रॉफोस = पोषण) पोषण कहलाती है। इसलिए पादपों को स्वपोषी कहते हैं। जंतु एवं अधिकांश अन्य जीव पादपों द्वारा बनाया गया भोजन ग्रहण करते हैं। उन्हें विषमपोषी (हेटेरोस = अन्य) कहते हैं।\nअब हम पूछ सकते हैं कि पादपों के खाद्य कारखाने कहाँ स्थित हैं: क्या भोजन पादप के सभी भागों में बनता है अथवा केवल कुछ विशेष भागों में? पादप परिवेश से कच्चा माल कैसे प्राप्त करते हैं? वे इन्हें अपने खाद्य कारखानों तक कैसे पहुँचाते हैं?",
+        "simple": "पौधे अपना खाना खुद बनाते हैं। इसके लिए वे पानी, कार्बन डाइऑक्साइड और खनिज लेते हैं। ये कच्ची चीज़ें उनके आस-पास ही मिल जाती हैं।\nपोषक जीवों के बहुत काम आते हैं। इनसे शरीर बनता है। शरीर बढ़ता है। टूटे-फूटे हिस्सों की मरम्मत होती है। जीने के कामों के लिए ताकत (ऊर्जा) मिलती है।\nखाना लेना और शरीर में उसका इस्तेमाल करना — इसे पोषण कहते हैं।\nकुछ जीव सरल चीज़ों से अपना खाना खुद बनाते हैं। इसे स्वपोषी पोषण कहते हैं। 'ऑटो' का मतलब है खुद। 'ट्रॉफोस' का मतलब है पोषण। इसलिए पौधों को स्वपोषी कहते हैं।\nजानवर और ज़्यादातर दूसरे जीव पौधों का बनाया खाना खाते हैं। इन्हें विषमपोषी कहते हैं। 'हेटेरोस' का मतलब है दूसरा।\nअब कुछ सवाल उठते हैं। पौधे में खाना कहाँ बनता है? पूरे पौधे में या कुछ हिस्सों में? पौधे कच्ची चीज़ें कैसे लेते हैं? वे उन्हें खाना बनाने की जगह तक कैसे ले जाते हैं?"
+      },
+      "example": {
+        "english": "Autotrophs: make their own food from simple substances (green plants)\nHeterotrophs: take in food prepared by plants (animals and most other organisms)",
+        "original": "स्वपोषी: सरल पदार्थों से अपना भोजन स्वयं बनाते हैं (हरे पादप)\nविषमपोषी: पादपों द्वारा बनाया गया भोजन ग्रहण करते हैं (जंतु एवं अधिकांश अन्य जीव)",
+        "simple": "स्वपोषी = खुद खाना बनाने वाले (हरे पौधे)\nविषमपोषी = दूसरों का बना खाना खाने वाले (जानवर, इंसान)"
+      }
+    },
+    {
+      "id": "s3",
+      "heading": {
+        "english": "1.2 Photosynthesis — Food Making Process in Plants",
+        "original": "1.2 प्रकाश संश्लेषण — पादपों में भोजन बनाने का प्रक्रम",
+        "simple": "प्रकाश संश्लेषण — पौधे खाना कैसे बनाते हैं"
+      },
+      "text": {
+        "english": "Leaves are the food factories of plants. Therefore, all the raw materials must reach the leaf. Water and minerals present in the soil are absorbed by the roots and transported to the leaves. Carbon dioxide from air is taken in through the tiny pores present on the surface of leaves. These pores are surrounded by ‘guard cells’. Such pores are called stomata [Fig. 1.2 (c)].\nWater and minerals are transported to the leaves by the vessels which run like pipes throughout the root, the stem, the branches and the leaves. They form a continuous path or passage for the nutrients to reach the leaf. They are called vessels. You will learn more about transport of materials in plants in Chapter 7.\nThe leaves have a green pigment called chlorophyll. It helps leaves to capture the energy of the sunlight. This energy is used to synthesise (prepare) food from carbon dioxide and water. Since the synthesis of food occurs in the presence of sunlight, it is called photosynthesis (Photo: light; synthesis : to combine). So we find that chlorophyll, sunlight, carbon dioxide and water are necessary to carry out the process of photosynthesis. It is a unique process on the earth. The solar energy is captured by the leaves and stored in the plant in the form of food. Thus, sun is the ultimate source of energy for all living organisms.\nCan you imagine life on earth in the absence of photosynthesis!\nIn the absence of photosynthesis there would not be any food. The survival of almost all living organisms directly or indirectly depends upon the food made by the plants. Besides, oxygen which is essential for the survival of all organisms is produced during photosynthesis. In the absence of photosynthesis, life would be impossible on the earth.",
+        "original": "पत्तियाँ पादपों के खाद्य कारखाने हैं। अतः सभी कच्चे पदार्थों का पत्ती तक पहुँचना आवश्यक है। मृदा में उपस्थित जल एवं खनिज जड़ों द्वारा अवशोषित करके पत्तियों तक पहुँचाए जाते हैं। वायु से कार्बन डाइऑक्साइड पत्तियों की सतह पर उपस्थित सूक्ष्म छिद्रों द्वारा अंदर ली जाती है। ये छिद्र ‘द्वार कोशिकाओं’ से घिरे होते हैं। ऐसे छिद्रों को रंध्र कहते हैं [चित्र 1.2 (c)]।\nजल एवं खनिज पत्तियों तक वाहिकाओं द्वारा पहुँचाए जाते हैं, जो जड़, तना, शाखाओं तथा पत्तियों में पाइप की तरह फैली होती हैं। ये पोषकों के पत्ती तक पहुँचने के लिए एक सतत पथ अथवा मार्ग बनाती हैं। इन्हें वाहिकाएँ कहते हैं। पादपों में पदार्थों के परिवहन के बारे में आप अध्याय 7 में और अधिक सीखेंगे।\nपत्तियों में एक हरा वर्णक होता है, जिसे पर्णहरित (क्लोरोफ़िल) कहते हैं। यह पत्तियों को सूर्य के प्रकाश की ऊर्जा ग्रहण करने में सहायता करता है। इस ऊर्जा का उपयोग कार्बन डाइऑक्साइड और जल से भोजन के संश्लेषण (निर्माण) में होता है। क्योंकि भोजन का संश्लेषण सूर्य के प्रकाश की उपस्थिति में होता है, इसलिए इसे प्रकाश संश्लेषण (फ़ोटो : प्रकाश; सिंथेसिस : जोड़ना) कहते हैं। इस प्रकार हम पाते हैं कि प्रकाश संश्लेषण के प्रक्रम के लिए पर्णहरित, सूर्य का प्रकाश, कार्बन डाइऑक्साइड तथा जल आवश्यक हैं। यह पृथ्वी पर एक अनूठा प्रक्रम है। पत्तियाँ सौर ऊर्जा को ग्रहण करती हैं और यह भोजन के रूप में पादप में संचित हो जाती है। अतः सूर्य सभी सजीवों के लिए ऊर्जा का अंतिम स्रोत है।\nक्या आप प्रकाश संश्लेषण की अनुपस्थिति में पृथ्वी पर जीवन की कल्पना कर सकते हैं!\nप्रकाश संश्लेषण के अभाव में कोई भोजन नहीं होगा। लगभग सभी सजीवों का अस्तित्व प्रत्यक्ष अथवा परोक्ष रूप से पादपों द्वारा बनाए गए भोजन पर निर्भर है। इसके अतिरिक्त, सभी जीवों के जीवित रहने के लिए आवश्यक ऑक्सीजन भी प्रकाश संश्लेषण के दौरान उत्पन्न होती है। प्रकाश संश्लेषण के अभाव में पृथ्वी पर जीवन असंभव होगा।",
+        "simple": "पत्तियाँ पौधे की रसोई हैं। यहीं खाना बनता है। इसलिए सारी कच्ची चीज़ें पत्ती तक पहुँचनी चाहिए।\nमिट्टी में पानी और खनिज होते हैं। जड़ें इन्हें सोख लेती हैं। फिर ये पत्तियों तक पहुँचते हैं।\nपत्तियों की सतह पर बहुत छोटे छेद होते हैं। इन छेदों से हवा की कार्बन डाइऑक्साइड अंदर जाती है। हर छेद के चारों ओर 'द्वार कोशिकाएँ' होती हैं। इन छेदों को रंध्र कहते हैं।\nपौधे में पाइप जैसी नलियाँ होती हैं। ये जड़, तने, डालियों और पत्तियों तक फैली रहती हैं। इन्हें वाहिकाएँ कहते हैं। इनसे पानी और खनिज बिना रुके पत्ती तक पहुँचते हैं। इसके बारे में आप अध्याय 7 में और पढ़ेंगे।\nपत्तियों में एक हरा रंग होता है। इसे पर्णहरित या क्लोरोफ़िल कहते हैं। यह धूप की ऊर्जा को पकड़ता है। इस ऊर्जा से पत्ती खाना बनाती है। खाना कार्बन डाइऑक्साइड और पानी से बनता है।\nयह काम धूप में होता है। इसलिए इसे प्रकाश संश्लेषण कहते हैं। 'फ़ोटो' का मतलब है रोशनी। 'सिंथेसिस' का मतलब है जोड़ना।\nप्रकाश संश्लेषण के लिए चार चीज़ें ज़रूरी हैं: पर्णहरित, धूप, कार्बन डाइऑक्साइड और पानी।\nधरती पर यह एक अनोखा काम है। पत्तियाँ सूरज की ऊर्जा पकड़ती हैं। यह ऊर्जा खाने के रूप में पौधे में जमा होती है। इसलिए सूरज ही सभी जीवों की ऊर्जा का मूल स्रोत है।\nसोचिए, अगर प्रकाश संश्लेषण न हो तो क्या होगा? तब कोई खाना नहीं होगा। लगभग सभी जीव पौधों के बनाए खाने पर टिके हैं।\nप्रकाश संश्लेषण में ऑक्सीजन भी बनती है। सभी जीवों को जीने के लिए ऑक्सीजन चाहिए। इसलिए प्रकाश संश्लेषण के बिना धरती पर जीवन हो ही नहीं सकता।"
+      },
+      "example": {
+        "english": "Needed for photosynthesis: chlorophyll + sunlight + carbon dioxide + water\nPhoto = light; synthesis = to combine",
+        "original": "प्रकाश संश्लेषण के लिए आवश्यक: पर्णहरित + सूर्य का प्रकाश + कार्बन डाइऑक्साइड + जल\nफ़ोटो = प्रकाश; सिंथेसिस = जोड़ना",
+        "simple": "खाना बनाने के लिए ज़रूरी: हरा रंग (पर्णहरित) + धूप + कार्बन डाइऑक्साइड + पानी\nफ़ोटो = रोशनी; सिंथेसिस = जोड़ना"
+      },
+      "image": "img/sec-s3.jpg",
+      "imageAlt": {
+        "english": "The picture shows a leaf in three parts. The first part shows a whole green leaf. The second part shows a section of a leaf with chlorophyll cells, and guard cells around a stoma. The third part shows one stoma up close, with two guard cells around the stomatal opening.",
+        "original": "चित्र में पत्ती तीन भागों में दिखाई गई है। चित्र के पहले भाग में एक पूरी हरी पत्ती है। दूसरे भाग में पत्ती का काट है, जिसमें पर्णहरित वाली कोशिकाएँ, द्वार कोशिकाएँ और रंध्र दिखाए गए हैं। तीसरे भाग में एक रंध्र बड़ा करके दिखाया है, जिसमें दो द्वार कोशिकाएँ रंध्र के छिद्र को घेरे हैं।",
+        "simple": "चित्र में पत्ती के तीन भाग हैं। चित्र के पहले भाग में एक हरी पत्ती है। दूसरे भाग में पत्ती को काटकर अंदर दिखाया है, इसमें हरी कोशिकाएँ और छोटे छेद हैं। तीसरे भाग में एक छेद बड़ा दिखाया है, दो द्वार कोशिकाएँ इस छेद को घेरे हैं।"
+      }
+    },
+    {
+      "id": "s4",
+      "heading": {
+        "english": "Cells",
+        "original": "कोशिकाएँ",
+        "simple": "कोशिका"
+      },
+      "text": {
+        "english": "You have seen that buildings are made of bricks. Similarly, the bodies of living organisms are made of tiny units called cells. Cells can be seen only under the microscope. Some organisms are made of only one cell. The cell is enclosed by a thin outer boundary, called the cell membrane. Most cells have a distinct, centrally located spherical structure called the nucleus (Fig. 1.1). The nucleus is surrounded by a jelly-like substance called cytoplasm.",
+        "original": "आपने देखा है कि भवन ईंटों से बने होते हैं। इसी प्रकार सजीवों के शरीर सूक्ष्म इकाइयों से बने होते हैं, जिन्हें कोशिकाएँ कहते हैं। कोशिकाओं को केवल सूक्ष्मदर्शी द्वारा ही देखा जा सकता है। कुछ जीव केवल एक कोशिका से बने होते हैं। कोशिका एक पतली बाहरी सीमा से घिरी होती है, जिसे कोशिका झिल्ली कहते हैं। अधिकांश कोशिकाओं में एक स्पष्ट, केंद्र में स्थित गोलाकार संरचना होती है, जिसे केंद्रक कहते हैं (चित्र 1.1)। केंद्रक एक जेली जैसे पदार्थ से घिरा होता है, जिसे कोशिकाद्रव्य कहते हैं।",
+        "simple": "मकान ईंटों से बनता है। वैसे ही जीवों का शरीर बहुत छोटी इकाइयों से बनता है। इन्हें कोशिकाएँ कहते हैं।\nकोशिकाएँ बहुत छोटी होती हैं। इन्हें सिर्फ़ सूक्ष्मदर्शी (माइक्रोस्कोप) से देख सकते हैं। कुछ जीव सिर्फ़ एक कोशिका से बने होते हैं।\nहर कोशिका के चारों ओर एक पतली परत होती है। इसे कोशिका झिल्ली कहते हैं।\nज़्यादातर कोशिकाओं के बीच में एक गोल हिस्सा होता है। इसे केंद्रक कहते हैं।\nकेंद्रक के चारों ओर जेली जैसी चीज़ भरी होती है। इसे कोशिकाद्रव्य कहते हैं।"
+      },
+      "example": {
+        "english": "Parts of a cell: cell membrane (thin outer boundary), cytoplasm (jelly-like substance), nucleus (centrally located spherical structure)",
+        "original": "कोशिका के भाग: कोशिका झिल्ली (पतली बाहरी सीमा), कोशिकाद्रव्य (जेली जैसा पदार्थ), केंद्रक (केंद्र में स्थित गोलाकार संरचना)",
+        "simple": "कोशिका के हिस्से: कोशिका झिल्ली (बाहर की पतली परत), कोशिकाद्रव्य (जेली जैसी चीज़), केंद्रक (बीच का गोल हिस्सा)"
+      },
+      "image": "img/sec-s4.jpg",
+      "imageAlt": {
+        "english": "The picture shows a group of cells. Each cell has a thin outer boundary labelled cell membrane, a jelly like part labelled cytoplasm, and a round dot in the middle labelled nucleus.",
+        "original": "चित्र में कई कोशिकाएँ दिखाई गई हैं। हर कोशिका की पतली बाहरी सीमा पर कोशिका झिल्ली लिखा है, जेली जैसे भाग पर कोशिकाद्रव्य लिखा है, और बीच की गोल संरचना पर केंद्रक लिखा है।",
+        "simple": "चित्र में कई कोशिकाएँ हैं। हर कोशिका के बाहर पतली झिल्ली है। अंदर जेली जैसा कोशिकाद्रव्य है। बीच में एक गोल केंद्रक है।"
+      }
+    },
+    {
+      "id": "s5",
+      "heading": {
+        "english": "The Photosynthesis Equation",
+        "original": "प्रकाश संश्लेषण का समीकरण",
+        "simple": "प्रकाश संश्लेषण का समीकरण"
+      },
+      "text": {
+        "english": "During photosynthesis, chlorophyll containing cells of leaves (Fig. 1.2), in the presence of sunlight, use carbon dioxide and water to synthesise carbohydrates (Fig. 1.3). The process can be represented in an equation:\nCarbon dioxide + water —(sunlight, chlorophyll)→ Carbohydrate + oxygen\nDuring the process oxygen is released. The presence of starch in leaves indicates the occurrence of photosynthesis. Starch is also a carbohydrate.\nActivity 1.1\nTake two potted plants of the same kind. Keep one in the dark (or in a black box) for 72 hours and the other in sunlight. Perform iodine test with the leaves of both the plants as you did in Class VI. Record your results. Now leave the pot which was earlier kept in the dark, in the sunlight for 3 – 4 days and perform the iodine test again on its leaves. Record your observations in your notebook.",
+        "original": "प्रकाश संश्लेषण के दौरान पत्तियों की पर्णहरित युक्त कोशिकाएँ (चित्र 1.2), सूर्य के प्रकाश की उपस्थिति में, कार्बन डाइऑक्साइड और जल का उपयोग करके कार्बोहाइड्रेट का संश्लेषण करती हैं (चित्र 1.3)। इस प्रक्रम को एक समीकरण द्वारा दर्शाया जा सकता है:\nकार्बन डाइऑक्साइड + जल —(सूर्य का प्रकाश, पर्णहरित)→ कार्बोहाइड्रेट + ऑक्सीजन\nइस प्रक्रम के दौरान ऑक्सीजन मुक्त होती है। पत्तियों में मंड की उपस्थिति प्रकाश संश्लेषण होने का संकेत देती है। मंड भी एक कार्बोहाइड्रेट है।\nक्रियाकलाप 1.1\nएक ही प्रकार के दो गमले वाले पादप लीजिए। एक को 72 घंटे के लिए अंधेरे में (अथवा किसी काले बक्से में) तथा दूसरे को सूर्य के प्रकाश में रखिए। जैसा आपने कक्षा 6 में किया था, दोनों पादपों की पत्तियों के साथ आयोडीन परीक्षण कीजिए। अपने परिणाम लिखिए। अब जिस गमले को पहले अंधेरे में रखा गया था, उसे 3–4 दिन के लिए सूर्य के प्रकाश में छोड़ दीजिए और उसकी पत्तियों पर पुनः आयोडीन परीक्षण कीजिए। अपने प्रेक्षण अपनी नोटबुक में लिखिए।",
+        "simple": "पत्तियों की कुछ कोशिकाओं में पर्णहरित होता है। प्रकाश संश्लेषण इन्हीं में होता है।\nये कोशिकाएँ धूप में काम करती हैं। वे कार्बन डाइऑक्साइड और पानी लेती हैं। इनसे कार्बोहाइड्रेट बनाती हैं।\nइसे एक समीकरण से ऐसे लिखते हैं:\nकार्बन डाइऑक्साइड + पानी —(धूप, पर्णहरित)→ कार्बोहाइड्रेट + ऑक्सीजन\nइस काम में ऑक्सीजन बाहर निकलती है।\nपत्ती में मंड (स्टार्च) मिले, तो समझिए प्रकाश संश्लेषण हुआ है। मंड भी एक कार्बोहाइड्रेट है।\nक्रियाकलाप 1.1 (करके देखिए)\nएक ही तरह के दो गमले वाले पौधे लीजिए। एक को 72 घंटे अंधेरे में रखिए। चाहें तो काले डिब्बे में रखिए। दूसरे को धूप में रखिए।\nदोनों की पत्तियों पर आयोडीन जाँच कीजिए। यह जाँच आपने कक्षा 6 में की थी। नतीजे लिखिए।\nअब अंधेरे वाले गमले को 3–4 दिन धूप में रखिए। फिर उसकी पत्तियों पर दोबारा आयोडीन जाँच कीजिए। जो देखा, कॉपी में लिखिए।"
+      },
+      "example": {
+        "english": "Carbon dioxide + Water —(sunlight, chlorophyll)→ Carbohydrate + Oxygen",
+        "original": "कार्बन डाइऑक्साइड + जल —(सूर्य का प्रकाश, पर्णहरित)→ कार्बोहाइड्रेट + ऑक्सीजन",
+        "simple": "कार्बन डाइऑक्साइड + पानी —(धूप, पर्णहरित)→ कार्बोहाइड्रेट (खाना) + ऑक्सीजन"
+      },
+      "image": "img/sec-s5.jpg",
+      "imageAlt": {
+        "english": "The picture shows a plant in sunlight. An arrow from the sun labelled light energy points to a leaf. Carbon dioxide arrows go into the leaf, oxygen arrows come out, and arrows show water entering the roots from the soil.",
+        "original": "चित्र में धूप में खड़ा एक पौधा है। सूर्य से एक तीर पत्ती की ओर जाता है, जिस पर प्रकाश ऊर्जा लिखा है। कार्बन डाइऑक्साइड के तीर पत्ती में जाते हैं, ऑक्सीजन के तीर बाहर आते हैं, और मिट्टी से जड़ों में जल जाता दिखाया है।",
+        "simple": "चित्र में धूप में एक पौधा है। सूरज की रोशनी पत्ती पर पड़ती है। कार्बन डाइऑक्साइड पत्ती के अंदर जाती है और ऑक्सीजन बाहर आती है। जड़ें मिट्टी से पानी लेती हैं।"
+      }
+    },
+    {
+      "id": "s6",
+      "heading": {
+        "english": "Coloured Leaves, Green Stems and Algae",
+        "original": "रंगीन पत्तियाँ, हरे तने तथा शैवाल",
+        "simple": "रंगीन पत्तियाँ, हरे तने और शैवाल"
+      },
+      "text": {
+        "english": "Boojho has observed some plants with deep red, violet or brown leaves. He wants to know whether these leaves also carry out photosynthesis.\nThe leaves other than green also have chlorophyll. The large amount of red, brown and other pigments mask the green colour (Fig. 1.4). Photosynthesis takes place in these leaves also.\nBesides leaves, photosynthesis also takes place in other green parts of the plant — in green stems and green branches. The desert plants have scale- or spine-like leaves to reduce loss of water by transpiration. These plants have green stems which carry out photosynthesis.\nYou often see slimy, green patches in ponds or stagnant water bodies. These are generally formed by the growth of organisms called algae. Can you guess why algae are green in colour? They contain chlorophyll which gives them the green colour. Algae can also prepare their own food by photosynthesis.",
+        "original": "बूझो ने कुछ ऐसे पादप देखे हैं जिनकी पत्तियाँ गहरी लाल, बैंगनी अथवा भूरी हैं। वह जानना चाहता है कि क्या ये पत्तियाँ भी प्रकाश संश्लेषण करती हैं।\nहरे रंग के अतिरिक्त अन्य रंगों वाली पत्तियों में भी पर्णहरित होता है। लाल, भूरे तथा अन्य वर्णकों की अधिक मात्रा हरे रंग को ढक लेती है (चित्र 1.4)। इन पत्तियों में भी प्रकाश संश्लेषण होता है।\nपत्तियों के अतिरिक्त, प्रकाश संश्लेषण पादप के अन्य हरे भागों — हरे तनों तथा हरी शाखाओं में भी होता है। मरुस्थलीय पादपों में वाष्पोत्सर्जन द्वारा जल की हानि को कम करने के लिए शल्क अथवा काँटे जैसी पत्तियाँ होती हैं। इन पादपों के तने हरे होते हैं, जो प्रकाश संश्लेषण करते हैं।\nआपने प्रायः तालाबों अथवा ठहरे हुए जल में चिपचिपे हरे धब्बे देखे होंगे। ये सामान्यतः शैवाल नामक जीवों की वृद्धि से बनते हैं। क्या आप अनुमान लगा सकते हैं कि शैवाल हरे रंग के क्यों होते हैं? इनमें पर्णहरित होता है, जो इन्हें हरा रंग प्रदान करता है। शैवाल भी प्रकाश संश्लेषण द्वारा अपना भोजन स्वयं बना सकते हैं।",
+        "simple": "कुछ पौधों की पत्तियाँ गहरी लाल, बैंगनी या भूरी होती हैं। बूझो पूछता है — क्या ये भी खाना बनाती हैं?\nहाँ। इन पत्तियों में भी पर्णहरित होता है। पर इनमें लाल, भूरे और दूसरे रंग बहुत ज़्यादा होते हैं। ये रंग हरे रंग को ढक देते हैं। इन पत्तियों में भी प्रकाश संश्लेषण होता है।\nखाना सिर्फ़ पत्तियों में नहीं बनता। पौधे के दूसरे हरे हिस्सों में भी बनता है। जैसे हरे तने और हरी डालियाँ।\nरेगिस्तान के पौधों की पत्तियाँ छिलके (शल्क) या काँटे जैसी होती हैं। इससे वाष्पोत्सर्जन से पानी कम निकलता है। पौधे से पानी का भाप बनकर निकलना वाष्पोत्सर्जन कहलाता है। इन पौधों के तने हरे होते हैं। यही हरे तने खाना बनाते हैं।\nतालाब या रुके पानी में फिसलन वाले हरे धब्बे दिखते हैं। ये ज़्यादातर शैवाल नाम के जीवों से बनते हैं।\nशैवाल हरे क्यों होते हैं? क्योंकि इनमें पर्णहरित होता है। शैवाल भी प्रकाश संश्लेषण से अपना खाना खुद बनाते हैं।"
+      },
+      "example": {
+        "english": "Desert plants: scale- or spine-like leaves → less loss of water by transpiration; green stems → photosynthesis",
+        "original": "मरुस्थलीय पादप: शल्क अथवा काँटे जैसी पत्तियाँ → वाष्पोत्सर्जन द्वारा जल की कम हानि; हरे तने → प्रकाश संश्लेषण",
+        "simple": "रेगिस्तान का पौधा: काँटे जैसी पत्तियाँ → पानी कम उड़ता है; हरा तना → खाना बनाता है"
+      },
+      "image": "img/sec-s6.jpg",
+      "imageAlt": {
+        "english": "The picture shows six leaves of different colours. One is yellow with green spots, some are purple, one is reddish brown, one is pink with green patches, and one is yellow.",
+        "original": "चित्र में अलग अलग रंगों की छह पत्तियाँ हैं। एक पीली पत्ती पर हरे धब्बे हैं, कुछ बैंगनी हैं, एक लाल भूरी है, एक गुलाबी पत्ती पर हरे धब्बे हैं और एक पीली है।",
+        "simple": "चित्र में छह रंग बिरंगी पत्तियाँ हैं। कुछ बैंगनी हैं, एक भूरी है, एक गुलाबी है और कुछ पीली हैं। कई पत्तियों पर हरे धब्बे भी हैं।"
+      }
+    },
+    {
+      "id": "s7",
+      "heading": {
+        "english": "Synthesis of plant food other than carbohydrates",
+        "original": "कार्बोहाइड्रेट के अतिरिक्त अन्य पादप भोजन का संश्लेषण",
+        "simple": "पौधे प्रोटीन कैसे बनाते हैं"
+      },
+      "text": {
+        "english": "You have just learnt that plants synthesise carbohydrates through the process of photosynthesis. The carbohydrates are made of carbon, hydrogen and oxygen. These are used to synthesise other components of food such as proteins and fats. But proteins are nitrogenous substances which contain nitrogen. From where do the plants obtain nitrogen?\nRecall that nitrogen is present in abundance in gaseous form in the air. However, plants cannot absorb nitrogen in this form. Soil has certain bacteria that convert gaseous nitrogen into a usable form and release it into the soil. These are absorbed by the plants along with water. Also, you might have seen farmers adding fertilisers rich in nitrogen to the soil. In this way the plants fulfil their requirements of nitrogen along with the other constituents. Plants can then synthesise proteins and vitamins.",
+        "original": "आपने अभी सीखा कि पादप प्रकाश संश्लेषण के प्रक्रम द्वारा कार्बोहाइड्रेट का संश्लेषण करते हैं। कार्बोहाइड्रेट कार्बन, हाइड्रोजन तथा ऑक्सीजन से बने होते हैं। इनका उपयोग भोजन के अन्य घटकों, जैसे प्रोटीन और वसा, के संश्लेषण में होता है। परंतु प्रोटीन नाइट्रोजनी पदार्थ हैं, जिनमें नाइट्रोजन होता है। पादप नाइट्रोजन कहाँ से प्राप्त करते हैं?\nयाद कीजिए कि वायु में नाइट्रोजन गैसीय रूप में प्रचुर मात्रा में उपस्थित है। परंतु पादप इस रूप में नाइट्रोजन का अवशोषण नहीं कर सकते। मृदा में कुछ जीवाणु होते हैं, जो गैसीय नाइट्रोजन को उपयोगी रूप में परिवर्तित करके मृदा में मुक्त कर देते हैं। इन्हें पादप जल के साथ अवशोषित कर लेते हैं। आपने किसानों को मृदा में नाइट्रोजन से भरपूर उर्वरक मिलाते हुए भी देखा होगा। इस प्रकार पादप अन्य घटकों के साथ-साथ अपनी नाइट्रोजन की आवश्यकता की पूर्ति करते हैं। तब पादप प्रोटीन और विटामिन का संश्लेषण कर सकते हैं।",
+        "simple": "पौधे प्रकाश संश्लेषण से कार्बोहाइड्रेट बनाते हैं। कार्बोहाइड्रेट तीन चीज़ों से बनता है — कार्बन, हाइड्रोजन और ऑक्सीजन। पौधे इसी से खाने की दूसरी चीज़ें बनाते हैं। जैसे प्रोटीन और वसा।\nपर प्रोटीन में नाइट्रोजन भी होता है। तो पौधे नाइट्रोजन कहाँ से लाते हैं?\nहवा में नाइट्रोजन गैस बहुत ज़्यादा है। पर पौधे इस गैस को सीधे नहीं ले सकते।\nमिट्टी में कुछ जीवाणु (बैक्टीरिया) होते हैं। ये नाइट्रोजन गैस को काम लायक रूप में बदलते हैं। फिर उसे मिट्टी में छोड़ देते हैं। पौधे इसे पानी के साथ सोख लेते हैं।\nकिसान भी मिट्टी में नाइट्रोजन वाला उर्वरक (खाद) डालते हैं।\nऐसे पौधों को नाइट्रोजन और दूसरी चीज़ें मिल जाती हैं। तब पौधे प्रोटीन और विटामिन बना पाते हैं।"
+      },
+      "example": {
+        "english": "Nitrogen gas in air → bacteria in soil → usable nitrogen in soil → absorbed with water → proteins and vitamins",
+        "original": "वायु में नाइट्रोजन गैस → मृदा के जीवाणु → मृदा में उपयोगी नाइट्रोजन → जल के साथ अवशोषण → प्रोटीन और विटामिन",
+        "simple": "हवा की नाइट्रोजन गैस → मिट्टी के जीवाणु → काम लायक नाइट्रोजन → पानी के साथ जड़ में → प्रोटीन और विटामिन"
+      }
+    },
+    {
+      "id": "s8",
+      "heading": {
+        "english": "1.3 Other Modes of Nutrition in Plants",
+        "original": "1.3 पादपों में पोषण की अन्य विधियाँ",
+        "simple": "पोषण के दूसरे तरीके — परजीवी"
+      },
+      "text": {
+        "english": "There are some plants which do not have chlorophyll. They cannot synthesise food. How do they survive and from where do they derive nutrition? Like humans and animals such plants depend on the food produced by other plants. They use the heterotrophic mode of nutrition. Look at Fig. 1.5. Do you see a yellow wiry branched structure twining around the stem and branches of a tree? This is a plant called Cuscuta (Amarbel). It does not have chlorophyll. It takes readymade food from the plant on which it is climbing. The plant on which it climbs is called the host. Since it deprives the host of valuable nutrients, Cuscuta is called the parasite. Are we and other animals also a kind of parasites? You should think about it and discuss with your teacher.\nPaheli wants to know whether mosquitoes, bed bugs, lice and leeches that suck our blood are also parasites.",
+        "original": "कुछ पादप ऐसे हैं जिनमें पर्णहरित नहीं होता। वे भोजन का संश्लेषण नहीं कर सकते। वे कैसे जीवित रहते हैं और पोषण कहाँ से प्राप्त करते हैं? मनुष्यों और जंतुओं की भाँति ऐसे पादप अन्य पादपों द्वारा बनाए गए भोजन पर निर्भर रहते हैं। वे पोषण की विषमपोषी विधि का उपयोग करते हैं। चित्र 1.5 देखिए। क्या आपको किसी वृक्ष के तने और शाखाओं पर लिपटी हुई पीले रंग की, तार जैसी शाखित संरचना दिखाई देती है? यह अमरबेल (कस्कुटा) नामक पादप है। इसमें पर्णहरित नहीं होता। यह जिस पादप पर चढ़ती है, उससे बना-बनाया भोजन लेती है। जिस पादप पर यह चढ़ती है, उसे परपोषी कहते हैं। क्योंकि यह परपोषी को मूल्यवान पोषकों से वंचित करती है, इसलिए अमरबेल को परजीवी कहते हैं। क्या हम और अन्य जंतु भी एक प्रकार के परजीवी हैं? आपको इस पर विचार करना चाहिए और अपने शिक्षक से चर्चा करनी चाहिए।\nपहेली जानना चाहती है कि क्या हमारा रक्त चूसने वाले मच्छर, खटमल, जूँ और जोंक भी परजीवी हैं।",
+        "simple": "कुछ पौधों में पर्णहरित नहीं होता। ये अपना खाना नहीं बना सकते। तो ये कैसे जीते हैं?\nये इंसानों और जानवरों की तरह दूसरों पर टिके हैं। ये दूसरे पौधों का बना खाना लेते हैं। यह विषमपोषी पोषण है।\nकभी-कभी पेड़ के तने और डालियों पर पीली, तार जैसी बेल लिपटी दिखती है। इसमें कई शाखाएँ होती हैं। यह अमरबेल है। इसे कस्कुटा भी कहते हैं।\nअमरबेल में पर्णहरित नहीं होता। यह जिस पौधे पर चढ़ती है, उसी से बना-बनाया खाना लेती है। उस पौधे को परपोषी कहते हैं।\nअमरबेल परपोषी के कीमती पोषक छीन लेती है। इसलिए अमरबेल को परजीवी कहते हैं।\nसोचिए — क्या हम और दूसरे जानवर भी एक तरह के परजीवी हैं? अपने शिक्षक से बात कीजिए।\nपहेली पूछती है — मच्छर, खटमल, जूँ और जोंक हमारा खून चूसते हैं। क्या ये भी परजीवी हैं?"
+      },
+      "example": {
+        "english": "Cuscuta (parasite) —takes readymade food from→ host plant",
+        "original": "अमरबेल (परजीवी) —बना-बनाया भोजन लेती है→ परपोषी पादप से",
+        "simple": "अमरबेल (परजीवी) → खाना छीनती है → परपोषी पौधे से"
+      }
+    },
+    {
+      "id": "s9",
+      "heading": {
+        "english": "Insectivorous Plants",
+        "original": "कीटभक्षी पादप",
+        "simple": "कीड़े खाने वाले पौधे"
+      },
+      "text": {
+        "english": "Have you seen or heard of plants that can eat animals? There are a few plants which can trap insects and digest them. Is it not amazing? Such plants may be green or of some other colour. Look at the plant in Fig. 1.6. The pitcher-like or jug-like structure is the modified part of leaf. The apex of the leaf forms a lid which can open and close the mouth of the pitcher. Inside the pitcher there are hair which are directed downwards. When an insect lands in the pitcher, the lid closes and the trapped insect gets entangled into the hair. The lid closes and the insect is trapped. The insect is digested by the digestive juices secreted in the pitcher and its nutrients are absorbed. Such insect-eating plants are called insectivorous plants.\nIs it possible that such plants do not get all the required nutrients from the soil in which they grow?\nBoojho is confused. If the pitcher plant is green and carries out photosynthesis, then why does it feed on insects?",
+        "original": "क्या आपने ऐसे पादपों को देखा है अथवा उनके बारे में सुना है जो जंतुओं को खा सकते हैं? कुछ पादप ऐसे हैं जो कीटों को पकड़कर उनका पाचन कर सकते हैं। क्या यह आश्चर्यजनक नहीं है? ऐसे पादप हरे अथवा किसी अन्य रंग के हो सकते हैं। चित्र 1.6 में दिए गए पादप को देखिए। घड़े जैसी अथवा जग जैसी संरचना पत्ती का रूपांतरित भाग है। पत्ती का शीर्ष एक ढक्कन बनाता है, जो घड़े के मुँह को खोल और बंद कर सकता है। घड़े के अंदर नीचे की ओर मुड़े हुए रोम होते हैं। जब कोई कीट घड़े में बैठता है, तो ढक्कन बंद हो जाता है और फँसा हुआ कीट रोमों में उलझ जाता है। ढक्कन बंद हो जाता है और कीट फँस जाता है। घड़े में स्रावित पाचक रसों द्वारा कीट का पाचन हो जाता है और उसके पोषकों का अवशोषण कर लिया जाता है। ऐसे कीट खाने वाले पादपों को कीटभक्षी पादप कहते हैं।\nक्या यह संभव है कि ऐसे पादपों को उस मृदा से सभी आवश्यक पोषक प्राप्त नहीं होते जिसमें वे उगते हैं?\nबूझो उलझन में है। यदि घटपर्णी पादप हरा है और प्रकाश संश्लेषण करता है, तो वह कीटों को क्यों खाता है?",
+        "simple": "क्या कोई पौधा जानवरों को खा सकता है? हाँ, कुछ पौधे कीड़ों को पकड़कर पचा लेते हैं। है न कमाल की बात!\nऐसे पौधे हरे भी हो सकते हैं। किसी और रंग के भी हो सकते हैं।\nघटपर्णी (पिचर प्लांट) ऐसा ही एक पौधा है। इसकी पत्ती का एक हिस्सा बदलकर घड़े या जग जैसा बन जाता है। पत्ती का ऊपरी सिरा ढक्कन बनता है। यह ढक्कन घड़े का मुँह खोलता और बंद करता है।\nघड़े के अंदर बाल होते हैं। ये बाल नीचे की ओर झुके होते हैं।\nकोई कीड़ा घड़े में आता है। तब ढक्कन बंद हो जाता है। कीड़ा बालों में उलझकर फँस जाता है।\nघड़े में पचाने वाले रस निकलते हैं। ये रस कीड़े को पचा देते हैं। फिर पौधा उसके पोषक सोख लेता है।\nकीड़े खाने वाले ऐसे पौधों को कीटभक्षी पौधे कहते हैं।\nसोचिए — क्या इन पौधों को मिट्टी से सारे पोषक नहीं मिलते?\nबूझो उलझन में है। घटपर्णी हरा है और प्रकाश संश्लेषण करता है। फिर यह कीड़े क्यों खाता है?"
+      },
+      "example": {
+        "english": "Insect lands in pitcher → lid closes → insect entangled in hair → digestive juices digest it → nutrients absorbed",
+        "original": "कीट घड़े में बैठता है → ढक्कन बंद → कीट रोमों में उलझता है → पाचक रस पाचन करते हैं → पोषकों का अवशोषण",
+        "simple": "कीड़ा घड़े में गया → ढक्कन बंद → कीड़ा बालों में फँसा → रस ने पचाया → पौधे ने पोषक सोखे"
+      },
+      "image": "img/sec-s9.jpg",
+      "imageAlt": {
+        "english": "The picture shows a pitcher plant with jug shaped pitchers hanging from its leaves. A close up of one pitcher shows a lid on top, and a label says leaf modified into pitcher.",
+        "original": "चित्र में घटपर्णी पौधा है, जिसकी पत्तियों से घड़े जैसी संरचनाएँ लटकी हैं। एक घड़े को पास से दिखाया है, उसके ऊपर ढक्कन है और लिखा है कि पत्ती घड़े में बदल गई है।",
+        "simple": "चित्र में एक पौधा है जिस पर घड़े जैसे भाग लटके हैं। एक घड़ा बड़ा करके दिखाया है। उसके ऊपर ढक्कन है। यह घड़ा असल में बदली हुई पत्ती है।"
+      }
+    },
+    {
+      "id": "s10",
+      "heading": {
+        "english": "1.4 Saprotrophs",
+        "original": "1.4 मृतजीवी",
+        "simple": "मृतजीवी — सड़ी चीज़ों से पोषण"
+      },
+      "text": {
+        "english": "You might have seen packets of mushrooms sold in the vegetable market. You may have also seen fluffy umbrella-like patches growing in moist soils or on rotting wood during the rainy season (Fig. 1.7). Let us find out what type of nutrients they need to survive and from where they get them.\nBoojho wants to know how these organisms acquire nutrients. They do not have mouths like animals do. They are not like green plants as they lack chlorophyll and cannot make food by photosynthesis.\nActivity 1.2\nTake a piece of bread and moisten it with water. Leave it in a moist warm place for 2–3 days or until fluffy patches appear on them (Fig. 1.8). What is the colour of these patches? Observe the patches under a microscope or a magnifying glass. Write down your observations in the notebook. You will see cotton-like threads spread on the piece of bread.\nThese organisms are called fungi. They have a different mode of nutrition. They absorb the nutrients from the bread. This mode of nutrition in which organisms take in nutrients from dead and decaying matter is called saprotrophic nutrition. Such organisms with saprotrophic mode of nutrition are called saprotrophs.\nFungi also grow on pickles, leather, clothes and other articles that are left in hot and humid weather for long time. During the rainy season they spoil many things. Ask your parents about the menace of fungi in your house.\nThe fungal spores are generally present in the air. When they land on wet and warm things they germinate and grow. Now, can you figure out how we can protect our things from getting spoiled?\nBoojho says once his grandfather told him that his wheat fields were spoiled by a fungus. He wants to know if fungi cause diseases also. Paheli told him that many fungi like yeast and mushrooms are useful, but some fungi cause diseases in plants, animals including humans. Some fungi are also used as medicines.",
+        "original": "आपने सब्ज़ी मंडी में मशरूम (खुंभी) के पैकेट बिकते देखे होंगे। आपने वर्षा ऋतु में नम मृदा अथवा सड़ती हुई लकड़ी पर उगते हुए छतरी जैसे रोएँदार धब्बे भी देखे होंगे (चित्र 1.7)। आइए, पता लगाएँ कि इन्हें जीवित रहने के लिए किस प्रकार के पोषकों की आवश्यकता होती है और ये उन्हें कहाँ से प्राप्त करते हैं।\nबूझो जानना चाहता है कि ये जीव पोषक कैसे प्राप्त करते हैं। इनमें जंतुओं की भाँति मुँह नहीं होता। ये हरे पादपों की तरह भी नहीं हैं, क्योंकि इनमें पर्णहरित नहीं होता और ये प्रकाश संश्लेषण द्वारा भोजन नहीं बना सकते।\nक्रियाकलाप 1.2\nडबल रोटी (ब्रेड) का एक टुकड़ा लीजिए और उसे जल से नम कीजिए। इसे किसी नम एवं गर्म स्थान पर 2–3 दिन के लिए अथवा तब तक छोड़ दीजिए, जब तक उस पर रोएँदार धब्बे दिखाई न देने लगें (चित्र 1.8)। इन धब्बों का रंग क्या है? इन धब्बों का सूक्ष्मदर्शी अथवा आवर्धक लेंस द्वारा प्रेक्षण कीजिए। अपने प्रेक्षण नोटबुक में लिखिए। आपको ब्रेड के टुकड़े पर फैले हुए रुई जैसे धागे दिखाई देंगे।\nइन जीवों को कवक कहते हैं। इनकी पोषण की विधि भिन्न है। ये ब्रेड से पोषकों का अवशोषण करते हैं। पोषण की वह विधि जिसमें जीव मृत एवं विघटित हो रहे पदार्थों से पोषक ग्रहण करते हैं, मृतजीवी पोषण कहलाती है। मृतजीवी पोषण विधि वाले ऐसे जीवों को मृतजीवी कहते हैं।\nकवक अचार, चमड़े, कपड़ों तथा उन अन्य वस्तुओं पर भी उग जाते हैं, जिन्हें गर्म एवं आर्द्र मौसम में लंबे समय तक छोड़ दिया जाता है। वर्षा ऋतु में ये अनेक वस्तुओं को खराब कर देते हैं। अपने माता-पिता से अपने घर में कवकों से होने वाली परेशानियों के बारे में पूछिए।\nकवक के बीजाणु सामान्यतः वायु में उपस्थित होते हैं। जब ये नम और गर्म वस्तुओं पर गिरते हैं, तो अंकुरित होकर वृद्धि करने लगते हैं। अब, क्या आप बता सकते हैं कि हम अपनी वस्तुओं को खराब होने से कैसे बचा सकते हैं?\nबूझो बताता है कि एक बार उसके दादाजी ने उसे बताया था कि उनके गेहूँ के खेत एक कवक द्वारा नष्ट हो गए थे। वह जानना चाहता है कि क्या कवक रोग भी उत्पन्न करते हैं। पहेली ने उसे बताया कि यीस्ट और मशरूम जैसे अनेक कवक उपयोगी हैं, परंतु कुछ कवक पादपों तथा मनुष्य सहित जंतुओं में रोग उत्पन्न करते हैं। कुछ कवकों का उपयोग औषधियों के रूप में भी होता है।",
+        "simple": "सब्ज़ी बाज़ार में मशरूम (खुंभी) के पैकेट बिकते हैं। बारिश में गीली मिट्टी या सड़ी लकड़ी पर छतरी जैसी फूली चीज़ें उगती दिखती हैं। इन्हें कौन-से पोषक चाहिए? ये उन्हें कहाँ से लाती हैं? आइए पता करें।\nबूझो सोचता है — इनका मुँह जानवरों जैसा नहीं होता। इनमें पर्णहरित भी नहीं होता। ये प्रकाश संश्लेषण से खाना नहीं बना सकतीं। तो ये पोषक कैसे लेती हैं?\nक्रियाकलाप 1.2 (करके देखिए)\nब्रेड का एक टुकड़ा लीजिए। उसे पानी से गीला कीजिए। उसे 2–3 दिन किसी गीली और गर्म जगह पर रखिए। या तब तक रखिए जब तक रुई जैसे धब्बे न दिखें। धब्बों का रंग देखिए। इन्हें सूक्ष्मदर्शी या आवर्धक लेंस (बड़ा दिखाने वाला शीशा) से देखिए। जो देखा, कॉपी में लिखिए। आपको ब्रेड पर रुई जैसे धागे फैले दिखेंगे।\nइन जीवों को कवक (फफूँद) कहते हैं। इनके पोषण का तरीका अलग है। ये ब्रेड से पोषक सोख लेते हैं।\nकुछ जीव मरी और सड़ती चीज़ों से पोषक लेते हैं। इसे मृतजीवी पोषण कहते हैं। ऐसे जीवों को मृतजीवी कहते हैं।\nकवक अचार, चमड़े और कपड़ों पर भी उग जाते हैं। ऐसा तब होता है जब चीज़ें गर्म और नम मौसम में बहुत दिन पड़ी रहें। बारिश के मौसम में ये बहुत चीज़ें खराब कर देते हैं। अपने माता-पिता से पूछिए — घर में फफूँद से क्या परेशानी होती है?\nकवक के बीजाणु (बहुत छोटे कण) अक्सर हवा में होते हैं। ये गीली और गर्म चीज़ों पर गिरते हैं। तब ये उगने और बढ़ने लगते हैं। अब सोचिए — हम अपनी चीज़ों को खराब होने से कैसे बचाएँ?\nबूझो के दादाजी के गेहूँ के खेत एक कवक ने खराब कर दिए थे। बूझो पूछता है — क्या कवक बीमारी भी करते हैं?\nपहेली बताती है — यीस्ट (खमीर) और मशरूम जैसे बहुत से कवक काम के हैं। पर कुछ कवक पौधों, जानवरों और इंसानों में बीमारी करते हैं। कुछ कवक दवा के रूप में भी काम आते हैं।"
+      },
+      "example": {
+        "english": "Fungal spores in air → land on wet and warm things → germinate and grow",
+        "original": "वायु में कवक के बीजाणु → नम और गर्म वस्तुओं पर गिरते हैं → अंकुरित होकर वृद्धि करते हैं",
+        "simple": "हवा में फफूँद के बीजाणु → गीली, गर्म चीज़ पर गिरे → उगकर फैल गए"
+      },
+      "image": "img/sec-s10.jpg",
+      "imageAlt": {
+        "english": "The picture shows a packet of mushrooms, a single mushroom growing on moist soil, and a piece of bread covered with fuzzy greenish mould, with a close up of the mould.",
+        "original": "चित्र में मशरूम का एक पैकेट, नम मिट्टी पर उगा एक मशरूम, और रोएँदार हरी फफूँदी से ढका डबल रोटी का टुकड़ा है। फफूँदी को पास से बड़ा करके भी दिखाया है।",
+        "simple": "चित्र में मशरूम का एक पैकेट है। मिट्टी पर उगा एक मशरूम है। डबल रोटी पर रोएँदार फफूँदी भी दिखाई है।"
+      }
+    },
+    {
+      "id": "s11",
+      "heading": {
+        "english": "Symbiosis",
+        "original": "सहजीवन",
+        "simple": "सहजीवन — मिलकर रहना"
+      },
+      "text": {
+        "english": "Some organisms live together and share both shelter and nutrients. This relationship is called symbiosis. For example, certain fungi live inside the roots of plants. The plants provide nutrients to the fungus and, in return, the fungus provides water and certain nutrients.\nIn organisms called lichens, a chlorophyll-containing partner, which is an alga, and a fungus live together. The fungus provides shelter, water and minerals to the alga and, in return, the alga prepares and provides food to the fungus.",
+        "original": "कुछ जीव एक साथ रहते हैं तथा आवास और पोषक दोनों को साझा करते हैं। इस संबंध को सहजीवन कहते हैं। उदाहरण के लिए, कुछ कवक पादपों की जड़ों के अंदर रहते हैं। पादप कवक को पोषक प्रदान करते हैं और बदले में कवक जल तथा कुछ पोषक प्रदान करता है।\nलाइकेन नामक जीवों में एक पर्णहरित युक्त साझीदार, जो एक शैवाल है, तथा एक कवक साथ-साथ रहते हैं। कवक शैवाल को आवास, जल एवं खनिज प्रदान करता है और बदले में शैवाल भोजन बनाकर कवक को प्रदान करता है।",
+        "simple": "कुछ जीव साथ-साथ रहते हैं। वे घर और पोषक दोनों बाँटते हैं। इस रिश्ते को सहजीवन कहते हैं।\nजैसे, कुछ कवक पौधों की जड़ों के अंदर रहते हैं। पौधा कवक को पोषक देता है। बदले में कवक पौधे को पानी और कुछ पोषक देता है।\nलाइकेन भी ऐसा ही जीव है। इसमें दो साथी साथ रहते हैं — एक शैवाल और एक कवक। शैवाल में पर्णहरित होता है।\nकवक शैवाल को रहने की जगह, पानी और खनिज देता है। बदले में शैवाल खाना बनाता है। वह यह खाना कवक को देता है।"
+      },
+      "example": {
+        "english": "Lichen: fungus → shelter, water, minerals → alga\nalga → food → fungus",
+        "original": "लाइकेन: कवक → आवास, जल, खनिज → शैवाल\nशैवाल → भोजन → कवक",
+        "simple": "लाइकेन: कवक → घर, पानी, खनिज → शैवाल\nशैवाल → खाना → कवक"
+      }
+    },
+    {
+      "id": "s12",
+      "heading": {
+        "english": "1.5 How Nutrients are Replenished in the Soil",
+        "original": "1.5 मृदा में पोषकों की पुनःपूर्ति कैसे होती है",
+        "simple": "मिट्टी में पोषक फिर से कैसे आते हैं"
+      },
+      "text": {
+        "english": "Have you seen farmers spreading manure or fertilisers in the fields, or gardeners using them in lawns or in pots? Do you know why this is done?\nYou learnt that plants absorb minerals and nutrients from the soil. So, their amounts in the soil keep on declining. Fertilisers and manures contain nutrients such as nitrogen, potassium, phosphorous, etc. These nutrients need to be added from time to time to enrich the soil. We can grow plants and keep them healthy if we can fulfil the nutrient requirement of plants.\nUsually crop plants absorb a lot of nitrogen and the soil becomes deficient in nitrogen. You learnt that though nitrogen gas is available in plenty in the air, plants cannot use it in the manner they can use carbon dioxide. They need nitrogen in a soluble form. The bacterium called Rhizobium can take atmospheric nitrogen and convert it into a usable form. But Rhizobium cannot make its own food. So it often lives in the roots of gram, peas, moong, beans and other legumes and provides them with nitrogen. In return, the plants provide food and shelter to the bacteria. They, thus, have a symbiotic relationship. This association is of great significance for the farmers. They can reduce the use of nitrogenous fertiliser where leguminous plants are grown. Most of the pulses (dals) are obtained from leguminous plants.\nIn this chapter you learnt that most of the plants are autotrophs. Only a few plants are parasitic or saprotrophic. They derive nutrition from other organisms. All animals are categorised as heterotrophs since they depend on plants and other animals for food. Can we say that the insectivorous plants are partial heterotrophs?",
+        "original": "क्या आपने किसानों को खेतों में खाद अथवा उर्वरक डालते हुए, अथवा मालियों को लॉन या गमलों में इनका उपयोग करते हुए देखा है? क्या आप जानते हैं कि ऐसा क्यों किया जाता है?\nआपने सीखा कि पादप मृदा से खनिज और पोषक अवशोषित करते हैं। इसलिए मृदा में इनकी मात्रा निरंतर घटती रहती है। उर्वरकों और खादों में नाइट्रोजन, पोटैशियम, फ़ॉस्फ़ोरस आदि पोषक होते हैं। मृदा को समृद्ध बनाने के लिए इन पोषकों को समय-समय पर मिलाना आवश्यक है। यदि हम पादपों की पोषक आवश्यकताओं की पूर्ति कर सकें, तो हम पादपों को उगा सकते हैं और उन्हें स्वस्थ रख सकते हैं।\nसामान्यतः फ़सली पादप अधिक मात्रा में नाइट्रोजन का अवशोषण करते हैं और मृदा में नाइट्रोजन की कमी हो जाती है। आपने सीखा कि यद्यपि वायु में नाइट्रोजन गैस प्रचुर मात्रा में उपलब्ध है, फिर भी पादप इसका उपयोग उस प्रकार नहीं कर सकते, जिस प्रकार वे कार्बन डाइऑक्साइड का उपयोग करते हैं। उन्हें नाइट्रोजन विलेय रूप में चाहिए। राइज़ोबियम नामक जीवाणु वायुमंडलीय नाइट्रोजन को ग्रहण करके उपयोगी रूप में परिवर्तित कर सकता है। परंतु राइज़ोबियम अपना भोजन स्वयं नहीं बना सकता। इसलिए यह प्रायः चना, मटर, मूँग, सेम तथा अन्य फलीदार पादपों की जड़ों में रहता है और उन्हें नाइट्रोजन प्रदान करता है। बदले में, पादप जीवाणुओं को भोजन और आवास प्रदान करते हैं। इस प्रकार उनमें सहजीवी संबंध होता है। यह संबंध किसानों के लिए अत्यंत महत्वपूर्ण है। जहाँ फलीदार पादप उगाए जाते हैं, वहाँ वे नाइट्रोजनी उर्वरकों का उपयोग कम कर सकते हैं। अधिकांश दालें फलीदार पादपों से प्राप्त होती हैं।\nइस अध्याय में आपने सीखा कि अधिकांश पादप स्वपोषी हैं। केवल कुछ पादप परजीवी अथवा मृतजीवी हैं। वे अन्य जीवों से पोषण प्राप्त करते हैं। सभी जंतुओं को विषमपोषी की श्रेणी में रखा जाता है, क्योंकि वे भोजन के लिए पादपों तथा अन्य जंतुओं पर निर्भर रहते हैं। क्या हम कह सकते हैं कि कीटभक्षी पादप आंशिक विषमपोषी हैं?",
+        "simple": "किसान खेतों में खाद या उर्वरक डालते हैं। माली भी लॉन और गमलों में इन्हें डालते हैं। ऐसा क्यों करते हैं?\nपौधे मिट्टी से खनिज और पोषक सोखते हैं। इसलिए मिट्टी में ये लगातार कम होते जाते हैं।\nखाद और उर्वरक में पोषक होते हैं। जैसे नाइट्रोजन, पोटैशियम, फ़ॉस्फ़ोरस। मिट्टी को उपजाऊ रखने के लिए इन्हें समय-समय पर डालना पड़ता है। पौधों को पूरे पोषक मिलें, तो वे उगेंगे और स्वस्थ रहेंगे।\nफ़सलें बहुत ज़्यादा नाइट्रोजन सोखती हैं। इससे मिट्टी में नाइट्रोजन कम हो जाता है।\nहवा में नाइट्रोजन गैस बहुत है। पर पौधे इसे कार्बन डाइऑक्साइड की तरह नहीं ले सकते। उन्हें नाइट्रोजन पानी में घुलने वाले रूप में चाहिए।\nराइज़ोबियम एक जीवाणु है। यह हवा की नाइट्रोजन लेकर उसे काम लायक बना देता है। पर राइज़ोबियम अपना खाना खुद नहीं बना सकता।\nइसलिए यह अक्सर चना, मटर, मूँग, सेम जैसे फलीदार पौधों की जड़ों में रहता है। यह पौधों को नाइट्रोजन देता है। बदले में पौधे इसे खाना और रहने की जगह देते हैं। यह सहजीवी रिश्ता है।\nयह रिश्ता किसानों के बहुत काम का है। जहाँ फलीदार पौधे उगते हैं, वहाँ नाइट्रोजन वाला उर्वरक कम डालना पड़ता है। ज़्यादातर दालें फलीदार पौधों से ही मिलती हैं।\nइस अध्याय का सार: ज़्यादातर पौधे स्वपोषी हैं। बस कुछ पौधे परजीवी या मृतजीवी हैं। ये दूसरे जीवों से पोषण लेते हैं। सभी जानवर विषमपोषी हैं। क्योंकि वे खाने के लिए पौधों और दूसरे जानवरों पर टिके हैं।\nसोचिए — क्या कीटभक्षी पौधे आधे विषमपोषी हैं?"
+      },
+      "example": {
+        "english": "Rhizobium → nitrogen → roots of legumes (gram, peas, moong, beans)\nLeguminous plants → food and shelter → Rhizobium",
+        "original": "राइज़ोबियम → नाइट्रोजन → फलीदार पादपों की जड़ें (चना, मटर, मूँग, सेम)\nफलीदार पादप → भोजन और आवास → राइज़ोबियम",
+        "simple": "राइज़ोबियम → नाइट्रोजन देता है → चना, मटर, मूँग, सेम को\nये पौधे → खाना और घर देते हैं → राइज़ोबियम को"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "पोषक (Nutrients)",
+      "meaning": "खाने की वे चीज़ें जो शरीर के लिए ज़रूरी हैं, जैसे प्रोटीन, विटामिन।",
+      "tr": {
+        "english": {
+          "term": "Nutrients",
+          "meaning": "Components of food that the body needs, such as proteins and vitamins."
+        }
+      }
+    },
+    {
+      "term": "पोषण (Nutrition)",
+      "meaning": "जीव का खाना लेना और शरीर में उसका इस्तेमाल करना।",
+      "tr": {
+        "english": {
+          "term": "Nutrition",
+          "meaning": "The taking in of food by an organism and its use by the body."
+        }
+      }
+    },
+    {
+      "term": "स्वपोषी (Autotrophs)",
+      "meaning": "जो जीव सरल चीज़ों से अपना खाना खुद बनाते हैं, जैसे हरे पौधे।",
+      "tr": {
+        "english": {
+          "term": "Autotrophs",
+          "meaning": "Organisms that make their own food from simple substances, such as green plants."
+        }
+      }
+    },
+    {
+      "term": "विषमपोषी (Heterotrophs)",
+      "meaning": "जो जीव दूसरों का बना खाना खाते हैं, जैसे जानवर और इंसान।",
+      "tr": {
+        "english": {
+          "term": "Heterotrophs",
+          "meaning": "Organisms that eat food made by others, such as animals and humans."
+        }
+      }
+    },
+    {
+      "term": "प्रकाश संश्लेषण (Photosynthesis)",
+      "meaning": "धूप में पत्तियों का कार्बन डाइऑक्साइड और पानी से खाना बनाना।",
+      "tr": {
+        "english": {
+          "term": "Photosynthesis",
+          "meaning": "The making of food by leaves from carbon dioxide and water in sunlight."
+        }
+      }
+    },
+    {
+      "term": "पर्णहरित (Chlorophyll)",
+      "meaning": "पत्तियों का हरा रंग, जो धूप की ऊर्जा पकड़ता है।",
+      "tr": {
+        "english": {
+          "term": "Chlorophyll",
+          "meaning": "The green pigment in leaves that captures the energy of sunlight."
+        }
+      }
+    },
+    {
+      "term": "रंध्र (Stomata)",
+      "meaning": "पत्ती की सतह पर बहुत छोटे छेद, जिनसे कार्बन डाइऑक्साइड अंदर जाती है।",
+      "tr": {
+        "english": {
+          "term": "Stomata",
+          "meaning": "Tiny pores on the surface of a leaf through which carbon dioxide enters."
+        }
+      }
+    },
+    {
+      "term": "वाहिकाएँ (Vessels)",
+      "meaning": "पौधे में पाइप जैसी नलियाँ, जो पानी और खनिज पत्तियों तक ले जाती हैं।",
+      "tr": {
+        "english": {
+          "term": "Vessels",
+          "meaning": "Pipe-like tubes in a plant that carry water and minerals to the leaves."
+        }
+      }
+    },
+    {
+      "term": "परजीवी (Parasite)",
+      "meaning": "वह जीव जो दूसरे जीव से उसका खाना या पोषक छीनकर जीता है, जैसे अमरबेल।",
+      "tr": {
+        "english": {
+          "term": "Parasite",
+          "meaning": "An organism that lives by taking food or nutrients from another organism, such as Cuscuta (Amarbel)."
+        }
+      }
+    },
+    {
+      "term": "परपोषी (Host)",
+      "meaning": "वह पौधा या जीव जिससे परजीवी खाना लेता है।",
+      "tr": {
+        "english": {
+          "term": "Host",
+          "meaning": "The plant or organism from which a parasite takes its food."
+        }
+      }
+    },
+    {
+      "term": "कीटभक्षी पादप (Insectivorous plants)",
+      "meaning": "कीड़ों को पकड़कर पचाने वाले पौधे, जैसे घटपर्णी।",
+      "tr": {
+        "english": {
+          "term": "Insectivorous plants",
+          "meaning": "Plants that trap and digest insects, such as the pitcher plant."
+        }
+      }
+    },
+    {
+      "term": "मृतजीवी (Saprotrophs)",
+      "meaning": "जो जीव मरी और सड़ती चीज़ों से पोषक लेते हैं, जैसे कवक।",
+      "tr": {
+        "english": {
+          "term": "Saprotrophs",
+          "meaning": "Organisms that take in nutrients from dead and decaying matter, such as fungi."
+        }
+      }
+    },
+    {
+      "term": "कवक (Fungi)",
+      "meaning": "फफूँद और मशरूम जैसे जीव, जिनमें पर्णहरित नहीं होता।",
+      "tr": {
+        "english": {
+          "term": "Fungi",
+          "meaning": "Organisms like moulds and mushrooms that do not have chlorophyll."
+        }
+      }
+    },
+    {
+      "term": "सहजीवन (Symbiosis)",
+      "meaning": "दो जीवों का साथ रहना और घर व पोषक आपस में बाँटना।",
+      "tr": {
+        "english": {
+          "term": "Symbiosis",
+          "meaning": "Two organisms living together and sharing shelter and nutrients."
+        }
+      }
+    },
+    {
+      "term": "शैवाल (Algae)",
+      "meaning": "तालाब या रुके पानी में उगने वाले हरे जीव, जो अपना खाना खुद बनाते हैं।",
+      "tr": {
+        "english": {
+          "term": "Algae",
+          "meaning": "Green organisms that grow in ponds or stagnant water and make their own food."
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "पौधों को स्वपोषी क्यों कहते हैं?",
+      "options": [
+        "वे दूसरे पौधों से खाना लेते हैं",
+        "वे सड़ी चीज़ों से पोषक लेते हैं",
+        "वे सरल चीज़ों से अपना खाना खुद बनाते हैं",
+        "वे कीड़े पकड़कर खाते हैं"
+      ],
+      "answer": 2,
+      "explanation": "पौधे पानी, कार्बन डाइऑक्साइड और खनिज से अपना खाना खुद बनाते हैं। खुद खाना बनाने वाले जीव स्वपोषी कहलाते हैं।",
+      "section": "s2",
+      "tr": {
+        "english": {
+          "question": "Why are plants called autotrophs?",
+          "options": [
+            "They take food from other plants",
+            "They take nutrients from rotting things",
+            "They make their own food from simple substances",
+            "They catch and eat insects"
+          ],
+          "explanation": "Plants make their own food from water, carbon dioxide and minerals. Organisms that make food themselves are called autotrophs."
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "हवा की कार्बन डाइऑक्साइड पत्ती के अंदर कैसे जाती है?",
+      "options": [
+        "पत्ती के छोटे छेदों (रंध्र) से",
+        "जड़ों से सोखकर",
+        "वाहिकाओं से",
+        "फूलों से"
+      ],
+      "answer": 0,
+      "explanation": "पत्ती की सतह पर छोटे छेद होते हैं, जिन्हें रंध्र कहते हैं। कार्बन डाइऑक्साइड इन्हीं से अंदर जाती है।",
+      "section": "s3",
+      "tr": {
+        "english": {
+          "question": "How does carbon dioxide from the air enter the leaf?",
+          "options": [
+            "Through tiny pores (stomata) of the leaf",
+            "By absorption through the roots",
+            "Through the vessels",
+            "Through the flowers"
+          ],
+          "explanation": "There are tiny pores on the surface of the leaf, called stomata. Carbon dioxide enters through these pores."
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "सूरज को सभी जीवों की ऊर्जा का मूल स्रोत क्यों कहते हैं?",
+      "options": [
+        "सूरज से बारिश होती है",
+        "सूरज मिट्टी को गर्म करता है",
+        "सूरज जीवों को पानी देता है",
+        "पत्तियाँ सूरज की ऊर्जा पकड़कर खाने के रूप में जमा करती हैं"
+      ],
+      "answer": 3,
+      "explanation": "पत्तियाँ धूप की ऊर्जा से खाना बनाती हैं। लगभग सभी जीव इसी खाने पर टिके हैं, इसलिए सूरज ऊर्जा का मूल स्रोत है।",
+      "section": "s3",
+      "tr": {
+        "english": {
+          "question": "Why is the sun called the ultimate source of energy for all living organisms?",
+          "options": [
+            "The sun causes rainfall",
+            "The sun heats the soil",
+            "The sun gives water to organisms",
+            "Leaves capture the sun's energy and store it as food"
+          ],
+          "explanation": "Leaves make food using the energy of sunlight. Almost all living organisms depend on this food, so the sun is the ultimate source of energy."
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "अगर किसी पत्ती में मंड (स्टार्च) मिले, तो इसका क्या मतलब है?",
+      "options": [
+        "पत्ती सूख गई है",
+        "पत्ती में प्रकाश संश्लेषण हुआ है",
+        "पत्ती पर कवक लगी है",
+        "पत्ती ने नाइट्रोजन गैस सोखी है"
+      ],
+      "answer": 1,
+      "explanation": "पत्ती में मंड का होना बताता है कि वहाँ प्रकाश संश्लेषण हुआ है। मंड भी एक कार्बोहाइड्रेट है।",
+      "section": "s5",
+      "tr": {
+        "english": {
+          "question": "If starch is found in a leaf, what does it mean?",
+          "options": [
+            "The leaf has dried up",
+            "Photosynthesis has taken place in the leaf",
+            "The leaf has fungus on it",
+            "The leaf has absorbed nitrogen gas"
+          ],
+          "explanation": "The presence of starch in a leaf shows that photosynthesis has taken place there. Starch is also a carbohydrate."
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "लाल या भूरी पत्तियों के बारे में कौन-सी बात सही है?",
+      "options": [
+        "इनमें पर्णहरित बिलकुल नहीं होता",
+        "ये कभी खाना नहीं बनातीं",
+        "इनमें पर्णहरित होता है, पर दूसरे रंग हरे रंग को ढक देते हैं",
+        "ये सिर्फ़ अंधेरे में खाना बनाती हैं"
+      ],
+      "answer": 2,
+      "explanation": "ऐसी पत्तियों में भी पर्णहरित होता है। लाल, भूरे रंग ज़्यादा होने से हरा रंग छिप जाता है, पर प्रकाश संश्लेषण होता है।",
+      "section": "s6",
+      "image": "img/q5.jpg",
+      "imageAlt": "चित्र में अलग-अलग रंगों की छह पत्तियाँ हैं, जैसे बैंगनी, भूरी, गुलाबी धब्बेदार और पीली पत्तियाँ।",
+      "tr": {
+        "english": {
+          "question": "Which statement about red or brown leaves is correct?",
+          "options": [
+            "They have no chlorophyll at all",
+            "They never make food",
+            "They have chlorophyll, but other colours mask the green colour",
+            "They make food only in the dark"
+          ],
+          "explanation": "Such leaves also have chlorophyll. The large amount of red and brown pigments hides the green colour, but photosynthesis takes place.",
+          "imageAlt": "The picture shows six leaves of different colours, such as purple, brown, pink spotted and yellow leaves."
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "अमरबेल को परजीवी क्यों कहते हैं?",
+      "options": [
+        "यह अपना खाना खुद बनाती है",
+        "यह परपोषी पौधे से उसके कीमती पोषक ले लेती है",
+        "यह कीड़ों को पकड़कर पचाती है",
+        "यह सड़ी लकड़ी पर उगती है"
+      ],
+      "answer": 1,
+      "explanation": "अमरबेल में पर्णहरित नहीं होता। यह जिस पौधे पर चढ़ती है, उससे बना-बनाया खाना लेकर उसे पोषकों से वंचित करती है।",
+      "section": "s8",
+      "tr": {
+        "english": {
+          "question": "Why is Cuscuta (Amarbel) called a parasite?",
+          "options": [
+            "It makes its own food",
+            "It takes valuable nutrients from the host plant",
+            "It catches and digests insects",
+            "It grows on rotting wood"
+          ],
+          "explanation": "Cuscuta does not have chlorophyll. It takes readymade food from the plant on which it climbs and deprives it of nutrients."
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "घटपर्णी पौधे का घड़े जैसा हिस्सा असल में क्या है?",
+      "options": [
+        "फूल",
+        "जड़",
+        "तना",
+        "पत्ती का बदला हुआ हिस्सा"
+      ],
+      "answer": 3,
+      "explanation": "घड़े जैसी बनावट पत्ती का बदला हुआ (रूपांतरित) हिस्सा है। पत्ती का ऊपरी सिरा ढक्कन बनाता है।",
+      "section": "s9",
+      "tr": {
+        "english": {
+          "question": "What is the pitcher-like part of the pitcher plant actually?",
+          "options": [
+            "A flower",
+            "A root",
+            "A stem",
+            "A modified part of the leaf"
+          ],
+          "explanation": "The pitcher-like structure is a modified part of the leaf. The apex of the leaf forms the lid."
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "गीली ब्रेड पर उगी फफूँद (कवक) अपना पोषण कैसे लेती है?",
+      "options": [
+        "ब्रेड जैसी मरी, सड़ती चीज़ से पोषक सोखकर",
+        "प्रकाश संश्लेषण से खाना बनाकर",
+        "कीड़े पकड़कर",
+        "किसी जीवित पौधे पर चढ़कर"
+      ],
+      "answer": 0,
+      "explanation": "कवक में पर्णहरित नहीं होता। ये मरी और सड़ती चीज़ों से पोषक सोखते हैं, इसलिए मृतजीवी कहलाते हैं।",
+      "section": "s10",
+      "image": "img/q8.jpg",
+      "imageAlt": "चित्र में एक थैली में रखे मशरूम, मिट्टी पर उगा एक मशरूम, और ब्रेड के टुकड़े दिखते हैं जिन पर रोएँदार फफूँद उगी है।",
+      "tr": {
+        "english": {
+          "question": "How does the fungus growing on wet bread get its nutrition?",
+          "options": [
+            "By absorbing nutrients from dead, decaying matter like bread",
+            "By making food through photosynthesis",
+            "By catching insects",
+            "By climbing on a living plant"
+          ],
+          "explanation": "Fungi do not have chlorophyll. They absorb nutrients from dead and decaying matter, so they are called saprotrophs.",
+          "imageAlt": "The picture shows mushrooms kept in a packet, a mushroom growing on the soil, and pieces of bread with fluffy fungus growing on them."
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "लाइकेन में शैवाल, कवक को क्या देता है?",
+      "options": [
+        "पानी",
+        "खनिज",
+        "खाना",
+        "रहने की जगह"
+      ],
+      "answer": 2,
+      "explanation": "शैवाल में पर्णहरित होता है, इसलिए वह खाना बनाकर कवक को देता है। बदले में कवक उसे घर, पानी और खनिज देता है।",
+      "section": "s11",
+      "tr": {
+        "english": {
+          "question": "In a lichen, what does the alga give to the fungus?",
+          "options": [
+            "Water",
+            "Minerals",
+            "Food",
+            "Shelter"
+          ],
+          "explanation": "The alga contains chlorophyll, so it prepares food and gives it to the fungus. In return, the fungus gives it shelter, water and minerals."
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "जहाँ चना, मटर जैसे फलीदार पौधे उगते हैं, वहाँ किसान नाइट्रोजन वाला उर्वरक कम क्यों डाल सकते हैं?",
+      "options": [
+        "इन पौधों को नाइट्रोजन की ज़रूरत नहीं होती",
+        "इनकी जड़ों में रहने वाला राइज़ोबियम इन्हें नाइट्रोजन देता है",
+        "ये हवा से सीधे नाइट्रोजन गैस ले लेते हैं",
+        "इनकी पत्तियाँ धूप से नाइट्रोजन बनाती हैं"
+      ],
+      "answer": 1,
+      "explanation": "राइज़ोबियम जीवाणु हवा की नाइट्रोजन को काम लायक बनाकर फलीदार पौधों को देता है। इसलिए वहाँ कम उर्वरक चाहिए।",
+      "section": "s12",
+      "tr": {
+        "english": {
+          "question": "Why can farmers use less nitrogenous fertiliser where leguminous plants like gram and peas are grown?",
+          "options": [
+            "These plants do not need nitrogen",
+            "Rhizobium living in their roots provides them with nitrogen",
+            "They take nitrogen gas directly from the air",
+            "Their leaves make nitrogen from sunlight"
+          ],
+          "explanation": "The bacterium Rhizobium converts atmospheric nitrogen into a usable form and gives it to leguminous plants. So less fertiliser is needed there."
+        }
+      }
+    }
+  ],
+  "files": [
+    "img/q5.jpg",
+    "img/q8.jpg",
+    "img/sec-s10.jpg",
+    "img/sec-s3.jpg",
+    "img/sec-s4.jpg",
+    "img/sec-s5.jpg",
+    "img/sec-s6.jpg",
+    "img/sec-s9.jpg"
+  ],
+  "bytes": 487744,
+  "titles": {
+    "english": "Nutrition in Plants",
+    "original": "पादपों में पोषण"
+  },
+  "subjects": {
+    "english": "Science"
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "schema": 1,
+  "id": "class1-english-my-bicycle-hi",
+  "version": 4,
+  "title": "मेरी साइकिल",
+  "subject": "अंग्रेज़ी",
+  "grade": 1,
+  "lang": "hi-IN",
+  "quizLang": "hi-IN",
+  "source": {
+    "title": "NCERT Class 1 English (Mridang), Ch. 1 My Bicycle",
+    "copiedLevels": [
+      "english"
+    ],
+    "generatedBy": "global.anthropic.claude-opus-5-5",
+    "checkedBy": "global.anthropic.claude-haiku-5-5",
+    "generatedAt": "2026-12-21T08:35:12Z"
+  },
+  "review": {
+    "status": "pending",
+    "note": "glossary translation added; check it in the app"
+  },
+  "levels": [
+    {
+      "id": "english",
+      "label": "English — textbook",
+      "lang": "en-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "original",
+      "label": "हिंदी — AI अनुवाद",
+      "lang": "hi-IN",
+      "source": "translation"
+    },
+    {
+      "id": "simple",
+      "label": "आसान हिंदी — AI सरल रूप",
+      "lang": "hi-IN",
+      "source": "simplified"
+    }
+  ],
+  "defaultLevel": "simple",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": {
+        "english": "Let us recite: Verse 1",
+        "original": "आओ कविता पढ़ें: पहला भाग",
+        "simple": "कविता: पहला भाग"
+      },
+      "text": {
+        "english": "I have a red bicycle.\nI pedal and I ride.\nTrin… trin… trin… goes the bell.\nMakes my friends move aside.",
+        "original": "मेरे पास एक लाल साइकिल है।\nमैं पैडल चलाता हूँ और सवारी करता हूँ।\nट्रिन… ट्रिन… ट्रिन… घंटी बजती है।\nजिससे मेरे मित्र एक ओर हट जाते हैं।",
+        "simple": "यह कविता एक बच्चे की साइकिल के बारे में है।\nबच्चे के पास एक लाल साइकिल है।\nबच्चा पैडल चलाता है। साइकिल चलती है।\nघंटी बजती है — ट्रिन… ट्रिन… ट्रिन…\nघंटी सुनकर दोस्त रास्ते से हट जाते हैं।"
+      },
+      "example": {
+        "english": "red | bicycle | bell | friends | ride",
+        "original": "red = लाल, bicycle = साइकिल, bell = घंटी, friends = मित्र, ride = सवारी करना",
+        "simple": "red – लाल\nbicycle – साइकिल\nbell – घंटी\nfriends – दोस्त\nride – साइकिल चलाना"
+      },
+      "image": "img/sec-s1.jpg",
+      "imageAlt": {
+        "english": "The picture shows a smiling boy in a green helmet riding a red bicycle on a path. Three happy children run and wave on both sides of the path, near a big tree.",
+        "original": "चित्र में हरा हेलमेट पहने एक मुस्कुराता लड़का रास्ते पर लाल साइकिल चला रहा है। रास्ते के दोनों ओर तीन खुश बच्चे दौड़ते हुए हाथ हिला रहे हैं, पास में एक बड़ा पेड़ है।",
+        "simple": "चित्र में एक लड़का लाल साइकिल चला रहा है। उसने हरा हेलमेट पहना है। तीन बच्चे पास में दौड़ रहे हैं और हाथ हिला रहे हैं।"
+      }
+    },
+    {
+      "id": "s2",
+      "heading": {
+        "english": "Let us recite: Verse 2",
+        "original": "आओ कविता पढ़ें: दूसरा भाग",
+        "simple": "कविता: दूसरा भाग"
+      },
+      "text": {
+        "english": "The seat is blue in colour,\nThe tyres and pedals are black.\nSometimes fast, sometimes slow,\nBut my bicycle is always on track.",
+        "original": "सीट का रंग नीला है,\nटायर और पैडल काले हैं।\nकभी तेज़, कभी धीमी,\nपर मेरी साइकिल सदा सही राह पर रहती है।",
+        "simple": "साइकिल की सीट नीली है।\nटायर काले हैं। पैडल भी काले हैं।\nसाइकिल कभी तेज़ चलती है।\nकभी धीरे चलती है।\nपर वह हमेशा सही रास्ते पर चलती है।"
+      },
+      "example": {
+        "english": "seat – blue\ntyres – black\npedals – black",
+        "original": "सीट – नीली (blue)\nटायर – काले (black)\nपैडल – काले (black)",
+        "simple": "seat (सीट) – blue (नीला)\ntyres (टायर) – black (काला)\npedals (पैडल) – black (काला)"
+      },
+      "image": "img/sec-s2.jpg",
+      "imageAlt": {
+        "english": "The picture shows three children in helmets riding bicycles one behind the other on a winding track through green fields. The boy in front rides a blue bicycle with black tyres.",
+        "original": "चित्र में हेलमेट पहने तीन बच्चे हरे खेतों के बीच घुमावदार राह पर एक के पीछे एक साइकिल चला रहे हैं। सबसे आगे वाला लड़का काले टायरों वाली नीली साइकिल पर है।",
+        "simple": "चित्र में तीन बच्चे साइकिल चला रहे हैं। वे एक टेढ़ी राह पर हैं। सबसे आगे वाले लड़के की साइकिल नीली है।"
+      }
+    },
+    {
+      "id": "s3",
+      "heading": {
+        "english": "Let us recite: Verse 3",
+        "original": "आओ कविता पढ़ें: तीसरा भाग",
+        "simple": "कविता: तीसरा भाग"
+      },
+      "text": {
+        "english": "To keep my bicycle moving,\nAll I need is some air.\nI put on my little helmet,\nAnd go happily everywhere.",
+        "original": "अपनी साइकिल को चलाते रहने के लिए,\nमुझे बस थोड़ी-सी हवा चाहिए।\nमैं अपना छोटा-सा हेलमेट पहनता हूँ,\nऔर खुशी-खुशी हर जगह जाता हूँ।",
+        "simple": "साइकिल चलती रहे, इसके लिए क्या चाहिए?\nबस थोड़ी-सी हवा चाहिए।\nबच्चा अपना छोटा हेलमेट पहनता है।\nफिर वह खुशी से हर जगह जाता है।"
+      },
+      "example": {
+        "english": "air | helmet | happily | everywhere",
+        "original": "air = हवा, helmet = हेलमेट, happily = खुशी-खुशी, everywhere = हर जगह",
+        "simple": "air – हवा\nhelmet – हेलमेट\nhappily – खुशी से\neverywhere – हर जगह"
+      }
+    },
+    {
+      "id": "s4",
+      "heading": {
+        "english": "New words and Sight words",
+        "original": "नए शब्द और दृष्टि शब्द",
+        "simple": "नए शब्द"
+      },
+      "text": {
+        "english": "New words\npedal | aside | sometimes | track | helmet | everywhere\nSight words\nI | and | is | in | my",
+        "original": "नए शब्द\npedal (पैडल), aside (एक ओर), sometimes (कभी-कभी), track (राह/पथ), helmet (हेलमेट), everywhere (हर जगह)\nदृष्टि शब्द (Sight words)\nI (मैं), and (और), is (है), in (में), my (मेरा/मेरी)",
+        "simple": "कविता में कुछ नए शब्द हैं।\npedal – पैडल\naside – एक तरफ़\nsometimes – कभी-कभी\ntrack – रास्ता\nhelmet – हेलमेट\neverywhere – हर जगह\nकुछ छोटे शब्द भी हैं। इन्हें Sight words कहते हैं।\nइन्हें देखते ही पढ़ना सीखो।\nI – मैं\nand – और\nis – है\nin – में\nmy – मेरा, मेरी"
+      },
+      "example": {
+        "english": "I pedal and I ride. (I, and)\nThe seat is blue in colour. (is, in)\nMy bicycle (my)",
+        "original": "कविता में दृष्टि शब्द: \"I pedal and I ride.\" (I, and); \"The seat is blue in colour.\" (is, in); \"my bicycle\" (my)",
+        "simple": "I pedal and I ride. → I, and\nThe seat is blue in colour. → is, in\nmy bicycle → my"
+      }
+    },
+    {
+      "id": "s5",
+      "heading": {
+        "english": "Let us listen",
+        "original": "आओ सुनें",
+        "simple": "सुनो और बताओ"
+      },
+      "text": {
+        "english": "Share with the class\n1. Have you seen a bicycle?\n2. Where have you seen it?\n3. What colour is it?\n4. Who generally rides it?\n5. Have you seen a tricycle?\n6. Have you seen a wheelchair?\nListen to the sounds that your teacher has recorded on the mobile. Can you identify the sounds of different bells?",
+        "original": "कक्षा के साथ साझा करें\n1. क्या तुमने साइकिल देखी है?\n2. तुमने उसे कहाँ देखा है?\n3. उसका रंग क्या है?\n4. उसे प्रायः कौन चलाता है?\n5. क्या तुमने ट्राइसाइकिल (तिपहिया साइकिल) देखी है?\n6. क्या तुमने व्हीलचेयर देखी है?\nतुम्हारे शिक्षक ने मोबाइल पर जो आवाज़ें रिकॉर्ड की हैं, उन्हें सुनो। क्या तुम अलग-अलग घंटियों की आवाज़ें पहचान सकते हो?",
+        "simple": "कक्षा में सबको बताओ।\n1. क्या तुमने साइकिल देखी है?\n2. कहाँ देखी है?\n3. वह किस रंग की है?\n4. उसे कौन चलाता है?\n5. क्या तुमने ट्राइसाइकिल देखी है? इसमें तीन पहिए होते हैं।\n6. क्या तुमने व्हीलचेयर देखी है? यह पहियों वाली कुर्सी है।\nटीचर मोबाइल पर कुछ आवाज़ें सुनाएँगे।\nध्यान से सुनो। अलग-अलग घंटियों की आवाज़ पहचानो।"
+      },
+      "example": {
+        "english": "What colour is it? → My bicycle is red.",
+        "original": "प्रश्न: उसका रंग क्या है? उत्तर: मेरी साइकिल लाल है। (My bicycle is red.)",
+        "simple": "What colour is it? = यह किस रंग की है?\nMy bicycle is red. = मेरी साइकिल लाल है।"
+      }
+    },
+    {
+      "id": "s6",
+      "heading": {
+        "english": "Let us speak: a and an",
+        "original": "आओ बोलें: a और an",
+        "simple": "बोलो: a और an"
+      },
+      "text": {
+        "english": "Read the words below each picture\na rat\na cat\na mat\nan ant\nan axe\nan apple\na pan\na man\na cap",
+        "original": "प्रत्येक चित्र के नीचे लिखे शब्द पढ़ें\na rat (एक चूहा)\na cat (एक बिल्ली)\na mat (एक चटाई)\nan ant (एक चींटी)\nan axe (एक कुल्हाड़ी)\nan apple (एक सेब)\na pan (एक कड़ाही)\na man (एक आदमी)\na cap (एक टोपी)\nइन शब्दों में 'a' की स्वर ध्वनि है, जैसे 'pan' में। ध्यान दें कि 'a' से आरंभ होने वाले शब्दों से पहले 'an' आता है।",
+        "simple": "इन शब्दों में 'a' की आवाज़ है। जैसे 'pan' में।\nrat – चूहा, cat – बिल्ली, mat – चटाई\npan – कड़ाही, man – आदमी, cap – टोपी\nइनसे पहले 'a' लगता है।\nant – चींटी, axe – कुल्हाड़ी, apple – सेब\nये शब्द 'a' से शुरू होते हैं।\nइसलिए इनसे पहले 'an' लगता है।"
+      },
+      "example": {
+        "english": "a + cat = a cat\nan + apple = an apple",
+        "original": "a + cat = a cat (एक बिल्ली)\nan + apple = an apple (एक सेब)",
+        "simple": "cat 'c' से शुरू → a cat\napple 'a' से शुरू → an apple"
+      },
+      "image": "img/sec-s6.jpg",
+      "imageAlt": {
+        "english": "The picture shows two word cards. One has a grey rat with a long pink tail, and the other has an orange cat sitting down.",
+        "original": "चित्र में दो शब्द कार्ड हैं। एक पर लंबी गुलाबी पूँछ वाला भूरा चूहा है और दूसरे पर बैठी हुई नारंगी बिल्ली है।",
+        "simple": "चित्र में एक चूहा और एक बिल्ली है। चूहा भूरे रंग का है। बिल्ली नारंगी रंग की है।"
+      }
+    },
+    {
+      "id": "s7",
+      "heading": {
+        "english": "Parts of the bicycle",
+        "original": "साइकिल के भाग",
+        "simple": "साइकिल के हिस्से"
+      },
+      "text": {
+        "english": "seat | pedal | wheel | bell | handle | carrier | brake\nWrite the names of the parts of the bicycle in the given boxes. You may use the help box for selecting names.",
+        "original": "सीट (seat) | पैडल (pedal) | पहिया (wheel) | घंटी (bell) | हैंडल (handle) | कैरियर (carrier) | ब्रेक (brake)\nदिए गए खानों में साइकिल के भागों के नाम लिखो। नाम चुनने के लिए सहायता-खाने की मदद ले सकते हो।",
+        "simple": "साइकिल के कई हिस्से होते हैं।\nseat – सीट\npedal – पैडल\nwheel – पहिया\nbell – घंटी\nhandle – हैंडल\ncarrier – कैरियर\nbrake – ब्रेक\nचित्र देखो। हर हिस्से का नाम सही खाने में लिखो।"
+      },
+      "example": {
+        "english": "bell → Trin… trin… trin… goes the bell.\npedal → I pedal and I ride.",
+        "original": "घंटी (bell) → \"Trin… trin… trin… goes the bell.\"\nपैडल (pedal) → \"I pedal and I ride.\"",
+        "simple": "bell – घंटी बजती है: ट्रिन… ट्रिन…\npedal – पैडल चलाओ, साइकिल चले।"
+      },
+      "image": "img/sec-s7.jpg",
+      "imageAlt": {
+        "english": "The picture shows a yellow bicycle with a blue seat, a bell on the handle, a carrier at the back, two wheels and a pedal. Arrows point to these parts with empty boxes to write their names.",
+        "original": "चित्र में नीली सीट वाली पीली साइकिल है, जिसके हैंडल पर घंटी, पीछे कैरियर, दो पहिए और पैडल हैं। तीर इन भागों की ओर इशारा करते हैं और नाम लिखने के लिए खाली खाने हैं।",
+        "simple": "चित्र में एक पीली साइकिल है। इसमें सीट, घंटी, हैंडल, पहिए और पैडल हैं। तीर इन भागों को दिखाते हैं। पास में नाम लिखने के खाली खाने हैं।"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "साइकिल (bicycle)",
+      "meaning": "दो पहियों वाली गाड़ी, जिसे पैडल से चलाते हैं।",
+      "tr": {
+        "english": {
+          "term": "bicycle",
+          "meaning": "A vehicle with two wheels that we move by pushing the pedals."
+        }
+      }
+    },
+    {
+      "term": "पैडल (pedal)",
+      "meaning": "साइकिल का वह हिस्सा जिसे पैर से चलाते हैं।",
+      "tr": {
+        "english": {
+          "term": "pedal",
+          "meaning": "The part of a bicycle that we push with our feet to make it move."
+        }
+      }
+    },
+    {
+      "term": "घंटी (bell)",
+      "meaning": "साइकिल की घंटी, जो ट्रिन… ट्रिन… बजती है।",
+      "tr": {
+        "english": {
+          "term": "bell",
+          "meaning": "The bell on a bicycle that rings trin… trin…"
+        }
+      }
+    },
+    {
+      "term": "एक ओर (aside)",
+      "meaning": "एक तरफ़, रास्ते से हटकर।",
+      "tr": {
+        "english": {
+          "term": "aside",
+          "meaning": "To one side, out of the way."
+        }
+      }
+    },
+    {
+      "term": "कभी-कभी (sometimes)",
+      "meaning": "हर बार नहीं, कुछ बार।",
+      "tr": {
+        "english": {
+          "term": "sometimes",
+          "meaning": "Not every time, only at some times."
+        }
+      }
+    },
+    {
+      "term": "सही राह पर (on track)",
+      "meaning": "ठीक रास्ते पर।",
+      "tr": {
+        "english": {
+          "term": "on track",
+          "meaning": "On the right path."
+        }
+      }
+    },
+    {
+      "term": "हेलमेट (helmet)",
+      "meaning": "सिर पर पहनने की टोपी, साइकिल चलाते समय पहनते हैं।",
+      "tr": {
+        "english": {
+          "term": "helmet",
+          "meaning": "A hard cap worn on the head while riding a bicycle."
+        }
+      }
+    },
+    {
+      "term": "हर जगह (everywhere)",
+      "meaning": "सब जगह।",
+      "tr": {
+        "english": {
+          "term": "everywhere",
+          "meaning": "In all places."
+        }
+      }
+    },
+    {
+      "term": "टायर (tyre)",
+      "meaning": "पहिए पर लगा काला रबर।",
+      "tr": {
+        "english": {
+          "term": "tyre",
+          "meaning": "The black rubber on a wheel."
+        }
+      }
+    },
+    {
+      "term": "ट्राइसाइकिल (tricycle)",
+      "meaning": "तीन पहियों वाली साइकिल।",
+      "tr": {
+        "english": {
+          "term": "tricycle",
+          "meaning": "A cycle with three wheels."
+        }
+      }
+    },
+    {
+      "term": "व्हीलचेयर (wheelchair)",
+      "meaning": "पहियों वाली कुर्सी।",
+      "tr": {
+        "english": {
+          "term": "wheelchair",
+          "meaning": "A chair with wheels."
+        }
+      }
+    },
+    {
+      "term": "दृष्टि शब्द (sight words)",
+      "meaning": "छोटे शब्द जो बार-बार आते हैं, जैसे I, and, is।",
+      "tr": {
+        "english": {
+          "term": "sight words",
+          "meaning": "Small words that come again and again, like I, and, is."
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "कविता में बच्चे की साइकिल किस रंग की है?",
+      "options": [
+        "नीली",
+        "लाल",
+        "काली",
+        "पीली"
+      ],
+      "answer": 1,
+      "explanation": "कविता में लिखा है: I have a red bicycle. red का मतलब लाल है।",
+      "tr": {
+        "english": {
+          "question": "What colour is the child's bicycle in the poem?",
+          "options": [
+            "Blue",
+            "Red",
+            "Black",
+            "Yellow"
+          ],
+          "explanation": "The poem says: I have a red bicycle. So the bicycle is red."
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "घंटी की आवाज़ सुनकर दोस्त क्या करते हैं?",
+      "options": [
+        "दौड़ने लगते हैं",
+        "साइकिल पर बैठते हैं",
+        "घंटी बजाते हैं",
+        "रास्ते से एक तरफ़ हट जाते हैं"
+      ],
+      "answer": 3,
+      "explanation": "ट्रिन… ट्रिन… सुनकर दोस्त move aside करते हैं, यानी एक तरफ़ हट जाते हैं।",
+      "tr": {
+        "english": {
+          "question": "What do the friends do when they hear the bell?",
+          "options": [
+            "They start running",
+            "They sit on the bicycle",
+            "They ring the bell",
+            "They move aside from the way"
+          ],
+          "explanation": "When they hear trin… trin…, the friends move aside. This means they step to one side."
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "साइकिल की सीट किस रंग की है?",
+      "options": [
+        "नीली",
+        "लाल",
+        "काली",
+        "हरी"
+      ],
+      "answer": 0,
+      "explanation": "कविता में है: The seat is blue in colour. blue का मतलब नीला है।",
+      "tr": {
+        "english": {
+          "question": "What colour is the seat of the bicycle?",
+          "options": [
+            "Blue",
+            "Red",
+            "Black",
+            "Green"
+          ],
+          "explanation": "The poem says: The seat is blue in colour. So the seat is blue."
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "साइकिल के टायर और पैडल किस रंग के हैं?",
+      "options": [
+        "लाल",
+        "नीले",
+        "काले",
+        "सफ़ेद"
+      ],
+      "answer": 2,
+      "explanation": "कविता में है: The tyres and pedals are black. black का मतलब काला है।",
+      "tr": {
+        "english": {
+          "question": "What colour are the tyres and pedals of the bicycle?",
+          "options": [
+            "Red",
+            "Blue",
+            "Black",
+            "White"
+          ],
+          "explanation": "The poem says: The tyres and pedals are black. So they are black."
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "क्या बच्चे की साइकिल हमेशा तेज़ चलती है?",
+      "options": [
+        "नहीं, कभी तेज़ और कभी धीरे चलती है",
+        "हाँ, हमेशा तेज़ चलती है",
+        "नहीं, हमेशा धीरे चलती है",
+        "साइकिल चलती ही नहीं"
+      ],
+      "answer": 0,
+      "explanation": "कविता में है: Sometimes fast, sometimes slow. यानी कभी तेज़, कभी धीरे।",
+      "tr": {
+        "english": {
+          "question": "Does the child's bicycle always go fast?",
+          "options": [
+            "No, sometimes fast and sometimes slow",
+            "Yes, it always goes fast",
+            "No, it always goes slow",
+            "The bicycle does not move at all"
+          ],
+          "explanation": "The poem says: Sometimes fast, sometimes slow. So it goes fast at times and slow at times."
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "साइकिल चलती रहे, इसके लिए बच्चे को क्या चाहिए?",
+      "options": [
+        "थोड़ा पानी",
+        "थोड़ा खाना",
+        "नई घंटी",
+        "थोड़ी हवा"
+      ],
+      "answer": 3,
+      "explanation": "कविता में है: All I need is some air. air का मतलब हवा है, पानी नहीं।",
+      "tr": {
+        "english": {
+          "question": "What does the child need to keep the bicycle moving?",
+          "options": [
+            "Some water",
+            "Some food",
+            "A new bell",
+            "Some air"
+          ],
+          "explanation": "The poem says: All I need is some air. The child needs air, not water."
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "साइकिल चलाते समय बच्चा क्या पहनता है?",
+      "options": [
+        "बड़ी टोपी",
+        "छोटा हेलमेट",
+        "चश्मा",
+        "दस्ताने"
+      ],
+      "answer": 1,
+      "explanation": "कविता में है: I put on my little helmet. बच्चा छोटा हेलमेट पहनता है।",
+      "tr": {
+        "english": {
+          "question": "What does the child put on while riding the bicycle?",
+          "options": [
+            "A big cap",
+            "A little helmet",
+            "Glasses",
+            "Gloves"
+          ],
+          "explanation": "The poem says: I put on my little helmet. The child wears a little helmet."
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "किस शब्द से पहले 'an' लगेगा?",
+      "options": [
+        "cat",
+        "man",
+        "apple",
+        "cap"
+      ],
+      "answer": 2,
+      "explanation": "apple 'a' से शुरू होता है। इसलिए an apple कहते हैं।",
+      "tr": {
+        "english": {
+          "question": "Which word will have 'an' before it?",
+          "options": [
+            "cat",
+            "man",
+            "apple",
+            "cap"
+          ],
+          "explanation": "apple begins with 'a'. So we say an apple."
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "इनमें से कौन-सा सही है?",
+      "options": [
+        "an cat",
+        "a cat",
+        "an rat",
+        "a ant"
+      ],
+      "answer": 1,
+      "explanation": "cat 'a' से शुरू नहीं होता, इसलिए a cat सही है। ant से पहले an लगता है।",
+      "tr": {
+        "english": {
+          "question": "Which of these is correct?",
+          "options": [
+            "an cat",
+            "a cat",
+            "an rat",
+            "a ant"
+          ],
+          "explanation": "cat does not begin with 'a', so a cat is correct. We use an before ant."
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "साइकिल का कौन-सा हिस्सा ट्रिन… ट्रिन… बजता है?",
+      "options": [
+        "brake (ब्रेक)",
+        "seat (सीट)",
+        "bell (घंटी)",
+        "carrier (कैरियर)"
+      ],
+      "answer": 2,
+      "explanation": "कविता में है: Trin… trin… trin… goes the bell. bell यानी घंटी।",
+      "image": "img/q10.jpg",
+      "imageAlt": "चित्र में एक पीली साइकिल बनी है। उसके अलग अलग हिस्सों की ओर तीर बने हैं और उनके पास खाली खाने हैं।",
+      "tr": {
+        "english": {
+          "question": "Which part of the bicycle goes trin… trin…?",
+          "options": [
+            "brake",
+            "seat",
+            "bell",
+            "carrier"
+          ],
+          "explanation": "The poem says: Trin… trin… trin… goes the bell. So it is the bell.",
+          "imageAlt": "The picture shows a yellow bicycle. Arrows point to its different parts and there are empty boxes next to them."
+        }
+      }
+    }
+  ],
+  "files": [
+    "img/q10.jpg",
+    "img/sec-s1.jpg",
+    "img/sec-s2.jpg",
+    "img/sec-s6.jpg",
+    "img/sec-s7.jpg"
+  ],
+  "bytes": 264903,
+  "titles": {
+    "english": "My Bicycle",
+    "original": "मेरी साइकिल"
+  },
+  "subjects": {
+    "english": "English"
+  }
+}
