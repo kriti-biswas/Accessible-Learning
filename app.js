@@ -42,7 +42,7 @@
       voiceQuiz: 'बोलकर टेस्ट दें', voiceAnswer: 'बोलकर जवाब दें',
       voiceHint: 'हर प्रश्न और उसके विकल्प सुनाए जाएँगे। बीप के बाद उत्तर बोलें।',
       voiceOnline: 'ऑनलाइन आवाज़ पहचान चालू करें (जब फ़ोन में बिना इंटरनेट वाली न हो)। इससे छात्र की आवाज़ Google को भेजी जाती है।',
-      vQuestion: 'प्रश्न', vOption: (n) => `${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प,`, vSay: 'प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो "नंबर" कहकर विकल्प बोलिए।',
+      vQuestion: 'प्रश्न', vOption: (n) => `${['पहला', 'दूसरा', 'तीसरा', 'चौथा', 'पाँचवाँ', 'छठा'][n - 1] || `${n}वाँ`} विकल्प,`, vSay: 'प्रश्न फिर सुनना हो तो "दोबारा" कहिए, नहीं तो "नंबर" कहकर विकल्प बोलिए।', vSayShort: 'अब "नंबर" कहकर विकल्प बोलिए।',
       voiceNumbersOnly: 'उत्तर देने के लिए "नंबर" कहकर विकल्प बोलें, "नंबर एक", "नंबर दो", "नंबर तीन" या "नंबर चार"। पूरा उत्तर न बोलें।',
       vCommands: '"दोबारा" बोलें तो प्रश्न फिर सुनेंगे, "अगला" बोलें तो प्रश्न छूट जाएगा, "रुको" बोलें तो बंद हो जाएगा।',
       vRespond: 'अब अपना उत्तर चुनिए।', vRemind: 'कोई उत्तर नहीं सुनाई दिया। आप विकल्प चुन सकते हैं, या "बोलकर जवाब दें" बटन दबाकर उत्तर बोल सकते हैं।',
@@ -98,7 +98,7 @@
       voiceQuiz: 'Take the test by voice', voiceAnswer: 'Answer by voice',
       voiceHint: 'Each question and its options are read out. Answer after the beep.',
       voiceOnline: 'Allow online speech recognition (when the phone has no offline one). This sends the student\'s voice to Google.',
-      vQuestion: 'Question', vOption: (n) => `Option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vSay: 'To hear the question again, say "again". Otherwise, say "number" followed by the option.',
+      vQuestion: 'Question', vOption: (n) => `Option ${['one', 'two', 'three', 'four', 'five', 'six'][n - 1] || n},`, vSay: 'To hear the question again, say "again". Otherwise, say "number" followed by the option.', vSayShort: 'Now say "number" followed by the option.',
       voiceNumbersOnly: 'To answer, say "number" and the option, "number one", "number two", "number three" or "number four". Do not say the whole answer.',
       vCommands: 'Say "again" to hear the question again, "next" to skip it, "stop" to finish.',
       vRespond: 'Now choose your answer.', vRemind: 'I did not hear an answer. You can choose an option, or press "Answer by voice" and say it.',
@@ -518,8 +518,15 @@
       .replace(/,(\s*[।.?!,;:])/g, '$1'), true); // no comma right before a full stop; then units, after the bracket rule
   }
 
+  // When the offline pack (getUserMedia) closes the mic, Android switches audio from call mode back to media; speech
+  // started during the switch loses its first word. So speech waits until MIC_SETTLE_MS after that mic was closed.
+  // (The browser's own recogniser doesn't need this.)
+  let micClosedAt = 0;
+  const MIC_SETTLE_MS = 700;
   async function speakText(text, lang, token) {
     if (!('speechSynthesis' in window)) return false;
+    const settle = micClosedAt + MIC_SETTLE_MS - Date.now();
+    if (settle > 0) await sleepMs(settle);
     text = forListening(text, lang);
     const voices = await voicesReady();
     const voice = findVoice(voices, lang);
@@ -859,6 +866,7 @@
         if (done) return; done = true; clearTimeout(timer);
         try { src.disconnect(); node.disconnect(); } catch { /* ignore */ }
         stream.getTracks().forEach((tr) => tr.stop()); // mic off between questions
+        micClosedAt = Date.now();
         try { rec.remove(); } catch { /* ignore */ }
         try { ac.close?.(); } catch { /* ignore */ }
         label.textContent = '🔊'; if (activeRec === ctl) activeRec = null; resolve(v);
@@ -965,12 +973,14 @@
       const q = ctx.quiz[i], box = ctx.qBoxes[i];
       box.classList.add('listening');
       box.scrollIntoView({ block: 'nearest' });
+      let justToldRules = false; // the rules already say how to repeat: don't say it again straight after
       if (i === order[0] && (only == null || !ctx.toldRules)) { // the rules: at the start of the whole test, and once per page otherwise
         ctx.toldRules = true;
+        justToldRules = true;
         await say(t('voiceNumbersOnly'), t('vCommands'));
       }
       let tries = 0, reread = only == null || k > 0, outcome = null, lastChoice = null; // the 🎤 on one question: it was just heard, so only prompt
-      if (!reread) await say(t('vSay'));
+      if (!reread) await say(t(justToldRules ? 'vSayShort' : 'vSay'));
       while (alive() && !outcome) {
         if (reread) {
           await say(`${t('vQuestion')} ${i + 1}.`, [q.question, ctx.quizLang],
@@ -978,8 +988,9 @@
             ...q.options.flatMap((o, j) => (uiLang === ctx.quizLang
               ? [[`${t('vOption', j + 1)} ${endSentence(o)}`, ctx.quizLang]] // one utterance per option
               : [t('vOption', j + 1), [o, ctx.quizLang]])),
-            t('vSay'));
+            t(justToldRules ? 'vSayShort' : 'vSay'));
           reread = false;
+          justToldRules = false;
         }
         if (noVoice) break;
         const r = await hear(autoWait ? 5000 : undefined);
@@ -1532,7 +1543,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.32'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.33'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
