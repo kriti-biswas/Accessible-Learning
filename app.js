@@ -7,7 +7,7 @@
 (() => {
   const BASE = new URL('./', location.href);
   const ID_RE = /^[a-z0-9][a-z0-9-]{0,80}$/;
-  const KEYS = { library: 'saral.library.v1', attempts: 'saral.attempts.v1', settings: 'saral.settings.v1' };
+  const KEYS = { library: 'saral.library.v1', attempts: 'saral.attempts.v1', settings: 'saral.settings.v1', vosk: 'saral.vosk.v1' };
 
   // ---------- UI strings ----------
   const STR = {
@@ -58,6 +58,12 @@
       vNone: 'इस ब्राउज़र में बोलकर जवाब देने की सुविधा नहीं है। कृपया Chrome इस्तेमाल करें।',
       vBlocked: 'इस फ़ोन में बिना इंटरनेट आवाज़ पहचान उपलब्ध नहीं है। शिक्षक सेटिंग्स में "ऑनलाइन आवाज़ पहचान" चालू कर सकते हैं।',
       vNeedsNet: 'आवाज़ पहचान के लिए अभी इंटरनेट चाहिए। छूकर जवाब दें।',
+      offlineVoice: 'बिना इंटरनेट आवाज़ से जवाब (हिंदी टेस्ट)', offlineVoiceGet: (mb) => `डाउनलोड करें (${mb} MB, एक बार)`,
+      offlineVoiceBusy: 'डाउनलोड हो रहा है… कुछ मिनट लग सकते हैं। यह पेज खुला रखें।',
+      offlineVoiceReady: 'तैयार। हिंदी टेस्ट में आवाज़ से जवाब अब बिना इंटरनेट भी चलेंगे। आवाज़ फ़ोन से बाहर नहीं जाती।',
+      offlineVoiceRemove: 'हटाएँ', offlineVoiceFailed: 'डाउनलोड नहीं हो पाया। इंटरनेट जाँचकर फिर कोशिश करें।',
+      offlineVoiceNeedsNet: 'डाउनलोड के लिए इंटरनेट चाहिए।',
+      vVoskBroken: 'बिना इंटरनेट आवाज़ पहचान शुरू नहीं हो पाई। सेटिंग्स में उसे हटाकर फिर से डाउनलोड करें, या छूकर जवाब दें।',
       vNoOffline: 'इस फ़ोन पर बिना इंटरनेट आवाज़ पहचान नहीं चल पाई। फ़ोन की सेटिंग में हिंदी की ऑफ़लाइन आवाज़ पहचान डाउनलोड करें, या छूकर जवाब दें।',
       vDownloading: 'बिना इंटरनेट आवाज़ पहचान के लिए हिंदी फ़ाइल डाउनलोड हो रही है। एक-दो मिनट बाद फिर कोशिश करें।',
     },
@@ -108,6 +114,12 @@
       vNone: 'This browser cannot take voice answers. Please use Chrome.',
       vBlocked: 'Offline speech recognition is not available on this phone. A teacher can turn on "online speech recognition" in Settings.',
       vNeedsNet: 'Speech recognition needs the internet right now. Please answer by touch.',
+      offlineVoice: 'Voice answers without internet (Hindi tests)', offlineVoiceGet: (mb) => `Download (${mb} MB, once)`,
+      offlineVoiceBusy: 'Downloading… this can take a few minutes. Keep this page open.',
+      offlineVoiceReady: 'Ready. Voice answers in Hindi tests now work without the internet. The voice never leaves the phone.',
+      offlineVoiceRemove: 'Remove', offlineVoiceFailed: 'The download did not finish. Check the internet and try again.',
+      offlineVoiceNeedsNet: 'The download needs the internet.',
+      vVoskBroken: 'Offline speech recognition could not start. Remove it in Settings and download it again, or answer by touch.',
       vNoOffline: 'Speech recognition did not work without the internet on this phone. Download the offline speech language in the phone settings, or answer by touch.',
       vDownloading: 'The offline speech recognition file is downloading. Please try again in a minute or two.',
     },
@@ -700,6 +712,7 @@
   let installing = null;
 
   async function voiceSupport(lang) {
+    if (voskInstalled(lang)) { vlog('offline voice pack for', lang); return 'vosk'; } // on the phone, no audio leaves it
     if (!SR) { vlog('no SpeechRecognition in this browser'); return 'none'; }
     let st = 'no-api';
     if (typeof SR.available === 'function') {
@@ -762,6 +775,123 @@
     });
   }
 
+  // ---------- offline voice pack: Vosk (Apache 2.0) running in the page ----------
+  // A teacher downloads it once in Settings. The library unpacks the model into IndexedDB, so it then works with no
+  // internet, and no audio ever leaves the phone. It only listens for the answer words (numbers and commands).
+  const VOSK = { hi: { model: 'voice/vosk-model-small-hi-0.22.tar.gz', mb: 42 } };
+  const VOSK_JS = 'voice/vosk.js', VOSK_FILES = [VOSK_JS, 'voice/vosk-worker.js'], VOSK_CACHE = 'voice-v1';
+  const VOSK_OK = !!(navigator.mediaDevices?.getUserMedia && window.WebAssembly && window.Worker
+    && (window.AudioContext || window.webkitAudioContext) && 'indexedDB' in window);
+  const vkey = (lang) => String(lang || '').split('-')[0];
+  const voskInstalled = (lang) => VOSK_OK && !!VOSK[vkey(lang)] && !!load(KEYS.vosk, {})[vkey(lang)];
+  const canVoice = (lang) => !!SR || voskInstalled(lang);
+  const VOSK_GRAMMAR = {
+    hi: JSON.stringify([
+      ...['एक', 'दो', 'तीन', 'चार', 'पांच'].flatMap((n) => [n, `नंबर ${n}`, `विकल्प ${n}`, `ऑप्शन ${n}`]),
+      'पहला', 'दूसरा', 'तीसरा', 'चौथा', 'दोबारा', 'दुबारा', 'फिर से', 'अगला', 'आगे', 'छोड़ो', 'रुको', 'रोको', 'बंद', 'बस',
+      'हाँ', 'हां', 'जी', 'सही', 'सही है', 'ठीक है', 'नहीं', 'गलत', '[unk]',
+    ]),
+  };
+  let voskScript = null;
+  const voskModels = {};
+  function voskLib() {
+    if (window.Vosk) return Promise.resolve(window.Vosk);
+    voskScript = voskScript || new Promise((res, rej) => {
+      const el = document.createElement('script');
+      el.src = new URL(VOSK_JS, BASE).href; // served from the voice cache when offline
+      el.onload = () => (window.Vosk ? res(window.Vosk) : rej(new Error('Vosk not defined')));
+      el.onerror = () => { voskScript = null; el.remove(); rej(new Error('vosk.js did not load')); };
+      document.head.append(el);
+    });
+    return voskScript;
+  }
+  function voskModel(lang) {
+    const k = vkey(lang);
+    voskModels[k] = voskModels[k] || voskLib().then((V) => V.createModel(new URL(VOSK[k].model, BASE).href, -1)) // -1: warnings and errors only
+      .catch((e) => { delete voskModels[k]; throw e; });
+    return voskModels[k];
+  }
+  async function installVosk(lang) {
+    const k = vkey(lang);
+    try { await navigator.storage?.persist?.(); } catch { /* best effort: ask the browser not to evict it */ }
+    const cache = await caches.open(VOSK_CACHE);
+    for (const f of VOSK_FILES) { // cached for offline use; the service worker serves them from any cache
+      const r = await fetch(fresh(new URL(f, BASE)), { cache: 'no-store' });
+      if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
+      await cache.put(new URL(f, BASE).href, r);
+    }
+    await voskModel(lang); // the library downloads the model and unpacks it into IndexedDB
+    save(KEYS.vosk, { ...load(KEYS.vosk, {}), [k]: VOSK[k].model });
+    vlog('offline voice pack installed for', k);
+  }
+  async function removeVosk(lang) {
+    const k = vkey(lang);
+    const m = voskModels[k];
+    delete voskModels[k];
+    try { (await m)?.terminate(); } catch { /* not loaded */ }
+    const rest = { ...load(KEYS.vosk, {}) };
+    delete rest[k];
+    save(KEYS.vosk, rest);
+    if (!Object.keys(rest).length) { await caches.delete(VOSK_CACHE); try { indexedDB.deleteDatabase('/vosk'); } catch { /* ignore */ } }
+  }
+
+  /** Listen once with the offline pack. Same results as listenOnce: {alts} or {error}. */
+  async function listenVosk(lang, ms = 12000) {
+    let model, stream;
+    try { model = await voskModel(lang); } catch (e) { vlog('offline voice pack did not load:', e?.message || e); return { error: 'vosk-load' }; }
+    try {
+      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } });
+    } catch (e) { vlog('microphone:', e?.name || e); return { error: e?.name === 'NotAllowedError' ? 'not-allowed' : 'audio-capture' }; }
+    const label = $('player-label');
+    return new Promise((resolve) => {
+      const ac = new (window.AudioContext || window.webkitAudioContext)();
+      ac.resume?.();
+      const rec = new model.KaldiRecognizer(ac.sampleRate, VOSK_GRAMMAR[vkey(lang)]);
+      const src = ac.createMediaStreamSource(stream);
+      const node = ac.createScriptProcessor(4096, 1, 1);
+      let done = false, timer = null, heardSome = false, onlyUnk = false;
+      const finish = (v) => {
+        if (done) return; done = true; clearTimeout(timer);
+        try { src.disconnect(); node.disconnect(); } catch { /* ignore */ }
+        stream.getTracks().forEach((tr) => tr.stop()); // mic off between questions
+        try { rec.remove(); } catch { /* ignore */ }
+        try { ac.close?.(); } catch { /* ignore */ }
+        label.textContent = '🔊'; if (activeRec === ctl) activeRec = null; resolve(v);
+      };
+      const ctl = { abort: () => finish({ error: 'aborted' }) };
+      const waitFor = (t) => {
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          if (!heardSome) return finish({ error: 'no-speech' });
+          try { rec.retrieveFinalResult(); } catch { /* ignore */ }
+          timer = setTimeout(() => finish(onlyUnk ? { alts: ['[unk]'] } : { error: 'no-speech' }), 1500);
+        }, t);
+      };
+      rec.on('result', (m) => {
+        const text = String(m.result?.text || '').trim();
+        if (!text) return;
+        showHeard([text]);
+        if (text.split(/\s+/).every((w) => w === '[unk]')) { onlyUnk = true; return; } // not an answer word: keep listening
+        vlog('heard (offline pack)', text);
+        finish({ alts: [text] });
+      });
+      rec.on('partialresult', (m) => {
+        const p = String(m.result?.partial || '').trim();
+        if (!p) return;
+        if (!heardSome) { heardSome = true; vlog('speech detected'); waitFor(12000); }
+        showHeard([p]);
+      });
+      rec.on('error', (m) => { vlog('offline voice pack error:', m?.error); finish({ error: 'vosk' }); });
+      node.onaudioprocess = (ev) => { if (!done) { try { rec.acceptWaveform(ev.inputBuffer); } catch (e) { vlog('acceptWaveform failed:', e?.message || e); } } };
+      src.connect(node);
+      node.connect(ac.destination); // a ScriptProcessor only runs when connected; it outputs silence
+      activeRec = ctl;
+      label.textContent = '🎤';
+      vlog('listening (offline pack)', { lang, sampleRate: ac.sampleRate });
+      waitFor(ms);
+    });
+  }
+
   let audioCtx = null;
   function beep() {
     try {
@@ -785,7 +915,7 @@
     setPlaying(true);
     const support = await voiceSupport(ctx.quizLang);
     vlog('mode', support);
-    if (!['local', 'online', 'offline-try'].includes(support)) {
+    if (!['vosk', 'local', 'online', 'offline-try'].includes(support)) {
       if (auto) { await playSequence([{ text: t('vRespond'), lang: uiLang }]); return; } // no mic: just ask to choose
       const msg = t({ none: 'vNone', blocked: 'vBlocked', offline: 'vNeedsNet', downloading: 'vDownloading' }[support]);
       announce(msg);
@@ -811,13 +941,14 @@
       await beep();
       if (!alive()) return { error: 'aborted' };
       if (support === 'offline-try' && navigator.onLine && !settings.voiceOnline) return { error: 'back-online' }; // consent rule again
+      if (support === 'vosk') return listenVosk(ctx.quizLang, ms);
       let r = await listenOnce(ctx.quizLang, support === 'local', ms);
       // Chrome sometimes aborts a new recogniser while the previous one is still shutting down: start once more
       if (r.error === 'aborted' && alive()) { vlog('mic was closed by the browser; listening again'); await sleepMs(300); r = await listenOnce(ctx.quizLang, support === 'local', ms); }
       return r;
     };
     let autoWait = auto; // the first listen after 🔊 is a short, single wait
-    const fatal = { 'back-online': 'vBlocked', 'not-allowed': 'vNoMic', 'service-not-allowed': support === 'local' ? 'vBlocked' : 'vNoMic', network: support === 'offline-try' ? 'vNoOffline' : 'vNeedsNet', 'language-not-supported': 'vBlocked' };
+    const fatal = { 'vosk-load': 'vVoskBroken', vosk: 'vVoskBroken', 'audio-capture': 'vNoMic', 'back-online': 'vBlocked', 'not-allowed': 'vNoMic', 'service-not-allowed': support === 'local' ? 'vBlocked' : 'vNoMic', network: support === 'offline-try' ? 'vNoOffline' : 'vNeedsNet', 'language-not-supported': 'vBlocked' };
     const end = async (key) => { if (key) { announce(t(key)); await say(t(key)); } if (alive()) setPlaying(false); };
 
     const order = only != null ? [only] : ctx.quiz.map((_, i) => i).filter((i) => !ctx.isAnswered(i));
@@ -1131,11 +1262,11 @@
               ...q.options.map((o, j) => ({ text: `${tIn(quizLang, 'vOption', j + 1)} ${endSentence(o)}`, lang: quizLang, el: fs }))]);
             if (!done) return;
             // then wait ~5 s for a spoken answer (or, without voice support, just ask to choose); prompts are spoken only
-            if (SR) runVoice(voiceCtx, i, { auto: true });
+            if (canVoice(quizLang)) runVoice(voiceCtx, i, { auto: true });
             else playSequence([{ text: tIn(quizLang, 'vRespond'), lang: quizLang }]);
           } },
           `🔊 ${t('listen')}`),
-        SR && h('button', { class: 'btn small voice', type: 'button', lang: settings.ui,
+        canVoice(quizLang) && h('button', { class: 'btn small voice', type: 'button', lang: settings.ui,
           onclick: () => runVoice(voiceCtx, i) }, `🎤 ${t('voiceAnswer')}`),
         q.options.map((o, j) => h('label', { class: 'opt' },
           h('input', { type: 'radio', name: `q${i}`, value: String(j) }), h('span', {}, show_(shown.options[j])))),
@@ -1197,11 +1328,11 @@
       resultBox.scrollIntoView({ block: 'center' });
       lastResult = { score, wrong: quiz.map((q, i) => (Number(picks[i].value) === q.answer ? -1 : i)).filter((i) => i >= 0) };
     } },
-      SR && h('p', { class: 'card voice-tip', role: 'note', lang: settings.ui }, `🎤 ${t('voiceNumbersOnly')} ${t('vCommands')}`),
+      canVoice(quizLang) && h('p', { class: 'card voice-tip', role: 'note', lang: settings.ui }, `🎤 ${t('voiceNumbersOnly')} ${t('vCommands')}`),
       langNote,
       modeBox,
       h('label', { class: 'field', for: 'learner' }, h('span', {}, t('learnerCode')), learner),
-      SR && h('div', { class: 'card voice-box', lang: settings.ui },
+      canVoice(quizLang) && h('div', { class: 'card voice-box', lang: settings.ui },
         h('button', { class: 'btn primary', type: 'button', onclick: () => runVoice(voiceCtx) }, `🎤 ${t('voiceQuiz')}`),
         h('p', { class: 'hint' }, t('voiceHint'))),
       qBoxes,
@@ -1231,6 +1362,7 @@
     const topBar = h('div', { class: 'row quiz-top' }, // the same Back and Submit, also at the top
       h('a', { class: 'btn', href: `#/pack/${pack.id}` }, `← ${t('back')}`),
       h('button', { class: 'btn primary', type: 'button', onclick: () => form.requestSubmit() }, t('submit')));
+    if (voskInstalled(quizLang)) voskModel(quizLang).catch(() => {}); // load it now, so the first answer isn't slow
     const qhd = packHeader(pack, chosen.id || pack.levels.find((l) => l.lang === quizLang)?.id);
     show(h('h1', {}, `${t('quiz')}: `, h('span', { lang: qhd.lang }, qhd.title)),
       pack.source?.generatedBy && h('p', { class: 'hint' }, t('quizByAi')), // the questions are not from the book
@@ -1320,7 +1452,30 @@
         h('span', {}, t('contrast'))),
       SR && h('label', { class: 'field check' },
         h('input', { type: 'checkbox', checked: !!settings.voiceOnline, onchange: (e) => update({ voiceOnline: e.target.checked }) }),
-        h('span', {}, t('voiceOnline'))));
+        h('span', {}, t('voiceOnline'))),
+      VOSK_OK && offlineVoiceBox('hi-IN'));
+  }
+
+  let voskBusy = false;
+  function offlineVoiceBox(lang) {
+    const status = h('p', { class: 'meta', role: 'status' });
+    const box = h('div', { class: 'field offline-voice' }, h('span', {}, t('offlineVoice')));
+    const draw = () => {
+      const ready = voskInstalled(lang);
+      status.textContent = voskBusy ? t('offlineVoiceBusy') : ready ? t('offlineVoiceReady') : '';
+      const btn = ready
+        ? h('button', { class: 'btn', type: 'button', disabled: voskBusy, onclick: async () => { await removeVosk(lang); draw(); } }, t('offlineVoiceRemove'))
+        : h('button', { class: 'btn primary', type: 'button', disabled: voskBusy, onclick: async () => {
+          if (!navigator.onLine) { status.textContent = t('offlineVoiceNeedsNet'); return; }
+          voskBusy = true; draw();
+          try { await installVosk(lang); } catch (e) { vlog('offline voice pack download failed:', e?.message || e); voskBusy = false; draw(); status.textContent = t('offlineVoiceFailed'); return; }
+          voskBusy = false; draw();
+          if ($('main').querySelector('form.quiz')) route(); // show the voice buttons on an open test
+        } }, t('offlineVoiceGet', VOSK[vkey(lang)].mb));
+      box.replaceChildren(box.firstChild, btn, status);
+    };
+    draw();
+    return box;
   }
 
   function update(patch) {
@@ -1376,7 +1531,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.30'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.31'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
