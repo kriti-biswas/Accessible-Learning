@@ -522,7 +522,7 @@
   // started during the switch loses its first word. So speech waits until MIC_SETTLE_MS after that mic was closed.
   // (The browser's own recogniser doesn't need this.)
   let micClosedAt = 0;
-  const MIC_SETTLE_MS = 700;
+  const MIC_SETTLE_MS = 1200;
   async function speakText(text, lang, token) {
     if (!('speechSynthesis' in window)) return false;
     const settle = micClosedAt + MIC_SETTLE_MS - Date.now();
@@ -1543,7 +1543,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.33'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.34'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
