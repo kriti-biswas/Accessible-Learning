@@ -588,6 +588,15 @@
     ['4', '४', 'चार', 'चौथा', 'चौथी', 'चौथे', 'four', 'fourth', 'फोर', 'फ़ोर', 'd', 'डी'],
     ['5', '५', 'पाँच', 'पांच', 'पांचवा', 'पाँचवाँ', 'five', 'fifth', 'फाइव', 'e', 'ई'],
   ];
+  // How phone recognisers often write a number said on its own: romanised Hindi, near-misses, English homophones.
+  // Accepted only when it is the whole answer (after fillers), since several are ordinary words ("तो", "to", "for").
+  const NUMBERS_ALONE = [
+    ['ek', 'aek', 'इक', 'ऐक', 'एग', 'won', 'van', 'wan', 'वान', '1st'],
+    ['do', 'doo', 'dho', 'तो', 'दों', 'दौ', 'डू', 'दु', 'दू', 'to', 'too', 'tu', 'टु', 'तू', '2nd'],
+    ['teen', 'tin', 'tīn', 'टीन', 'तिन', 'तीं', 'तीन्', 'थीन', 'tree', 'free', 'ट्री', '3rd'],
+    ['char', 'chaar', 'chār', 'चर', 'चाऱ', 'छार', 'चारो', 'for', 'fore', 'फॉर', 'फ़ॉर', 'फोर्', '4th'],
+    ['panch', 'paanch', 'पंच', 'पान्च', 'fiv', '5th'],
+  ];
   const WORDS = {
     yes: ['हाँ', 'हां', 'हा', 'हाँजी', 'जी', 'सही', 'ठीक', 'yes', 'yeah', 'haan', 'han', 'ok', 'okay', 'ओके', 'यस', 'येस', 'एस'],
     no: ['नहीं', 'नही', 'नहि', 'ना', 'no', 'nahi', 'nahin', 'गलत', 'बदलो', 'नो'],
@@ -596,7 +605,8 @@
     stop: ['रुको', 'रुकिए', 'रोको', 'बंद', 'बस', 'stop', 'स्टॉप'],
   };
   const vnorm = (s) => String(s).normalize('NFC').toLowerCase().replace(/[^\p{L}\p{M}\p{N}\s]/gu, ' ').replace(/\s+/g, ' ').trim();
-  const NUMBER_FILLER = new Set(['विकल्प', 'नंबर', 'नम्बर', 'option', 'number', 'उत्तर', 'answer', 'है', 'का', 'वाला', 'वाली', 'मेरा', 'my', 'is', 'the']);
+  const NUMBER_FILLER = new Set(['विकल्प', 'नंबर', 'नम्बर', 'नमबर', 'ऑप्शन', 'ऑप्सन', 'ओप्शन', 'आप्शन', 'option', 'number', 'no',
+    'उत्तर', 'जवाब', 'answer', 'है', 'हैं', 'का', 'वाला', 'वाली', 'मेरा', 'my', 'is', 'the']);
 
   function similarity(a, b) { // Dice coefficient on character bigrams
     const grams = (s) => { const m = new Map(); for (let i = 0; i < s.length - 1; i++) { const g = s.slice(i, i + 2); m.set(g, (m.get(g) || 0) + 1); } return m; };
@@ -617,8 +627,10 @@
       // 1. the option's own words, said (almost) exactly
       const exact = opts.findIndex((o) => o && (o === text || similarity(o, text) >= 0.85));
       if (exact >= 0) return { kind: 'choice', index: exact };
-      // 2. commands
+      // 2. commands ("no 2" / "नंबर दो" is an option number, not "no")
+      const numberish = (w) => NUMBERS.some((n) => n.includes(w)) || NUMBERS_ALONE.some((n) => n.includes(w));
       for (const kind of ['stop', 'repeat', 'skip', 'no', 'yes']) {
+        if (kind === 'no' && toks.length === 2 && ['no', 'नो'].includes(toks[0]) && numberish(toks[1])) continue;
         if (WORDS[kind].some((w) => (w.includes(' ') ? text.includes(w) : toks.includes(w)))) {
           if (kind === 'yes' && toks.length > 3) continue; // "हाँ" inside a longer answer is not a confirmation
           return { kind };
@@ -632,6 +644,10 @@
         if (names.includes(w) && (w.length > 1 || content.length === 1)) found.add(j);
       }));
       if (found.size === 1 && content.length <= 3) return { kind: 'choice', index: [...found][0] };
+      if (content.length === 1) { // a number said on its own, written loosely by the recogniser
+        const j = NUMBERS_ALONE.findIndex((names) => names.includes(content[0]));
+        if (j >= 0 && j < options.length) return { kind: 'choice', index: j };
+      }
       // 4. close enough to one option's words
       const scores = opts.map((o) => similarity(o, text)).map((v, j) => [v, j]).sort((x, y) => y[0] - x[0]);
       if (scores.length && scores[0][0] >= 0.6 && scores[0][0] - (scores[1]?.[0] ?? 0) >= 0.15) return { kind: 'choice', index: scores[0][1] };
@@ -679,6 +695,8 @@
     return st === 'downloadable' || st === 'downloading' ? 'downloading' : 'blocked';
   }
 
+  // What the recogniser wrote, shown in the player bar for testers (hidden from screen readers; the app speaks its reply)
+  const showHeard = (alts) => { const el = $('player-heard'); if (el) el.textContent = alts.length ? `“${alts[0]}”` : ''; };
   function listenOnce(lang, local, ms = 12000) {
     return new Promise((resolve) => {
       let done = false;
@@ -702,6 +720,7 @@
       rec.onresult = (e) => {
         const r = e.results[e.results.length - 1] || [];
         const alts = Array.from(r, (a) => a.transcript);
+        showHeard(alts);
         if (r.isFinal !== false) { vlog('heard', alts); finish({ alts }); return; }
         // partial result (on-device Chrome sends these anyway): use it once the student pauses for 1.2 s
         clearTimeout(settle);
@@ -1333,7 +1352,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.26'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.27'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();

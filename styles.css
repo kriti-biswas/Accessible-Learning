@@ -107,3 +107,6 @@ fieldset.q > legend + * { clear: both; }
   table { font-size: 0.85rem; }
   th, td { padding: 0.3rem 0.25rem; }
 }
+
+/* what speech recognition heard, for testers */
+.player .heard { font-size: 0.9em; opacity: 0.8; max-width: 60vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

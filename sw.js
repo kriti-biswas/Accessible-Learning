@@ -5,7 +5,7 @@
  * - Chapter packs: written into "pack-<id>" caches by app.js; served from any cache first.
  * - Requests carrying ?fresh=… (used by app.js to download/update) skip the cache and go to the network.
  */
-const SHELL_VERSION = 'v26';
+const SHELL_VERSION = 'v27';
 const SHELL_CACHE = `shell-${SHELL_VERSION}`;
 const SHELL_FILES = [
   './', 'index.html', 'app.js', 'styles.css', 'manifest.webmanifest',
