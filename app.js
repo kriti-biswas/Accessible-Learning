@@ -473,9 +473,27 @@
   // Speech engines skip brackets, so "धारा (current)" is heard as "धारा current", two words with no link between
   // them. Read aloud, an English name in brackets after a Hindi word is said as "धारा, अंग्रेज़ी में current," and
   // a short symbol or abbreviation as "कूलॉम, चिह्न C,", another Hindi name as "यानी …". (On screen the brackets stay.)
+  // A unit symbol after a number is said as the unit's name: "2 A" → "2 ऐम्पियर" / "2 amperes" (a voice would say
+  // the letter "ए"). Only after a number, so quantity symbols ("V के लिए", "Engineer A") are still read as letters.
+  const UNITS = {
+    A: ['ऐम्पियर', 'ampere'], mA: ['मिलीऐम्पियर', 'milliampere'], kA: ['किलोऐम्पियर', 'kiloampere'], µA: ['माइक्रोऐम्पियर', 'microampere'],
+    V: ['वोल्ट', 'volt'], mV: ['मिलीवोल्ट', 'millivolt'], kV: ['किलोवोल्ट', 'kilovolt'], µV: ['माइक्रोवोल्ट', 'microvolt'],
+    W: ['वाट', 'watt'], mW: ['मिलीवाट', 'milliwatt'], kW: ['किलोवाट', 'kilowatt'], MW: ['मेगावाट', 'megawatt'],
+    kWh: ['किलोवाट घंटा', 'kilowatt hour'], Wh: ['वाट घंटा', 'watt hour'],
+    Ω: ['ओम', 'ohm'], kΩ: ['किलोओम', 'kilohm'], MΩ: ['मेगाओम', 'megohm'],
+    J: ['जूल', 'joule'], kJ: ['किलोजूल', 'kilojoule'], C: ['कूलॉम', 'coulomb'], Hz: ['हर्ट्ज़', 'hertz'], kHz: ['किलोहर्ट्ज़', 'kilohertz'],
+    F: ['फ़ैरड', 'farad'], µF: ['माइक्रोफ़ैरड', 'microfarad'], H: ['हेनरी', 'henry'], mH: ['मिलीहेनरी', 'millihenry'],
+  };
+  const UNIT_RE = new RegExp(`(\\d+(?:[.,]\\d+)*)[ \u00a0]?(${Object.keys(UNITS).sort((a, b) => b.length - a.length).join('|').replace(/µ/g, '[µμ]')})(?![\\p{L}\\p{N}])`, 'gu');
+  const sayUnits = (text, hi) => text.replace(UNIT_RE, (_, n, u) => {
+    const [h, e] = UNITS[u.replace('μ', 'µ')];
+    const plural = /hertz$/.test(e) ? e : e.replace(/y$/, 'ie') + 's'; // volts, kilowatt hours, henries, hertz
+    return `${n} ${hi ? h : n === '1' ? e : plural}`;
+  }).replace(/Ω/g, hi ? 'ओम' : 'ohm'); // Ω on its own is always the unit
+
   function forListening(text, lang) {
-    if (!lang?.startsWith('hi')) return text;
-    return text.replace(/([\u0900-\u097F][\u0900-\u097F\u200c\u200d]*)\s*\(([^()\u0900-\u097F]*[A-Za-z][^()\u0900-\u097F]*)\)/g,
+    if (!lang?.startsWith('hi')) return lang?.startsWith('en') ? sayUnits(text, false) : text;
+    return sayUnits(text.replace(/([\u0900-\u097F][\u0900-\u097F\u200c\u200d]*)\s*\(([^()\u0900-\u097F]*[A-Za-zΩ][^()\u0900-\u097F]*)\)/g,
       (_, hi, en) => {
         const parts = en.split(/\s*,\s*/).filter(Boolean);
         const said = parts.map((x) => (/^[A-Za-z0-9Ωµ°/.+−-]{1,4}$/.test(x) && !/^[a-z]{4}$/.test(x) ? `चिह्न ${x}` : `अंग्रेज़ी में ${x}`));
@@ -483,7 +501,7 @@
       })
       // another Hindi name for the same thing: "नवोद्भिद (सैपलिंग)" → "नवोद्भिद, यानी सैपलिंग,"
       .replace(/([\u0900-\u097F][\u0900-\u097F\u200c\u200d]*)\s*\(([\u0900-\u097F\u200c\u200d\s]+)\)/g, '$1, यानी $2,')
-      .replace(/,(\s*[।.?!,;:])/g, '$1'); // no comma right before a full stop
+      .replace(/,(\s*[।.?!,;:])/g, '$1'), true); // no comma right before a full stop; then units, after the bracket rule
   }
 
   async function speakText(text, lang, token) {
@@ -1352,7 +1370,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.28'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-22.29'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
