@@ -522,6 +522,7 @@
   // started during the switch loses its first word. So speech waits until MIC_SETTLE_MS after that mic was closed.
   // (The browser's own recogniser doesn't need this.)
   let micClosedAt = 0;
+  let warmAfterMic = false; // the next speech starts with a silent warm-up (see speakNow)
   const MIC_SETTLE_MS = 1200;
 
   // Android powers the speaker output down when nothing plays, and the first ~0.3 s of sound after a silence is lost
@@ -579,13 +580,14 @@
     // One try of one chunk. Resolves 'ok', or 'nostart' if the engine never began it (seen in Chrome on macOS
     // right after the microphone was used: the utterance just sits in the queue). A chunk that never started is
     // re-queued once, so no words are lost.
-    const sayChunk = (chunk, n, retry) => new Promise((res) => {
+    const sayChunk = (chunk, n, retry, volume = 1) => new Promise((res) => {
       const u = new SpeechSynthesisUtterance(chunk);
       let done = false, began = false;
       const finish = (v = 'ok') => { if (done) return; done = true; liveUtterances.delete(u); clearInterval(poll); res(v); };
       u.lang = lang;
       if (voice) u.voice = voice;
       u.rate = settings.rate;
+      u.volume = volume;
       u.onstart = () => { began = true; startSeen = true; };
       u.onend = () => finish();
       u.onerror = (e) => { if (!done) console.info('[speech] part', n + 1, 'error:', e.error); finish(); };
@@ -618,6 +620,14 @@
         }
       }, 250);
     });
+    // After the offline pack's mic, Android fades the speech engine's sound in: the first fraction of a second is
+    // barely heard, however long we wait. So a short phrase is spoken first at almost no volume to use up the fade-in;
+    // the reply follows straight after, at full volume.
+    if (warmAfterMic && IS_ANDROID && token === playToken) {
+      warmAfterMic = false;
+      console.info('[speech] warm-up after the offline mic');
+      await sayChunk(lang?.startsWith('hi') ? 'ठीक है, ठीक है।' : 'Okay, okay.', -1, true, 0.01);
+    }
     for (const [n, chunk] of chunks.entries()) {
       if (token !== playToken) return true;
       if ((await sayChunk(chunk, n, false)) === 'nostart' && token === playToken) await sayChunk(chunk, n, true);
@@ -916,7 +926,7 @@
         if (done) return; done = true; clearTimeout(timer);
         try { src.disconnect(); node.disconnect(); } catch { /* ignore */ }
         stream.getTracks().forEach((tr) => tr.stop()); // mic off between questions
-        micClosedAt = Date.now();
+        micClosedAt = Date.now(); warmAfterMic = true;
         try { rec.remove(); } catch { /* ignore */ }
         try { ac.close?.(); } catch { /* ignore */ }
         label.textContent = '🔊'; if (activeRec === ctl) activeRec = null; resolve(v);
@@ -1594,7 +1604,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-23.36'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-23.37'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
