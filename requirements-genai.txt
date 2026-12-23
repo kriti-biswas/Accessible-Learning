@@ -1,0 +1,12 @@
+# Optional heavy extras for tools/generate_pack.py --ocr / --backtranslate and tools/make_audio.py.
+# Large downloads (PyTorch + models); a GPU machine or Colab is much faster than a laptop CPU.
+-r requirements.txt
+pytesseract>=0.3.10      # --ocr; also install the tesseract binary + Hindi data (tesseract-langpack-hin / tesseract-ocr-hin)
+pillow>=10
+torch>=2.1
+transformers>=4.40
+sentencepiece
+IndicTransToolkit         # --backtranslate (AI4Bharat IndicTrans2)
+git+https://github.com/huggingface/parler-tts.git   # make_audio.py (Indic Parler-TTS)
+soundfile
+numpy

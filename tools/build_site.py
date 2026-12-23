@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Copy the public app into site/ for a static host (e.g. GitHub Pages).
+
+Copies the app shell, the chosen packs and the source for reviewers (tools/, tests/, README, the all-chapters QR code).
+Never copied: PDFs, review files, the localhost QR codes or dev notes.
+Private packs are always left out, and pending packs are refused unless --allow-draft.
+
+    .venv/bin/python tools/build_site.py                 # every public, approved pack
+    .venv/bin/python tools/build_site.py --exclude class7-science-photosynthesis-hi --allow-draft
+"""
+import argparse
+import json
+import shutil
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SHELL = ["index.html", "app.js", "styles.css", "sw.js", "manifest.webmanifest", "icons", "voice"]
+# Source for reviewers (the repo is public): the pack pipeline, tests, docs and the printable QR codes.
+# Never: review/ (textbook extracts), Test_PDFs/, qr/ (localhost codes), private or left-out packs, dev notes.
+SOURCE = ["README.md", "requirements.txt", "requirements-genai.txt", "tools", "tests", ".gitignore",
+          "qr-public/all-chapters.svg", "qr-public/sheet-all-chapters.html"]  # one QR code for all chapters
+SKIP = shutil.ignore_patterns("node_modules", "__pycache__", "*.pyc")
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--out", default="site", help="output folder (default: site/)")
+    ap.add_argument("--only", nargs="*", help="pack ids to include (default: all public ones)")
+    ap.add_argument("--exclude", nargs="*", default=[], help="pack ids to leave out")
+    ap.add_argument("--allow-draft", action="store_true", help="also publish packs still pending review")
+    ap.add_argument("--no-source", action="store_true", help="app only: leave out tools/, tests/, README and the QR code")
+    a = ap.parse_args()
+
+    index = json.loads((ROOT / "packs/index.json").read_text(encoding="utf-8"))
+    known = {p["id"] for p in index["packs"]}
+    for pid in (a.only or []) + a.exclude:
+        if pid not in known:
+            sys.exit(f"no such pack in packs/index.json: {pid} (run tools/build_pack.py first)")
+
+    chosen, skipped = [], []
+    for p in index["packs"]:
+        pid = p["id"]
+        if (a.only and pid not in a.only) or pid in a.exclude:
+            skipped.append((pid, "left out"))
+        elif json.loads((ROOT / "packs" / pid / "pack.json").read_text(encoding="utf-8")).get("private"):
+            skipped.append((pid, "private, never published"))
+        elif p.get("review") != "approved" and not a.allow_draft:
+            skipped.append((pid, "pending review (use --allow-draft)"))
+        else:
+            chosen.append(p)
+    if not chosen:
+        sys.exit("no packs to publish")
+
+    out = (ROOT / a.out).resolve()
+    if out == ROOT or ROOT not in out.parents:
+        sys.exit(f"--out must be a folder inside the project: {out}")
+    if out.exists():
+        for child in out.iterdir():  # keep out/.git so the folder can be its own repo
+            if child.name == ".git":
+                continue
+            shutil.rmtree(child) if child.is_dir() else child.unlink()
+    out.mkdir(exist_ok=True)
+
+    for f in SHELL + ([] if a.no_source else SOURCE):
+        src = ROOT / f
+        (out / f).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copytree(src, out / f, ignore=SKIP) if src.is_dir() else shutil.copy2(src, out / f)
+    (out / "packs").mkdir()
+    for p in chosen:
+        shutil.copytree(ROOT / "packs" / p["id"], out / "packs" / p["id"])
+    (out / "packs/index.json").write_text(
+        json.dumps({**index, "packs": chosen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (out / ".nojekyll").write_text("")  # GitHub Pages: serve files as they are
+
+    size = sum(f.stat().st_size for f in out.rglob("*") if f.is_file() and ".git" not in f.relative_to(out).parts)
+    print(f"wrote {out.relative_to(ROOT)}/  ({len(chosen)} packs, {size / 1e6:.1f} MB)")
+    for p in chosen:
+        print(f"  +  {p['id']}  v{p['version']}  {p.get('review')}")
+    for pid, why in skipped:
+        print(f"  -  {pid}  ({why})")
+
+
+if __name__ == "__main__":
+    main()
