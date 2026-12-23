@@ -898,7 +898,11 @@
     let model, stream;
     try { model = await voskModel(lang); } catch (e) { vlog('offline voice pack did not load:', e?.message || e); return { error: 'vosk-load' }; }
     try {
-      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, channelCount: 1 } });
+      // No echo cancellation: on Android it puts the phone in call audio mode, and when the mic closes the sound comes
+      // back slowly, so the first part of the reply is barely heard. Nothing plays while the mic is open, so there is
+      // no echo to cancel.
+      stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true, channelCount: 1 } });
+      try { const st = stream.getAudioTracks?.()[0]?.getSettings?.(); if (st) vlog('mic settings', { echoCancellation: st.echoCancellation, noiseSuppression: st.noiseSuppression }); } catch { /* ignore */ }
     } catch (e) { vlog('microphone:', e?.name || e); return { error: e?.name === 'NotAllowedError' ? 'not-allowed' : 'audio-capture' }; }
     const label = $('player-label');
     return new Promise((resolve) => {
@@ -1590,7 +1594,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-23.35'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-23.36'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
