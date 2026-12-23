@@ -518,12 +518,9 @@
       .replace(/,(\s*[।.?!,;:])/g, '$1'), true); // no comma right before a full stop; then units, after the bracket rule
   }
 
-  // When the offline pack (getUserMedia) closes the mic, Android switches audio from call mode back to media; speech
-  // started during the switch loses its first word. So speech waits until MIC_SETTLE_MS after that mic was closed.
-  // (The browser's own recogniser doesn't need this.)
-  let micClosedAt = 0;
-  let warmAfterMic = false; // the next speech starts with a silent warm-up (see speakNow)
-  const MIC_SETTLE_MS = 1200;
+  // After the offline pack (getUserMedia) closes the mic, the next speech starts with a silent warm-up (see speakNow).
+  // (A fixed wait after the mic, up to 1.2 s, didn't help on the phone and was removed.)
+  let warmAfterMic = false;
 
   // Android powers the speaker output down when nothing plays, and the first ~0.3 s of sound after a silence is lost
   // while it wakes: the first word of the reply after the mic (or of any speech after a pause) is never heard.
@@ -564,8 +561,6 @@
 
   async function speakText(text, lang, token) {
     if (!('speechSynthesis' in window)) return false;
-    const settle = micClosedAt + MIC_SETTLE_MS - Date.now();
-    if (settle > 0) await sleepMs(settle);
     await wakeOutput();
     try { return await speakNow(text, lang, token); } finally { idleOutput(); }
   }
@@ -626,7 +621,7 @@
     if (warmAfterMic && IS_ANDROID && token === playToken) {
       warmAfterMic = false;
       console.info('[speech] warm-up after the offline mic');
-      await sayChunk(lang?.startsWith('hi') ? 'ठीक है, ठीक है।' : 'Okay, okay.', -1, true, 0.01);
+      await sayChunk(lang?.startsWith('hi') ? 'ठीक है।' : 'Okay.', -1, true, 0.01);
     }
     for (const [n, chunk] of chunks.entries()) {
       if (token !== playToken) return true;
@@ -926,7 +921,7 @@
         if (done) return; done = true; clearTimeout(timer);
         try { src.disconnect(); node.disconnect(); } catch { /* ignore */ }
         stream.getTracks().forEach((tr) => tr.stop()); // mic off between questions
-        micClosedAt = Date.now(); warmAfterMic = true;
+        warmAfterMic = true;
         try { rec.remove(); } catch { /* ignore */ }
         try { ac.close?.(); } catch { /* ignore */ }
         label.textContent = '🔊'; if (activeRec === ctl) activeRec = null; resolve(v);
@@ -1531,7 +1526,8 @@
         h('input', { type: 'checkbox', checked: !!settings.voiceOnline, onchange: (e) => update({ voiceOnline: e.target.checked }) }),
         h('span', {}, t('voiceOnline'))),
       VOSK_OK && offlineVoiceBox('hi-IN'),
-      VOSK_OK && offlineVoiceBox('en-IN'));
+      VOSK_OK && offlineVoiceBox('en-IN'),
+      h('p', { class: 'build-id' }, `Build ${APP_BUILD}`)); // so testers can see which version the phone is running
   }
 
   let voskBusy = null, voskFailed = null; // the language downloading / last failed
@@ -1604,12 +1600,22 @@
     }
   }
 
-  const APP_BUILD = '2026-12-23.37'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-23.38'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
     renderSettings();
-    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch((e) => console.error('SW', e));
+    if ('serviceWorker' in navigator) {
+      // A new version installs in the background while the old one is on screen. When it takes over, reload into it
+      // straight away if nothing is playing or listening; otherwise it is used the next time the app opens.
+      const hadController = !!navigator.serviceWorker.controller; // false on the very first visit: nothing to reload
+      navigator.serviceWorker.addEventListener('controllerchange', () => {
+        if (!hadController) return;
+        if ($('player').hidden && !activeRec) { console.info('[saral] new version installed; reloading'); location.reload(); }
+        else console.info('[saral] new version installed; used next time the app opens');
+      });
+      navigator.serviceWorker.register('sw.js').catch((e) => console.error('SW', e));
+    }
     // QR codes point at …/?pack=<id>; turn that into an in-app route and drop the query.
     const qs = new URLSearchParams(location.search);
     const qp = qs.get('pack');
