@@ -523,16 +523,58 @@
   // (The browser's own recogniser doesn't need this.)
   let micClosedAt = 0;
   const MIC_SETTLE_MS = 1200;
+
+  // Android powers the speaker output down when nothing plays, and the first ~0.3 s of sound after a silence is lost
+  // while it wakes: the first word of the reply after the mic (or of any speech after a pause) is never heard.
+  // Waiting longer doesn't help (the output only sleeps deeper). So while the app speaks, an inaudible hum (noise at
+  // about -80 dB, not digital zero, so nothing treats it as silence) plays through Web Audio to keep the output awake,
+  // and speech starts only once it has had time to wake. The hum stops a few seconds after speech, and before the mic opens.
+  const IS_ANDROID = /Android/i.test(navigator.userAgent);
+  const WAKE_MS = 500;
+  let hum = null; // {ctx, idle: timer}
+  async function wakeOutput() {
+    if (!IS_ANDROID) return;
+    if (hum) { clearTimeout(hum.idle); hum.idle = null; if (hum.ctx.state !== 'suspended') return; }
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    try {
+      if (!hum) {
+        const ctx = new AC();
+        const buf = ctx.createBuffer(1, ctx.sampleRate, ctx.sampleRate);
+        const d = buf.getChannelData(0);
+        for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * 1e-4;
+        const src = ctx.createBufferSource();
+        src.buffer = buf; src.loop = true;
+        src.connect(ctx.destination); src.start();
+        hum = { ctx, idle: null };
+      }
+      await Promise.race([hum.ctx.resume?.(), sleepMs(300)]);
+      console.info('[speech] waking the audio output');
+      await sleepMs(WAKE_MS);
+    } catch (e) { console.info('[speech] could not keep the audio output awake:', e?.message || e); hum = null; }
+  }
+  function stopHum() {
+    if (!hum) return;
+    clearTimeout(hum.idle);
+    try { hum.ctx.close?.(); } catch { /* already closed */ }
+    hum = null;
+  }
+  function idleOutput() { if (hum && !hum.idle) hum.idle = setTimeout(stopHum, 4000); }
+
   async function speakText(text, lang, token) {
     if (!('speechSynthesis' in window)) return false;
     const settle = micClosedAt + MIC_SETTLE_MS - Date.now();
     if (settle > 0) await sleepMs(settle);
+    await wakeOutput();
+    try { return await speakNow(text, lang, token); } finally { idleOutput(); }
+  }
+  async function speakNow(text, lang, token) {
     text = forListening(text, lang);
     const voices = await voicesReady();
     const voice = findVoice(voices, lang);
     if (!voice && voices.length) return false;
     const chunks = speechChunks(text);
-    const isAndroid = /Android/i.test(navigator.userAgent);
+    const isAndroid = IS_ANDROID;
     console.info('[speech]', lang, '→', voice ? `${voice.name} (${voice.localService ? 'on-device' : 'online'})` : 'default voice', '|', chunks.length, 'parts');
     // One try of one chunk. Resolves 'ok', or 'nostart' if the engine never began it (seen in Chrome on macOS
     // right after the microphone was used: the utterance just sits in the queue). A chunk that never started is
@@ -584,6 +626,10 @@
   }
 
   async function playAudio(url, token) {
+    await wakeOutput();
+    try { await playFile(url, token); } finally { idleOutput(); }
+  }
+  async function playFile(url, token) {
     const r = (await caches.match(url)) || (await fetch(url));
     const src = URL.createObjectURL(await r.blob()); // blob URL avoids range-request issues with cached media
     const a = new Audio(src);
@@ -951,6 +997,7 @@
     const hear = async (ms) => {
       for (let i = 0; i < 40 && alive() && speechSynthesis.speaking; i++) await sleepMs(100); // never open the mic over speech
       await sleepMs(350); // the speakers can still be playing the last word after speaking turns false
+      stopHum(); // nothing of ours playing while the mic is open
       await beep();
       if (!alive()) return { error: 'aborted' };
       if (support === 'offline-try' && navigator.onLine && !settings.voiceOnline) return { error: 'back-online' }; // consent rule again
@@ -1543,7 +1590,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-22.34'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-23.35'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
