@@ -5,11 +5,11 @@
  * - Chapter packs: written into "pack-<id>" caches by app.js; served from any cache first.
  * - Requests carrying ?fresh=… (used by app.js to download/update) skip the cache and go to the network.
  */
-const SHELL_VERSION = 'v38';
+const SHELL_VERSION = 'v39';
 const SHELL_CACHE = `shell-${SHELL_VERSION}`;
 const SHELL_FILES = [
   './', 'index.html', 'app.js', 'styles.css', 'manifest.webmanifest',
-  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
+  'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'voice/mic-worklet.js',
 ];
 const scoped = (path) => new URL(path, self.registration.scope).href;
 

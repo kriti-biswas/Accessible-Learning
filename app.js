@@ -575,6 +575,9 @@
     // One try of one chunk. Resolves 'ok', or 'nostart' if the engine never began it (seen in Chrome on macOS
     // right after the microphone was used: the utterance just sits in the queue). A chunk that never started is
     // re-queued once, so no words are lost.
+    // An on-device voice on a computer starts within a few hundred ms, so a part that hasn't started after 0.7 s is
+    // stuck (Chrome on macOS) and is said again. Online voices and Android can be slow to start: they get 2 s.
+    const noStartMs = !isAndroid && voice?.localService ? 700 : 2000;
     const sayChunk = (chunk, n, retry, volume = 1) => new Promise((res) => {
       const u = new SpeechSynthesisUtterance(chunk);
       let done = false, began = false;
@@ -596,7 +599,7 @@
         const now = Date.now(), waited = now - started;
         if (token !== playToken) return finish();
         // never started (only judged once this browser has shown it fires onstart): clear and re-queue it
-        if (!began && !retry && startSeen && waited > 2000) {
+        if (!began && !retry && startSeen && waited > noStartMs) {
           console.info('[speech] part', n + 1, 'did not start; retrying');
           done = true; liveUtterances.delete(u); clearInterval(poll); speechSynthesis.cancel();
           return setTimeout(() => res('nostart'), 80);
@@ -837,6 +840,7 @@
   // Hindi and Indian English packs. A teacher downloads each once in Settings. The library unpacks the model into IndexedDB, so it then works with no
   // internet, and no audio ever leaves the phone. It only listens for the answer words (numbers and commands).
   const VOSK = { hi: { model: 'voice/vosk-model-small-hi-0.22.tar.gz', mb: 42 }, en: { model: 'voice/vosk-model-small-en-in-0.4.tar.gz', mb: 36 } };
+  const MIC_WORKLET = 'voice/mic-worklet.js'; // part of the app shell (sw.js), so it works offline for every pack
   const VOSK_JS = 'voice/vosk.js', VOSK_FILES = [VOSK_JS, 'voice/vosk-worker.js'], VOSK_CACHE = 'voice-v1';
   const VOSK_OK = !!(navigator.mediaDevices?.getUserMedia && window.WebAssembly && window.Worker
     && (window.AudioContext || window.webkitAudioContext) && 'indexedDB' in window);
@@ -910,16 +914,26 @@
       try { const st = stream.getAudioTracks?.()[0]?.getSettings?.(); if (st) vlog('mic settings', { echoCancellation: st.echoCancellation, noiseSuppression: st.noiseSuppression }); } catch { /* ignore */ }
     } catch (e) { vlog('microphone:', e?.name || e); return { error: e?.name === 'NotAllowedError' ? 'not-allowed' : 'audio-capture' }; }
     const label = $('player-label');
+    const ac = new (window.AudioContext || window.webkitAudioContext)();
+    ac.resume?.();
+    // Mic audio reaches the recogniser through an AudioWorklet (on the audio thread); ScriptProcessor only where
+    // the browser has no AudioWorklet.
+    let tap = null;
+    if (ac.audioWorklet && window.AudioWorkletNode) {
+      try {
+        await ac.audioWorklet.addModule(new URL(MIC_WORKLET, BASE).href);
+        tap = new window.AudioWorkletNode(ac, 'mic-tap', { numberOfInputs: 1, numberOfOutputs: 1, outputChannelCount: [1] });
+      } catch (e) { vlog('audio worklet failed, using ScriptProcessor:', e?.message || e); }
+    }
     return new Promise((resolve) => {
-      const ac = new (window.AudioContext || window.webkitAudioContext)();
-      ac.resume?.();
       const rec = new model.KaldiRecognizer(ac.sampleRate, VOSK_GRAMMAR[vkey(lang)]);
       const src = ac.createMediaStreamSource(stream);
-      const node = ac.createScriptProcessor(4096, 1, 1);
+      const node = tap || ac.createScriptProcessor(4096, 1, 1);
       let done = false, timer = null, heardSome = false, onlyUnk = false;
       const finish = (v) => {
         if (done) return; done = true; clearTimeout(timer);
         try { src.disconnect(); node.disconnect(); } catch { /* ignore */ }
+        if (tap) { tap.port.onmessage = null; try { tap.port.postMessage('stop'); } catch { /* ignore */ } }
         stream.getTracks().forEach((tr) => tr.stop()); // mic off between questions
         warmAfterMic = true;
         try { rec.remove(); } catch { /* ignore */ }
@@ -950,12 +964,14 @@
         showHeard([p]);
       });
       rec.on('error', (m) => { vlog('offline voice pack error:', m?.error); finish({ error: 'vosk' }); });
-      node.onaudioprocess = (ev) => { if (!done) { try { rec.acceptWaveform(ev.inputBuffer); } catch (e) { vlog('acceptWaveform failed:', e?.message || e); } } };
+      const feed = (fn) => { if (!done) { try { fn(); } catch (e) { vlog('acceptWaveform failed:', e?.message || e); } } };
+      if (tap) tap.port.onmessage = (ev) => feed(() => rec.acceptWaveformFloat(ev.data, ac.sampleRate));
+      else node.onaudioprocess = (ev) => feed(() => rec.acceptWaveform(ev.inputBuffer));
       src.connect(node);
-      node.connect(ac.destination); // a ScriptProcessor only runs when connected; it outputs silence
+      node.connect(ac.destination); // keeps the node running; it outputs silence
       activeRec = ctl;
       label.textContent = '🎤';
-      vlog('listening (offline pack)', { lang, sampleRate: ac.sampleRate });
+      vlog('listening (offline pack)', { lang, sampleRate: ac.sampleRate, via: tap ? 'AudioWorklet' : 'ScriptProcessor' });
       waitFor(ms);
     });
   }
@@ -1600,7 +1616,7 @@
     }
   }
 
-  const APP_BUILD = '2026-12-23.38'; // shown in the console so testers can confirm which version is running
+  const APP_BUILD = '2026-12-23.39'; // shown in the console so testers can confirm which version is running
   function start() {
     console.info('[saral] app build', APP_BUILD, '| speech recognition:', SR ? 'yes' : 'no');
     applySettings();
