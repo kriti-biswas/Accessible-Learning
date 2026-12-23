@@ -10,6 +10,7 @@ Private packs are always left out, and pending packs are refused unless --allow-
 """
 import argparse
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -18,8 +19,18 @@ ROOT = Path(__file__).resolve().parent.parent
 SHELL = ["index.html", "app.js", "styles.css", "sw.js", "manifest.webmanifest", "icons", "voice"]
 # Source for reviewers (the repo is public): the pack pipeline, tests, docs and the printable QR codes.
 # Never: review/ (textbook extracts), Test_PDFs/, qr/ (localhost codes), private or left-out packs, dev notes.
-SOURCE = ["README.md", "requirements.txt", "requirements-genai.txt", "tools", "tests", ".gitignore",
-          "qr-public/all-chapters.svg", "qr-public/sheet-all-chapters.html"]  # one QR code for all chapters
+SOURCE = ["README.md", "requirements.txt", "requirements-genai.txt", "tools", "tests", ".gitignore"]
+
+
+def newest_all_chapters_qr():
+    """The newest all-chapters QR code in qr-public/ and its sheet (make_qr.py numbers new ones -2, -3, …)."""
+    num = lambda f: int(m.group(1)) if (m := re.search(r"-(\d+)$", f.stem)) else 1
+    svgs = sorted((ROOT / "qr-public").glob("all-chapters*.svg"), key=num)
+    if not svgs:
+        return []
+    n = num(svgs[-1])
+    sheet = ROOT / "qr-public" / f"sheet-all-chapters{'' if n == 1 else f'-{n}'}.html"
+    return [f"qr-public/{svgs[-1].name}"] + ([f"qr-public/{sheet.name}"] if sheet.exists() else [])
 SKIP = shutil.ignore_patterns("node_modules", "__pycache__", "*.pyc")
 
 
@@ -62,7 +73,7 @@ def main():
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     out.mkdir(exist_ok=True)
 
-    for f in SHELL + ([] if a.no_source else SOURCE):
+    for f in SHELL + ([] if a.no_source else SOURCE + newest_all_chapters_qr()):
         src = ROOT / f
         (out / f).parent.mkdir(parents=True, exist_ok=True)
         shutil.copytree(src, out / f, ignore=SKIP) if src.is_dir() else shutil.copy2(src, out / f)

@@ -1,9 +1,112 @@
 # सरल सीख — Saral Seekh
 
-Scan a QR code printed in a textbook → a tiny app opens → that chapter is saved on the phone →
-the learner reads it in their language and reading level, listens to it, and takes a quiz, all **offline**.
+**Textbook chapters that Hindi-medium learners can read, hear and answer by voice, at their own reading level, on a
+basic phone and without internet.**
 
-Plain HTML/CSS/JS, no build step, no framework. App shell ≈ 50 KB; a text-only chapter ≈ 10 KB.
+Many learners can't use their textbooks as printed. A Class 7 student may read Hindi slowly and English hardly at all.
+A blind learner has no audio copy. A polytechnic student may meet English technical terms with no explanation in their
+own language. Saral Seekh turns a real chapter into a small offline pack:
+
+- The book's own English and Hindi text, plus a simplified Hindi version written by AI, so the learner can switch levels.
+- Read-aloud for every level, and a quiz that can be answered by voice, which works for blind and low-vision learners.
+- A glossary, worked examples, and figures with spoken descriptions.
+
+A teacher or student scans one QR code, the chapters are saved on the phone, and everything after that works offline.
+
+**GenAI does the heavy work once, on the teacher's side.** Claude Opus 5.5 writes the reading levels, quiz, glossary
+and figure descriptions from the textbook PDF. Claude Haiku 5.5 fact-checks every generated sentence against the
+source, and a teacher reviews and approves the pack before it's published. The learner's app uses no AI and no
+internet at all.
+
+**Tested on real material:** NCERT Class 1 English and Class 7 Science chapters, and an open-licence engineering
+chapter (Ohm's Law). A pre-test and post-test on the same chapter give a measurable before-and-after score for each learner.
+
+The app is plain HTML/CSS/JS with no build step and no framework. The app itself is about 50 KB, and a text-only
+chapter about 10 KB.
+
+## Requirements
+
+**To use the app (learners):** nothing to install. Any phone or laptop with a modern browser and the link address or QR code.
+
+| | Laptop | Phone |
+|---|---|---|
+| Browser | Chrome, Edge, Firefox and Safari: Chrome on Android |
+| Install and offline use | HTTPS address (or `localhost`); service worker and Cache Storage | Same; "Add to Home screen" installs it |
+| Read aloud (🔊) | A text-to-speech voice for the language, installed on the device (macOS: Settings → Accessibility → Spoken Content; Windows: Settings → Time & language → Speech) | Google Speech Services with Hindi / English (India) voice data (Settings → Text-to-speech) |
+| Voice answers | Microphone. Chrome's speech recognition: on-device where Chrome offers it, online only if the teacher allows it in Settings | Same. Offline voice pack (Settings): needs WebAssembly, Web Workers, AudioWorklet and IndexedDB. All four are already built into every modern browser, so nobody has to install them. Also needs a one-time download in phone prompted in the app UI (Hindi 42 MB, Indian English 36 MB) |
+
+The speech voice is the device's own, so it sounds different on each device. Nothing is sent to a server while
+learning, except Chrome's online speech recognition when a teacher turns it on.
+
+**To make chapter packs (teacher side):**
+
+| | Needed for | Details |
+|---|---|---|
+| Python 3.12 (tested) | all tools | `pip install -r requirements.txt` (anthropic SDK with Bedrock support, PyMuPDF, qrcode) |
+| Claude models | `generate_pack.py`, `add_figures.py`, `translate_quiz.py` | Claude Opus 5.5 writes the pack, picks figures and translates; Claude Haiku 5.5 fact-checks. `--model` / `--check-model` change them |
+| Claude API access, **or** | default `--provider anthropic` | `ant auth login`, or `ANTHROPIC_API_KEY` |
+| AWS credentials + Amazon Bedrock access | `--provider bedrock --region us-west-2` | The standard AWS credential chain (`AWS_PROFILE` or environment variables). In that account and region, Bedrock model access for Claude Opus 5.5 and Claude Haiku 5.5, used through the global inference profiles `global.anthropic.claude-opus-5-5` and `global.anthropic.claude-haiku-5-5`. IAM permissions: `bedrock:InvokeModel` and `bedrock:InvokeModelWithResponseStream`. Nothing else in AWS is created or changed |
+| Tesseract with Hindi data | `--ocr` (scanned PDFs, or Hindi fonts that extract as garbage) | `pip install -r requirements-genai.txt`, plus the `tesseract` binary and `hin` language data (e.g. `tesseract-langpack-hin` / `tesseract-ocr-hin`) |
+| PyTorch + AI4Bharat IndicTrans2 | `--backtranslate` (optional) | `requirements-genai.txt`; large download, a GPU is much faster |
+| Indic Parler-TTS + ffmpeg | `make_audio.py` (optional pre-recorded audio) | `requirements-genai.txt`, plus `ffmpeg` with Opus to encode the files |
+| Node.js (tested on 24) | `tests/*.mjs` | `cd tests && npm install` (jsdom). `phone_shots.mjs` also needs `npm i --no-save playwright && npx playwright install chromium` |
+
+The chapter text is sent to the model provider (Anthropic or AWS), so use only textbook content you may share with students.
+
+## How to Use
+
+**Try the app:** open https://kriti-biswas.github.io/Accessible-Learning/ or scan `qr-public/all-chapters.svg`.
+Nothing else is needed.
+
+**Make a new chapter pack, start to finish.** The textbook goes in as a file path: `--en` takes the English edition
+and `--hi` the Hindi edition (PDF, `.txt` or `.md`, anywhere on disk; this project keeps them in `Test_PDFs/`).
+`--pages` picks the chapter's pages from a whole-book PDF.
+
+```bash
+# 0. Once: Python setup and model access
+python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
+ant auth login              # Claude API, or use AWS credentials with --provider bedrock --region us-west-2
+
+# 1. Generate the draft pack from the chapter PDF(s)
+.venv/bin/python tools/generate_pack.py --id class7-science-nutrition-in-plants-hi \
+    --en Test_PDFs/NCERT_Class7_Science_Ch1_Nutrition_in_Plants_EN.pdf \
+    --hi Test_PDFs/<hindi-edition>.pdf --pages 1-14 \
+    --grade 7 --subject विज्ञान \
+    --source-title "NCERT Class 7 Science, Ch. 1 Nutrition in Plants" --save-extract
+#   → packs/<id>/pack.json (pending review) + review/<id>/report.md
+
+# 2. Figures for the quiz and the chapter sections (use the PDF in the quiz's language)
+.venv/bin/python tools/add_figures.py <id> --pdf <hindi.pdf> --pages 1-14
+.venv/bin/python tools/add_figures.py <id> --pdf <hindi.pdf> --pages 1-14 --sections
+
+# 3. English version of the quiz and glossary
+.venv/bin/python tools/translate_quiz.py <id> --glossary
+
+# 4. Check it: open the chapter in the app (Quick start below), work through review/<id>/report.md and
+#    review/<id>/figures*.html, fix pack.json by hand, then re-run only the checks
+.venv/bin/python tools/generate_pack.py --id <id> --recheck ...   # same command as step 1, plus --recheck
+
+# 5. A teacher approves it
+.venv/bin/python tools/approve_pack.py <id> --reviewer "<role or initials>"
+
+# 6. Publish. First one QR code for the chapters you publish (list exactly those ids), in qr-public/.
+#    Existing codes are never overwritten: a new code is saved as all-chapters-2.svg, -3, … next to the old ones
+.venv/bin/python tools/make_qr.py --base-url https://<your-site>/ --one --out qr-public <id> <id> ...
+#    then copy the app, those chapters, the QR code and the source into site/, and upload it to GitHub Pages
+.venv/bin/python tools/build_site.py --only <id> <id> ...
+cd site && git add -A && git commit -m "Add <id>" && git push
+```
+
+## Tips:
+- **Only one edition?** Give just `--en` or just `--hi`. The level you supply is copied word for word from the book,
+  and the AI writes the other levels.
+- **Scanned PDF, or Hindi text that comes out garbled:** add `--ocr` (needs `requirements-genai.txt`).
+- **Engineering or diploma books:** add `--audience diploma` and give the semester as `--grade`.
+- **Copyright:** the chapter text is sent to the AI provider, and the pack gets published. Use only textbooks you're
+  allowed to share. A pack with `"private": true` is never published by `build_site.py`.
+- **Optional:** pre-recorded audio with `tools/make_audio.py <id>`.
+
+Each tool is described in more detail under [Generating a pack with GenAI](#generating-a-pack-with-genai-teacher-side).
 
 ## Quick start (laptop)
 
@@ -185,7 +288,7 @@ Add `--glossary` to translate the chapter's "difficult words" the same way (`glo
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python tools/make_qr.py --base-url https://<your-site>/
-# → qr/<id>.svg per chapter + qr/sheet.html (print it)
+# → qr/<id>.svg per chapter + qr/sheet.html (print it); --out <folder> to write elsewhere
 ```
 
 Use the real hosted URL; phones need `https://` to install the app and run it offline.
@@ -195,6 +298,11 @@ One scan downloads each listed chapter that is missing or out of date, then show
 Packs marked `"private": true` (test packs made from material that may not be shared) are left out unless
 `--include-private`, and `approve_pack.py` refuses them. For your own phone over USB:
 `make_qr.py --base-url http://localhost:8080/ --one --allow-draft --include-private`.
+
+**Codes are never overwritten**, because printed codes must keep matching their files. If a file name is taken by a
+different code, the new one gets the next free number (`all-chapters-2.svg` with `sheet-all-chapters-2.html`).
+If the same code is already there, nothing is written. `--out qr-public` writes the codes for the public site;
+`build_site.py` publishes the newest all-chapters code from there.
 
 ## Measuring before → after
 

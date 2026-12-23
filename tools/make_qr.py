@@ -10,12 +10,18 @@ Packs marked "private": true are left out unless --include-private (codes for yo
 
 Each QR encodes  <base-url>?pack=<id>. Scanning it opens the app, which downloads that
 chapter for offline use. Output: qr/<id>.svg and qr/sheet.html (print it, or paste the
-SVGs into worksheets and textbook pages).
+SVGs into worksheets and textbook pages). --one writes qr/all-chapters.svg and qr/sheet-all-chapters.html.
+--out picks another folder, e.g. --out qr-public for the codes of the public site.
+
+Existing files are never overwritten (printed codes must keep matching their files): if a name is taken
+by a different code, the new one gets the next free number (all-chapters-2.svg + sheet-all-chapters-2.html).
+If the same code is already there, nothing is written.
 
 Needs:  pip install -r requirements.txt   (the "qrcode" package; SVG output, no Pillow)
 """
 import argparse
 import html
+import re
 import json
 import sys
 from pathlib import Path
@@ -28,7 +34,7 @@ except ImportError:
     sys.exit("missing dependency: run  pip install -r requirements.txt")
 
 ROOT = Path(__file__).resolve().parent.parent
-PACKS, OUT = ROOT / "packs", ROOT / "qr"
+PACKS = ROOT / "packs"
 
 
 def pack_url(base: str, pack_id: str) -> str:
@@ -47,6 +53,7 @@ def main():
     ap.add_argument("--include-private", action="store_true",
                     help='also packs marked "private": true (codes for your own testing; never print or share them)')
     ap.add_argument("--one", action="store_true", help="one QR code that downloads all the chosen chapters")
+    ap.add_argument("--out", default="qr", help="output folder inside the project (default: qr/)")
     ap.add_argument("packs", nargs="*", help="pack ids (default: all in packs/index.json)")
     args = ap.parse_args()
 
@@ -83,23 +90,32 @@ def main():
     if not packs:
         sys.exit("no approved packs to make QR codes for")
 
-    OUT.mkdir(exist_ok=True)
-    cards = []
-    if args.one:
-        url = packs_url(base, [p["id"] for p in packs])
+    out = (ROOT / args.out).resolve()
+    if out == ROOT or ROOT not in out.parents:
+        sys.exit(f"--out must be a folder inside the project: {out}")
+    out.mkdir(exist_ok=True)
+    rel = out.relative_to(ROOT)
+    cards, svgs = [], []  # svgs: (file stem, svg bytes, url)
+
+    def svg(url):
         qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=4,
                            image_factory=qrcode.image.svg.SvgPathImage)
         qr.add_data(url)
         qr.make(fit=True)
-        qr.make_image().save(str(OUT / "all-chapters.svg"))
-        print(f"qr/all-chapters.svg  ->  {url}  ({len(packs)} chapters, QR version {qr.version})")
-        if qr.version > 10:
+        return qr.make_image().to_string(), qr.version
+
+    if args.one:
+        url = packs_url(base, [p["id"] for p in packs])
+        data, version = svg(url)
+        svgs.append(("all-chapters", data, url))
+        print(f"all chapters  ->  {url}  ({len(packs)} chapters, QR version {version})")
+        if version > 10:
             print("warning: that is a dense code; cheap phone cameras may struggle. Print it large (8 cm+).", file=sys.stderr)
         size_kb = round(sum(p.get("bytes") or 0 for p in packs) / 1024)
         titles = "<br>".join(html.escape(p["title"]) for p in packs)
         cards.append(f"""
   <figure class="card">
-    <img src="all-chapters.svg" alt="QR code for all {len(packs)} chapters">
+    <img src="{{all-chapters}}" alt="QR code for all {len(packs)} chapters">
     <figcaption lang="hi">
       <strong>सभी अध्याय · All chapters ({len(packs)})</strong><br>{titles}<br>
       एक बार स्कैन करें — सब अध्याय बिना इंटरनेट के · Scan once to study all chapters offline<br>
@@ -108,16 +124,12 @@ def main():
   </figure>""")
     for p in ([] if args.one else packs):
         url = pack_url(base, p["id"])
-        qr = qrcode.QRCode(error_correction=qrcode.constants.ERROR_CORRECT_M, border=4,
-                           image_factory=qrcode.image.svg.SvgPathImage)
-        qr.add_data(url)
-        qr.make(fit=True)
-        qr.make_image().save(str(OUT / f"{p['id']}.svg"))
-        print(f"qr/{p['id']}.svg  ->  {url}")
+        svgs.append((p["id"], svg(url)[0], url))
+        print(f"{p['id']}  ->  {url}")
         size_kb = round((p.get("bytes") or 0) / 1024)
         cards.append(f"""
   <figure class="card">
-    <img src="{html.escape(p['id'])}.svg" alt="QR code for {html.escape(p['title'])}">
+    <img src="{{{p['id']}}}" alt="QR code for {html.escape(p['title'])}">
     <figcaption lang="{html.escape(p.get('lang') or 'hi')}">
       <strong>{html.escape(p['title'])}</strong><br>
       स्कैन करें — बिना इंटरनेट के पढ़ें, सुनें और टेस्ट दें · Scan to study offline<br>
@@ -125,7 +137,7 @@ def main():
     </figcaption>
   </figure>""")
 
-    (OUT / "sheet.html").write_text(f"""<!doctype html>
+    sheet = f"""<!doctype html>
 <html lang="hi"><head><meta charset="utf-8"><title>QR codes — Saral Seekh</title>
 <style>
   body {{ font-family: system-ui, "Noto Sans Devanagari", sans-serif; margin: 1cm; }}
@@ -136,8 +148,44 @@ def main():
 </style></head>
 <body><div class="grid">{''.join(cards)}
 </div></body></html>
-""", encoding="utf-8")
-    print("qr/sheet.html  (open and print)")
+"""
+    # Never overwrite: an SVG already holding the same code is reused; otherwise the first free number is taken
+    # (the same number for every file of this run, so the sheet and its codes stay together).
+    sheet_stem = "sheet-all-chapters" if args.one else "sheet"
+    def same_code(f, data):  # compare the code's modules, not the bytes (older files have an XML header)
+        d = lambda b: re.search(rb' d="([^"]*)"', b)
+        a, b = d(f.read_bytes()), d(data)
+        return bool(a and b and a.group(1) == b.group(1))
+
+    def name(stem, n):
+        return f"{stem}{'' if n == 1 else f'-{n}'}"
+    n = 1
+    while True:
+        clash = False
+        for stem, data, _ in svgs:
+            f = out / f"{name(stem, n)}.svg"
+            if f.exists() and not same_code(f, data):
+                clash = True
+        if not clash:
+            break
+        n += 1
+    for stem, data, _ in svgs:
+        f = out / f"{name(stem, n)}.svg"
+        if f.exists():
+            print(f"{rel}/{f.name}  unchanged (same code)")
+        else:
+            f.write_bytes(data)
+            print(f"{rel}/{f.name}  written")
+        sheet = sheet.replace("{" + stem + "}", html.escape(f.name))
+    sf = out / f"{name(sheet_stem, n)}.html"
+    if sf.exists() and sf.read_text(encoding="utf-8") == sheet:
+        print(f"{rel}/{sf.name}  unchanged")
+    else:
+        while sf.exists():  # a different sheet under this name (e.g. edited by hand): never replace it
+            n += 1
+            sf = out / f"{name(sheet_stem, n)}.html"
+        sf.write_text(sheet, encoding="utf-8")
+        print(f"{rel}/{sf.name}  written (open and print)")
 
 
 if __name__ == "__main__":
