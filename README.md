@@ -55,8 +55,11 @@ The chapter text is sent to the model provider (Anthropic or AWS), so use only t
 
 ## How to Use
 
-**Try the app:** open https://kriti-biswas.github.io/Accessible-Learning/ or scan `qr-public/all-chapters.svg`.
-Nothing else is needed.
+**Try the app:** 
+- Turn on the internet for few seconds in laptop/phone. 
+- In laptop, open https://kriti-biswas.github.io/Accessible-Learning/ or in phone, scan QR code stored in `qr-public/all-chapters.svg`.
+- Once chapters are downloaded, you may turn off the internet.
+- In case offline speech recognition is absent in your laptop/phone, you may opt to donwload it from the app UI under 'Settings' at the top of the app page.
 
 **Make a new chapter pack, start to finish.** The textbook goes in as a file path: `--en` takes the English edition
 and `--hi` the Hindi edition (PDF, `.txt` or `.md`, anywhere on disk; this project keeps them in `Test_PDFs/`).
