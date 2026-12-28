@@ -138,6 +138,42 @@
     }
    ],
    "review": "approved"
+  },
+  {
+   "id": "e2e-check-ohms-law-hi",
+   "title": "अध्याय 2: ओम का नियम",
+   "subject": "विद्युत अभियांत्रिकी",
+   "grade": 1,
+   "lang": "hi-IN",
+   "version": 9,
+   "bytes": 151868,
+   "titles": {
+    "english": "Chapter 2: Ohm’s Law",
+    "original": "अध्याय 2: ओम का नियम",
+    "simple": "अध्याय 2: ओम का नियम (Ohm's Law)"
+   },
+   "subjects": {
+    "english": "Electrical Engineering"
+   },
+   "audience": "diploma",
+   "levels": [
+    {
+     "id": "english",
+     "lang": "en-IN",
+     "source": "textbook"
+    },
+    {
+     "id": "original",
+     "lang": "hi-IN",
+     "source": "translation"
+    },
+    {
+     "id": "simple",
+     "lang": "hi-IN",
+     "source": "simplified"
+    }
+   ],
+   "review": "approved"
   }
  ]
 }

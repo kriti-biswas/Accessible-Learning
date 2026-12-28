@@ -9,6 +9,7 @@ Private packs are always left out, and pending packs are refused unless --allow-
 
     .venv/bin/python tools/build_site.py                 # every public, approved pack
     .venv/bin/python tools/build_site.py --exclude <pack-id> --allow-draft
+    .venv/bin/python tools/build_site.py --chapter-qr <pack-id>   # also that chapter's own QR code from qr-public/
 """
 import argparse
 import json
@@ -50,6 +51,8 @@ def main():
     ap.add_argument("--exclude", nargs="*", default=[], help="pack ids to leave out")
     ap.add_argument("--allow-draft", action="store_true", help="also publish packs still pending review")
     ap.add_argument("--no-source", action="store_true", help="app only: leave out tools/, tests/, README and the QR code")
+    ap.add_argument("--chapter-qr", nargs="*", default=[],
+                    help="also publish these chapters' own QR codes: qr-public/<id>.svg and qr-public/sheet-<id>.html")
     a = ap.parse_args()
 
     index = json.loads((ROOT / "packs/index.json").read_text(encoding="utf-8"))
@@ -71,6 +74,13 @@ def main():
             chosen.append(p)
     if not chosen:
         sys.exit("no packs to publish")
+    chapter_qr = []
+    for pid in a.chapter_qr:
+        if pid not in {p["id"] for p in chosen}:
+            sys.exit(f"--chapter-qr {pid}: that chapter isn't being published")
+        if not (ROOT / "qr-public" / f"{pid}.svg").is_file():
+            sys.exit(f"--chapter-qr {pid}: no qr-public/{pid}.svg (make it with tools/make_qr.py --out qr-public {pid})")
+        chapter_qr += [f"qr-public/{n}" for n in (f"{pid}.svg", f"sheet-{pid}.html") if (ROOT / "qr-public" / n).is_file()]
 
     out = (ROOT / a.out).resolve()
     if out == ROOT or ROOT not in out.parents:
@@ -82,7 +92,7 @@ def main():
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     out.mkdir(exist_ok=True)
 
-    for f in SHELL + ([] if a.no_source else SOURCE + newest_all_chapters_qr()):
+    for f in SHELL + ([] if a.no_source else SOURCE + newest_all_chapters_qr()) + chapter_qr:
         src = ROOT / f
         (out / f).parent.mkdir(parents=True, exist_ok=True)
         shutil.copytree(src, out / f, ignore=SKIP) if src.is_dir() else shutil.copy2(src, out / f)

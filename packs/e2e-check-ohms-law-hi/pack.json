@@ -1,0 +1,728 @@
+{
+  "schema": 1,
+  "id": "e2e-check-ohms-law-hi",
+  "version": 9,
+  "title": "अध्याय 2: ओम का नियम",
+  "subject": "विद्युत अभियांत्रिकी",
+  "grade": 1,
+  "audience": "diploma",
+  "titles": {
+    "english": "Chapter 2: Ohm’s Law",
+    "original": "अध्याय 2: ओम का नियम",
+    "simple": "अध्याय 2: ओम का नियम (Ohm's Law)"
+  },
+  "subjects": {
+    "english": "Electrical Engineering"
+  },
+  "lang": "hi-IN",
+  "quizLang": "hi-IN",
+  "source": {
+    "title": "Lessons In Electric Circuits, Vol. I – DC, Ch. 2 Ohm's Law, by Tony R. Kuphaldt (CC BY) — end-to-end test",
+    "copiedLevels": [
+      "english"
+    ],
+    "generatedBy": "global.anthropic.claude-opus-5-5",
+    "checkedBy": "global.anthropic.claude-haiku-5-5",
+    "generatedAt": "2026-12-28T06:10:45Z"
+  },
+  "review": {
+    "status": "approved",
+    "by": "E2E test",
+    "date": "2026-12-28"
+  },
+  "levels": [
+    {
+      "id": "english",
+      "label": "English — textbook",
+      "lang": "en-IN",
+      "source": "textbook"
+    },
+    {
+      "id": "original",
+      "label": "हिंदी — AI अनुवाद",
+      "lang": "hi-IN",
+      "source": "translation"
+    },
+    {
+      "id": "simple",
+      "label": "आसान हिंदी — AI सरल रूप",
+      "lang": "hi-IN",
+      "source": "simplified"
+    }
+  ],
+  "defaultLevel": "simple",
+  "sections": [
+    {
+      "id": "s1",
+      "heading": {
+        "english": "2.1 How voltage, current, and resistance relate",
+        "original": "2.1 वोल्टेज, धारा और प्रतिरोध का परस्पर संबंध",
+        "simple": "करंट और वोल्टेज क्या हैं"
+      },
+      "text": {
+        "english": "”One microampere flowing in one ohm causes a one microvolt potential drop.” — Georg Simon Ohm\nAn electric circuit is formed when a conductive path is created to allow free electrons to continuously move. This continuous movement of free electrons through the conductors of a circuit is called a current, and it is often referred to in terms of ”flow,” just like the flow of a liquid through a hollow pipe.\nThe force motivating electrons to ”flow” in a circuit is called voltage. Voltage is a specific measure of potential energy that is always relative between two points. When we speak of a certain amount of voltage being present in a circuit, we are referring to the measurement of how much potential energy exists to move electrons from one particular point in that circuit to another particular point. Without reference to two particular points, the term ”voltage” has no meaning.",
+        "original": "“एक ओम में प्रवाहित होने वाला एक माइक्रोएम्पियर एक माइक्रोवोल्ट का विभव पतन (potential drop) उत्पन्न करता है।” — जॉर्ज साइमन ओम\nजब मुक्त इलेक्ट्रॉनों (free electrons) को निरंतर गति करने देने के लिए एक चालक पथ (conductive path) बनाया जाता है, तब एक विद्युत परिपथ (electric circuit) बनता है। परिपथ के चालकों में से मुक्त इलेक्ट्रॉनों की यह निरंतर गति धारा (current) कहलाती है, और इसे प्रायः “प्रवाह” के रूप में व्यक्त किया जाता है, ठीक वैसे ही जैसे किसी खोखले पाइप में द्रव का प्रवाह।\nपरिपथ में इलेक्ट्रॉनों को “प्रवाहित” होने के लिए प्रेरित करने वाला बल वोल्टेज (voltage) कहलाता है। वोल्टेज स्थितिज ऊर्जा (potential energy) का एक विशिष्ट माप है, जो सदैव दो बिंदुओं के बीच सापेक्ष होता है। जब हम कहते हैं कि परिपथ में एक निश्चित मात्रा में वोल्टेज उपस्थित है, तो हमारा आशय इस माप से होता है कि परिपथ के एक विशेष बिंदु से दूसरे विशेष बिंदु तक इलेक्ट्रॉनों को ले जाने के लिए कितनी स्थितिज ऊर्जा उपलब्ध है। दो विशेष बिंदुओं के संदर्भ के बिना “वोल्टेज” शब्द का कोई अर्थ नहीं है।",
+        "simple": "ओम का कथन: 1 माइक्रोएम्पियर धारा 1 ओम में बहे, तो 1 माइक्रोवोल्ट वोल्टेज गिरता है (potential drop)।\nमुक्त इलेक्ट्रॉन (free electrons) को चलने के लिए एक रास्ता चाहिए।\nयह रास्ता चालक (conductor) से बनता है।\nजब इलेक्ट्रॉन इस रास्ते में लगातार चलते हैं, तो विद्युत परिपथ (electric circuit) बनता है।\nइलेक्ट्रॉनों के इस लगातार चलने को धारा (current) कहते हैं।\nइसे “बहाव” भी कहते हैं, जैसे खोखली पाइप में पानी बहता है।\nइलेक्ट्रॉनों को धकेलने वाले बल को वोल्टेज (voltage) कहते हैं।\nवोल्टेज स्थितिज ऊर्जा (potential energy) का माप है।\nवोल्टेज हमेशा दो बिंदुओं के बीच होता है।\nयह बताता है कि एक बिंदु से दूसरे बिंदु तक इलेक्ट्रॉन ले जाने को कितनी ऊर्जा है।\nदो बिंदु बताए बिना “वोल्टेज” का कोई मतलब नहीं।"
+      },
+      "image": "img/sec-s1.jpg",
+      "imageAlt": {
+        "english": "The picture shows a simple circuit with a battery on the left, its plus end at the top and minus end at the bottom, and a glowing lamp on the right. Arrows labelled electron flow go all the way around the loop.",
+        "original": "चित्र में एक सरल परिपथ है, जिसमें बाईं ओर बैटरी है, उसका धन सिरा ऊपर और ऋण सिरा नीचे है, और दाईं ओर एक जलता हुआ लैंप है। इलेक्ट्रॉन प्रवाह लिखे तीर पूरे लूप में घूमते हैं।",
+        "simple": "चित्र में एक बंद रास्ता है। बाईं ओर बैटरी है और दाईं ओर जलता बल्ब है। तीर दिखाते हैं कि इलेक्ट्रॉन पूरे घेरे में घूमते हैं।"
+      }
+    },
+    {
+      "id": "s2",
+      "heading": {
+        "english": "Resistance",
+        "original": "प्रतिरोध",
+        "simple": "प्रतिरोध (resistance)"
+      },
+      "text": {
+        "english": "Free electrons tend to move through conductors with some degree of friction, or opposition to motion. This opposition to motion is more properly called resistance. The amount of current in a circuit depends on the amount of voltage available to motivate the electrons, and also the amount of resistance in the circuit to oppose electron flow. Just like voltage, resistance is a quantity relative between two points. For this reason, the quantities of voltage and resistance are often stated as being ”between” or ”across” two points in a circuit.",
+        "original": "मुक्त इलेक्ट्रॉन चालकों में से कुछ मात्रा में घर्षण (friction), अर्थात् गति के विरोध, के साथ गति करते हैं। गति के इस विरोध को अधिक उचित रूप से प्रतिरोध (resistance) कहा जाता है। किसी परिपथ में धारा (current) की मात्रा इलेक्ट्रॉनों को प्रेरित करने के लिए उपलब्ध वोल्टेज (voltage) की मात्रा पर, तथा इलेक्ट्रॉन प्रवाह का विरोध करने वाले परिपथ के प्रतिरोध की मात्रा पर भी निर्भर करती है। वोल्टेज की भाँति प्रतिरोध भी दो बिंदुओं के बीच सापेक्ष राशि है। इसी कारण वोल्टेज और प्रतिरोध की राशियों को प्रायः परिपथ के दो बिंदुओं के “बीच” (between) या “आर-पार” (across) बताया जाता है।",
+        "simple": "चालक में चलते समय इलेक्ट्रॉनों को कुछ रगड़ (friction) मिलती है।\nयह रगड़ उनकी चाल को रोकती है।\nइस रुकावट को प्रतिरोध (resistance) कहते हैं।\nपरिपथ में धारा (current) कितनी होगी, यह दो बातों पर टिका है:\n1. इलेक्ट्रॉनों को धकेलने के लिए कितना वोल्टेज (voltage) है।\n2. उनके बहाव को रोकने के लिए कितना प्रतिरोध है।\nवोल्टेज की तरह प्रतिरोध भी दो बिंदुओं के बीच होता है।\nइसलिए कहते हैं: दो बिंदुओं के “बीच” (between) या “आर-पार” (across)।"
+      }
+    },
+    {
+      "id": "s3",
+      "heading": {
+        "english": "Units of measurement",
+        "original": "मापन की मानक इकाइयाँ",
+        "simple": "इकाइयाँ (units) और प्रतीक"
+      },
+      "text": {
+        "english": "To be able to make meaningful statements about these quantities in circuits, we need to be able to describe their quantities in the same way that we might quantify mass, temperature, volume, length, or any other kind of physical quantity. For mass we might use the units of ”kilogram” or ”gram.” For temperature we might use degrees Fahrenheit or degrees Celsius. Here are the standard units of measurement for electrical current, voltage, and resistance:\nCurrent: Symbol I; Unit of Measurement Ampere (”Amp”); Unit Abbreviation A\nVoltage: Symbol E or V; Unit of Measurement Volt; Unit Abbreviation V\nResistance: Symbol R; Unit of Measurement Ohm; Unit Abbreviation Ω\nThe ”symbol” given for each quantity is the standard alphabetical letter used to represent that quantity in an algebraic equation. Standardized letters like these are common in the disciplines of physics and engineering, and are internationally recognized. The ”unit abbreviation” for each quantity represents the alphabetical symbol used as a shorthand notation for its particular unit of measurement. And, yes, that strange-looking ”horseshoe” symbol is the capital Greek letter Ω, just a character in a foreign alphabet (apologies to any Greek readers here).",
+        "original": "परिपथों में इन राशियों के बारे में सार्थक कथन कर सकने के लिए हमें इनकी मात्राओं को उसी प्रकार व्यक्त करना आना चाहिए, जिस प्रकार हम द्रव्यमान, ताप, आयतन, लंबाई या किसी अन्य भौतिक राशि को मापते हैं। द्रव्यमान के लिए हम “किलोग्राम” या “ग्राम” इकाइयों का प्रयोग कर सकते हैं। ताप के लिए हम डिग्री फारेनहाइट या डिग्री सेल्सियस का प्रयोग कर सकते हैं। विद्युत धारा, वोल्टेज और प्रतिरोध के मापन की मानक इकाइयाँ इस प्रकार हैं:\nधारा (Current): प्रतीक I; मापन की इकाई एम्पियर (“एम्प”); इकाई का संक्षिप्त रूप A\nवोल्टेज (Voltage): प्रतीक E या V; मापन की इकाई वोल्ट; इकाई का संक्षिप्त रूप V\nप्रतिरोध (Resistance): प्रतीक R; मापन की इकाई ओम; इकाई का संक्षिप्त रूप Ω\nप्रत्येक राशि के लिए दिया गया “प्रतीक” (symbol) वह मानक अक्षर है, जिसका प्रयोग बीजगणितीय समीकरण में उस राशि को दर्शाने के लिए किया जाता है। इस प्रकार के मानकीकृत अक्षर भौतिकी और अभियांत्रिकी के क्षेत्रों में सामान्य हैं तथा अंतरराष्ट्रीय स्तर पर मान्य हैं। प्रत्येक राशि का “इकाई संक्षिप्त रूप” (unit abbreviation) वह अक्षर-चिह्न है, जिसका प्रयोग उसकी मापन इकाई के संक्षिप्त संकेत के रूप में होता है। और हाँ, वह विचित्र दिखने वाला “घोड़े की नाल” जैसा चिह्न ग्रीक वर्णमाला का बड़ा अक्षर Ω है, जो केवल एक विदेशी वर्णमाला का एक अक्षर है (ग्रीक पाठकों से क्षमा सहित)।",
+        "simple": "किसी भी चीज़ को नापने के लिए इकाई (unit) चाहिए।\nजैसे द्रव्यमान (mass) के लिए किलोग्राम या ग्राम।\nतापमान के लिए डिग्री फारेनहाइट या डिग्री सेल्सियस।\nइसी तरह बिजली की राशियों की भी इकाइयाँ हैं:\nधारा (current): प्रतीक I, इकाई एम्पियर (ampere, “amp”), छोटा रूप A\nवोल्टेज (voltage): प्रतीक E या V, इकाई वोल्ट (volt), छोटा रूप V\nप्रतिरोध (resistance): प्रतीक R, इकाई ओम (ohm), छोटा रूप Ω\nप्रतीक (symbol) वह अक्षर है जो समीकरण में राशि को दिखाता है।\nये अक्षर भौतिकी और इंजीनियरिंग में पूरी दुनिया में माने जाते हैं।\nइकाई का छोटा रूप (unit abbreviation) इकाई लिखने का शॉर्टकट है।\nघोड़े की नाल जैसा चिह्न Ω ग्रीक भाषा का बड़ा अक्षर है।"
+      },
+      "example": {
+        "english": "Quantity → Symbol → Unit → Abbreviation\nCurrent → I → Ampere (Amp) → A\nVoltage → E or V → Volt → V\nResistance → R → Ohm → Ω",
+        "original": "राशि → प्रतीक → इकाई → संक्षिप्त रूप\nधारा → I → एम्पियर (एम्प) → A\nवोल्टेज → E या V → वोल्ट → V\nप्रतिरोध → R → ओम → Ω",
+        "simple": "राशि → प्रतीक → इकाई → छोटा रूप\nधारा (current) → I → एम्पियर → A\nवोल्टेज (voltage) → E या V → वोल्ट → V\nप्रतिरोध (resistance) → R → ओम → Ω"
+      }
+    },
+    {
+      "id": "s4",
+      "heading": {
+        "english": "Names and symbols",
+        "original": "इकाइयों के नाम और प्रतीकों के अर्थ",
+        "simple": "नाम और प्रतीक"
+      },
+      "text": {
+        "english": "Each unit of measurement is named after a famous experimenter in electricity: The amp after the Frenchman Andre M. Ampere, the volt after the Italian Alessandro Volta, and the ohm after the German Georg Simon Ohm.\nThe mathematical symbol for each quantity is meaningful as well. The ”R” for resistance and the ”V” for voltage are both self-explanatory, whereas ”I” for current seems a bit weird. The ”I” is thought to have been meant to represent ”Intensity” (of electron flow), and the other symbol for voltage, ”E,” stands for ”Electromotive force.” From what research I’ve been able to do, there seems to be some dispute over the meaning of ”I.” The symbols ”E” and ”V” are interchangeable for the most part, although some texts reserve ”E” to represent voltage across a source (such as a battery or generator) and ”V” to represent voltage across anything else.\nAll of these symbols are expressed using capital letters, except in cases where a quantity (especially voltage or current) is described in terms of a brief period of time (called an ”instantaneous” value). For example, the voltage of a battery, which is stable over a long period of time, will be symbolized with a capital letter ”E,” while the voltage peak of a lightning strike at the very instant it hits a power line would most likely be symbolized with a lower-case letter ”e” (or lower-case ”v”) to designate that value as being at a single moment in time. This same lower-case convention holds true for current as well, the lower-case letter ”i” representing current at some instant in time. Most direct-current (DC) measurements, however, being stable over time, will be symbolized with capital letters.",
+        "original": "मापन की प्रत्येक इकाई का नाम विद्युत के किसी प्रसिद्ध प्रयोगकर्ता के नाम पर रखा गया है: एम्प (amp) का नाम फ्रांसीसी आंद्रे एम. एम्पियर के नाम पर, वोल्ट (volt) का नाम इतालवी एलेसांद्रो वोल्टा के नाम पर, और ओम (ohm) का नाम जर्मन जॉर्ज साइमन ओम के नाम पर।\nप्रत्येक राशि का गणितीय प्रतीक भी अर्थपूर्ण है। प्रतिरोध के लिए “R” और वोल्टेज के लिए “V” दोनों स्वयं स्पष्ट हैं, जबकि धारा के लिए “I” कुछ अटपटा लगता है। माना जाता है कि “I” का आशय (इलेक्ट्रॉन प्रवाह की) “तीव्रता” (Intensity) से था, और वोल्टेज का दूसरा प्रतीक “E” “विद्युत वाहक बल” (Electromotive force) के लिए है। जितना शोध मैं कर पाया हूँ, उसके अनुसार “I” के अर्थ को लेकर कुछ मतभेद प्रतीत होता है। “E” और “V” प्रतीक अधिकांशतः एक-दूसरे के स्थान पर प्रयुक्त हो सकते हैं, यद्यपि कुछ पुस्तकें “E” को किसी स्रोत (जैसे बैटरी या जनित्र) के आर-पार वोल्टेज के लिए और “V” को अन्य किसी भी चीज़ के आर-पार वोल्टेज के लिए आरक्षित रखती हैं।\nये सभी प्रतीक बड़े अक्षरों (capital letters) में लिखे जाते हैं, सिवाय उन स्थितियों के जब किसी राशि (विशेषकर वोल्टेज या धारा) को समय की बहुत छोटी अवधि के संदर्भ में व्यक्त किया जाता है (जिसे “तात्क्षणिक” (instantaneous) मान कहते हैं)। उदाहरण के लिए, बैटरी का वोल्टेज, जो लंबे समय तक स्थिर रहता है, बड़े अक्षर “E” से दर्शाया जाएगा, जबकि आकाशीय बिजली के किसी विद्युत लाइन से टकराने के ठीक उसी क्षण का शिखर वोल्टेज संभवतः छोटे अक्षर “e” (या छोटे “v”) से दर्शाया जाएगा, ताकि स्पष्ट हो कि वह मान समय के एक ही क्षण का है। यही छोटे अक्षर वाली परिपाटी धारा पर भी लागू होती है; छोटा अक्षर “i” किसी क्षण विशेष की धारा को दर्शाता है। तथापि, अधिकांश दिष्ट धारा (DC) माप समय के साथ स्थिर रहने के कारण बड़े अक्षरों से दर्शाए जाते हैं।",
+        "simple": "हर इकाई का नाम एक प्रसिद्ध वैज्ञानिक के नाम पर है:\nएम्प (amp) — फ्रांस के आंद्रे एम. एम्पियर के नाम पर।\nवोल्ट (volt) — इटली के एलेसांद्रो वोल्टा के नाम पर।\nओम (ohm) — जर्मनी के जॉर्ज साइमन ओम के नाम पर।\nप्रतिरोध (resistance) के लिए R और वोल्टेज (voltage) के लिए V आसानी से समझ आते हैं।\nधारा (current) के लिए I थोड़ा अजीब लगता है।\nमाना जाता है कि I का मतलब “Intensity” है, यानी इलेक्ट्रॉन बहाव की तीव्रता।\nपर I के मतलब पर कुछ मतभेद है।\nवोल्टेज का दूसरा प्रतीक E है। इसका मतलब “Electromotive force” यानी विद्युत वाहक बल।\nज़्यादातर E और V एक-दूसरे की जगह लिख सकते हैं।\nकुछ किताबें स्रोत (source), जैसे बैटरी या जनरेटर, के वोल्टेज को E लिखती हैं।\nबाकी सब चीज़ों के वोल्टेज को वे V लिखती हैं।\nये सब प्रतीक बड़े अक्षर (capital letters) में लिखे जाते हैं।\nपर किसी एक पल के मान के लिए छोटा अक्षर (lower-case) लिखते हैं।\nएक पल के मान को तात्क्षणिक मान (instantaneous value) कहते हैं।\nबैटरी का वोल्टेज लंबे समय तक एक जैसा रहता है। इसलिए उसे बड़ा E लिखते हैं।\nआकाशीय बिजली (lightning) तार पर गिरे, उस पल का सबसे ऊँचा वोल्टेज छोटा e (या छोटा v) लिखते हैं।\nधारा के लिए भी यही नियम है। छोटा i मतलब किसी एक पल की धारा।\nज़्यादातर DC (direct current, दिष्ट धारा) माप समय के साथ स्थिर रहते हैं।\nइसलिए उन्हें बड़े अक्षरों में लिखते हैं।"
+      },
+      "example": {
+        "english": "Battery voltage (stable over a long time): E\nPeak voltage of a lightning strike at one instant: e (or v)\nCurrent at one instant: i\nMost DC measurements (stable over time): capital letters",
+        "original": "बैटरी का वोल्टेज (लंबे समय तक स्थिर): E\nआकाशीय बिजली के टकराने के क्षण का शिखर वोल्टेज: e (या v)\nकिसी क्षण विशेष की धारा: i\nअधिकांश DC माप (समय के साथ स्थिर): बड़े अक्षर",
+        "simple": "बैटरी का वोल्टेज (हमेशा एक जैसा): बड़ा E\nबिजली गिरने के पल का सबसे ऊँचा वोल्टेज: छोटा e (या छोटा v)\nएक पल की धारा (current): छोटा i\nज़्यादातर DC माप: बड़े अक्षर"
+      }
+    },
+    {
+      "id": "s5",
+      "heading": {
+        "english": "Coulomb and electric charge",
+        "original": "कूलॉम और विद्युत आवेश",
+        "simple": "आवेश (charge) और कूलॉम (coulomb)"
+      },
+      "text": {
+        "english": "One foundational unit of electrical measurement, often taught in the beginnings of electronics courses but used infrequently afterwards, is the unit of the coulomb, which is a measure of electric charge proportional to the number of electrons in an imbalanced state. One coulomb of charge is equal to 6,250,000,000,000,000,000 electrons. The symbol for electric charge quantity is the capital letter ”Q,” with the unit of coulombs abbreviated by the capital letter ”C.” It so happens that the unit for electron flow, the amp, is equal to 1 coulomb of electrons passing by a given point in a circuit in 1 second of time. Cast in these terms, current is the rate of electric charge motion through a conductor.",
+        "original": "विद्युत मापन की एक आधारभूत इकाई, जो प्रायः इलेक्ट्रॉनिकी पाठ्यक्रमों के आरंभ में पढ़ाई जाती है किंतु बाद में कम ही प्रयुक्त होती है, कूलॉम (coulomb) है। यह विद्युत आवेश (electric charge) का माप है, जो असंतुलित अवस्था में स्थित इलेक्ट्रॉनों की संख्या के समानुपाती होता है। एक कूलॉम आवेश 6,250,000,000,000,000,000 इलेक्ट्रॉनों के बराबर होता है। विद्युत आवेश की मात्रा का प्रतीक बड़ा अक्षर “Q” है, और कूलॉम इकाई का संक्षिप्त रूप बड़ा अक्षर “C” है। संयोग से इलेक्ट्रॉन प्रवाह की इकाई एम्प, परिपथ के किसी दिए गए बिंदु से 1 सेकंड में गुजरने वाले 1 कूलॉम इलेक्ट्रॉनों के बराबर होती है। इन शब्दों में कहें तो धारा (current) किसी चालक में विद्युत आवेश की गति की दर (rate of electric charge motion) है।",
+        "simple": "विद्युत आवेश (electric charge) को नापने की इकाई कूलॉम (coulomb) है।\nयह इलेक्ट्रॉनिक्स कोर्स की शुरुआत में पढ़ाई जाती है। बाद में कम काम आती है।\nआवेश असंतुलित (imbalanced) इलेक्ट्रॉनों की गिनती के अनुपात में होता है।\n1 कूलॉम आवेश = 6,250,000,000,000,000,000 इलेक्ट्रॉन।\nआवेश का प्रतीक Q है। कूलॉम का छोटा रूप C है।\n1 एम्पियर (ampere) का मतलब: परिपथ के एक बिंदु से 1 सेकंड में 1 कूलॉम इलेक्ट्रॉन गुज़रें।\nयानी धारा (current) = चालक में आवेश के बहने की दर (rate)।"
+      },
+      "example": {
+        "english": "1 C = 6,250,000,000,000,000,000 electrons\nSymbol of charge: Q; unit: coulomb (C)\n{{f:f1}}",
+        "original": "1 C = 6,250,000,000,000,000,000 इलेक्ट्रॉन\nआवेश का प्रतीक: Q; इकाई: कूलॉम (C)\n{{f:f1}}",
+        "simple": "1 C = 6,250,000,000,000,000,000 इलेक्ट्रॉन\nआवेश का प्रतीक Q, इकाई कूलॉम (C)\n{{f:f1}}"
+      }
+    },
+    {
+      "id": "s6",
+      "heading": {
+        "english": "Joule and volt",
+        "original": "जूल और वोल्ट",
+        "simple": "ऊर्जा (energy), जूल और वोल्ट"
+      },
+      "text": {
+        "english": "As stated before, voltage is the measure of potential energy per unit charge available to motivate electrons from one point to another. Before we can precisely define what a ”volt” is, we must understand how to measure this quantity we call ”potential energy.” The general metric unit for energy of any kind is the joule, equal to the amount of work performed by a force of 1 newton exerted through a motion of 1 meter (in the same direction). In British units, this is slightly less than {{f:f2}} pound of force exerted over a distance of 1 foot. Put in common terms, it takes about 1 joule of energy to lift a {{f:f2}} pound weight 1 foot off the ground, or to drag something a distance of 1 foot using a parallel pulling force of {{f:f2}} pound. Defined in these scientific terms, 1 volt is equal to 1 joule of electric potential energy per (divided by) 1 coulomb of charge. Thus, a 9 volt battery releases 9 joules of energy for every coulomb of electrons moved through a circuit.",
+        "original": "जैसा पहले कहा गया, वोल्टेज इलेक्ट्रॉनों को एक बिंदु से दूसरे बिंदु तक प्रेरित करने के लिए उपलब्ध प्रति इकाई आवेश स्थितिज ऊर्जा (potential energy per unit charge) का माप है। “वोल्ट” की सटीक परिभाषा देने से पहले हमें यह समझना होगा कि जिस राशि को हम “स्थितिज ऊर्जा” कहते हैं, उसे कैसे मापा जाए। किसी भी प्रकार की ऊर्जा की सामान्य मीट्रिक इकाई जूल (joule) है, जो 1 न्यूटन बल द्वारा (उसी दिशा में) 1 मीटर की गति कराने में किए गए कार्य के बराबर है। ब्रिटिश इकाइयों में यह 1 फुट की दूरी तक लगाए गए {{f:f2}} पाउंड से थोड़े कम बल के बराबर है। सामान्य भाषा में, {{f:f2}} पाउंड के भार को धरती से 1 फुट ऊपर उठाने में, या {{f:f2}} पाउंड के समांतर खिंचाव बल से किसी वस्तु को 1 फुट घसीटने में लगभग 1 जूल ऊर्जा लगती है। इन वैज्ञानिक शब्दों में परिभाषित करें तो 1 वोल्ट, 1 कूलॉम आवेश प्रति (अर्थात् उससे भाग देने पर) 1 जूल विद्युत स्थितिज ऊर्जा के बराबर है। इस प्रकार 9 वोल्ट की बैटरी परिपथ में से गुजारे गए प्रत्येक कूलॉम इलेक्ट्रॉनों के लिए 9 जूल ऊर्जा मुक्त करती है।",
+        "simple": "वोल्टेज (voltage) = एक इकाई आवेश पर मिलने वाली स्थितिज ऊर्जा (potential energy)।\nयही ऊर्जा इलेक्ट्रॉनों को एक बिंदु से दूसरे तक धकेलती है।\nवोल्ट (volt) समझने से पहले ऊर्जा नापना समझें।\nहर तरह की ऊर्जा की मीट्रिक इकाई जूल (joule) है।\n1 जूल = 1 न्यूटन (newton) बल से उसी दिशा में 1 मीटर तक किया गया काम।\nब्रिटिश इकाइयों में: 1 फुट दूरी तक {{f:f2}} पाउंड से थोड़ा कम बल।\nरोज़ की भाषा में: {{f:f2}} पाउंड वज़न को 1 फुट ऊपर उठाने में लगभग 1 जूल लगता है।\nया {{f:f2}} पाउंड के सीधे खिंचाव से कोई चीज़ 1 फुट घसीटने में भी लगभग 1 जूल।\nअब वोल्ट: 1 वोल्ट मतलब 1 कूलॉम (coulomb) आवेश पर 1 जूल ऊर्जा।\nयानी 1 जूल को 1 कूलॉम से भाग दें।\nइसलिए 9 वोल्ट की बैटरी हर 1 कूलॉम इलेक्ट्रॉन पर 9 जूल ऊर्जा देती है।"
+      },
+      "example": {
+        "english": "Definition of the volt: {{f:f3}}\n9 V battery → 9 J of energy for every 1 C of electrons moved through the circuit",
+        "original": "वोल्ट की परिभाषा: {{f:f3}}\n9 V की बैटरी → परिपथ में गुजरे प्रत्येक 1 C इलेक्ट्रॉनों के लिए 9 J ऊर्जा",
+        "simple": "वोल्ट की परिभाषा: {{f:f3}}\n9 V बैटरी → हर 1 C इलेक्ट्रॉन पर 9 J ऊर्जा"
+      }
+    },
+    {
+      "id": "s7",
+      "heading": {
+        "english": "Ohm’s Law",
+        "original": "ओम का नियम",
+        "simple": "ओम का नियम (Ohm's Law)"
+      },
+      "text": {
+        "english": "These units and symbols for electrical quantities will become very important to know as we begin to explore the relationships between them in circuits. The first, and perhaps most important, relationship between current, voltage, and resistance is called Ohm’s Law, discovered by Georg Simon Ohm and published in his 1827 paper, The Galvanic Circuit Investigated Mathematically. Ohm’s principal discovery was that the amount of electric current through a metal conductor in a circuit is directly proportional to the voltage impressed across it, for any given temperature. Ohm expressed his discovery in the form of a simple equation, describing how voltage, current, and resistance interrelate:\n{{f:f4}}\nIn this algebraic expression, voltage (E) is equal to current (I) multiplied by resistance (R). Using algebra techniques, we can manipulate this equation into two variations, solving for I and for R, respectively:\n{{f:f5}}\n{{f:f6}}\nLet’s see how these equations might work to help us analyze simple circuits:",
+        "original": "जब हम परिपथों में विद्युत राशियों के पारस्परिक संबंधों का अध्ययन आरंभ करेंगे, तब इनकी इकाइयों और प्रतीकों को जानना बहुत महत्त्वपूर्ण हो जाएगा। धारा, वोल्टेज और प्रतिरोध के बीच पहला, और संभवतः सबसे महत्त्वपूर्ण, संबंध ओम का नियम (Ohm’s Law) कहलाता है, जिसकी खोज जॉर्ज साइमन ओम ने की और जिसे उन्होंने 1827 में अपने शोधपत्र “The Galvanic Circuit Investigated Mathematically” में प्रकाशित किया। ओम की मुख्य खोज यह थी कि किसी दिए गए ताप पर, परिपथ में किसी धातु चालक से होकर बहने वाली विद्युत धारा की मात्रा उसके आर-पार लगाए गए वोल्टेज के अनुक्रमानुपाती (directly proportional) होती है। ओम ने अपनी खोज को एक सरल समीकरण के रूप में व्यक्त किया, जो बताता है कि वोल्टेज, धारा और प्रतिरोध परस्पर कैसे संबंधित हैं:\n{{f:f4}}\nइस बीजगणितीय व्यंजक में वोल्टेज (E), धारा (I) और प्रतिरोध (R) के गुणनफल के बराबर है। बीजगणित की विधियों से हम इस समीकरण को दो रूपों में बदल सकते हैं, जिनसे क्रमशः I और R ज्ञात किए जाते हैं:\n{{f:f5}}\n{{f:f6}}\nआइए देखें कि ये समीकरण सरल परिपथों के विश्लेषण में किस प्रकार सहायता करते हैं:",
+        "simple": "इकाइयाँ और प्रतीक अब बहुत काम आएँगे।\nधारा (current), वोल्टेज (voltage) और प्रतिरोध (resistance) का सबसे ज़रूरी रिश्ता ओम का नियम (Ohm's Law) है।\nइसे जॉर्ज साइमन ओम ने खोजा।\nउन्होंने इसे 1827 में अपने पेपर “The Galvanic Circuit Investigated Mathematically” में छापा।\nओम की मुख्य खोज:\nतापमान (temperature) एक जैसा रहे, तो धातु के चालक में धारा उस पर लगे वोल्टेज के सीधे अनुपात (directly proportional) में होती है।\nयानी वोल्टेज जितने गुना, धारा भी उतने गुना।\nओम ने इसे एक आसान समीकरण में लिखा:\n{{f:f4}}\nमतलब: वोल्टेज (E) बराबर धारा (I) गुणा प्रतिरोध (R)।\nबीजगणित (algebra) से इसके दो और रूप बनते हैं।\nधारा निकालने के लिए:\n{{f:f5}}\nप्रतिरोध निकालने के लिए:\n{{f:f6}}"
+      },
+      "example": {
+        "english": "Ohm’s Law in three forms:\nTo find voltage: {{f:f4}}\nTo find current: {{f:f5}}\nTo find resistance: {{f:f6}}",
+        "original": "ओम का नियम — तीन रूप:\nवोल्टेज ज्ञात करना: {{f:f4}}\nधारा ज्ञात करना: {{f:f5}}\nप्रतिरोध ज्ञात करना: {{f:f6}}",
+        "simple": "ओम का नियम — तीन रूप:\nवोल्टेज निकालना: {{f:f4}}\nधारा निकालना: {{f:f5}}\nप्रतिरोध निकालना: {{f:f6}}"
+      }
+    },
+    {
+      "id": "s8",
+      "heading": {
+        "english": "Worked examples",
+        "original": "हल किए गए उदाहरण",
+        "simple": "हल किए गए सवाल"
+      },
+      "text": {
+        "english": "(Circuit: a battery on the left with + and - terminals; an electric lamp (glowing) on the right; electron flow around the loop.)\nIn the above circuit, there is only one source of voltage (the battery, on the left) and only one source of resistance to current (the lamp, on the right). This makes it very easy to apply Ohm’s Law. If we know the values of any two of the three quantities (voltage, current, and resistance) in this circuit, we can use Ohm’s Law to determine the third.\nIn this first example, we will calculate the amount of current (I) in a circuit, given values of voltage (E) and resistance (R):\n(Battery E = 12 V; Lamp R = 3 Ω; I = ???)\nWhat is the amount of current (I) in this circuit?\n{{f:f7}}\nIn this second example, we will calculate the amount of resistance (R) in a circuit, given values of voltage (E) and current (I):\n(Battery E = 36 V; I = 4 A; Lamp R = ???)\nWhat is the amount of resistance (R) offered by the lamp?\n{{f:f8}}\nIn the last example, we will calculate the amount of voltage supplied by a battery, given values of current (I) and resistance (R):\n(Battery E = ???; I = 2 A; Lamp R = 7 Ω)\nWhat is the amount of voltage provided by the battery?\n{{f:f9}}",
+        "original": "(परिपथ: बाईं ओर + और - सिरों वाली बैटरी; दाईं ओर विद्युत लैंप (जलता हुआ); पूरे लूप में इलेक्ट्रॉन प्रवाह।)\nउपर्युक्त परिपथ में वोल्टेज (voltage) का केवल एक स्रोत (बाईं ओर बैटरी) और धारा के प्रतिरोध (resistance) का केवल एक स्रोत (दाईं ओर लैंप) है। इससे ओम का नियम लागू करना बहुत सरल हो जाता है। यदि हमें इस परिपथ में तीन राशियों (वोल्टेज, धारा और प्रतिरोध) में से किन्हीं दो के मान ज्ञात हों, तो हम ओम के नियम से तीसरी राशि ज्ञात कर सकते हैं।\nइस पहले उदाहरण में हम वोल्टेज (E) और प्रतिरोध (R) के मान दिए होने पर परिपथ में धारा (I) की मात्रा की गणना करेंगे:\n(बैटरी E = 12 V; लैंप R = 3 Ω; I = ???)\nइस परिपथ में धारा (I) की मात्रा कितनी है?\n{{f:f7}}\nइस दूसरे उदाहरण में हम वोल्टेज (E) और धारा (I) के मान दिए होने पर परिपथ में प्रतिरोध (R) की मात्रा की गणना करेंगे:\n(बैटरी E = 36 V; I = 4 A; लैंप R = ???)\nलैंप द्वारा दिया गया प्रतिरोध (R) कितना है?\n{{f:f8}}\nअंतिम उदाहरण में हम धारा (I) और प्रतिरोध (R) के मान दिए होने पर बैटरी द्वारा दिए गए वोल्टेज की गणना करेंगे:\n(बैटरी E = ???; I = 2 A; लैंप R = 7 Ω)\nबैटरी द्वारा कितना वोल्टेज दिया जा रहा है?\n{{f:f9}}",
+        "simple": "चित्र: बाईं ओर बैटरी (battery) है, दाईं ओर जलता हुआ लैंप (lamp)।\nइलेक्ट्रॉन पूरे घेरे में घूमते हैं।\nइस परिपथ (circuit) में वोल्टेज (voltage) का एक ही स्रोत है — बैटरी।\nप्रतिरोध (resistance) का भी एक ही स्रोत है — लैंप।\nइसलिए ओम का नियम (Ohm's Law) लगाना बहुत आसान है।\nतीन राशियों में से कोई दो पता हों, तो तीसरी निकाल सकते हैं।\nसवाल 1: बैटरी E = 12 V, लैंप R = 3 Ω। धारा (current) I कितनी है?\nहल: {{f:f7}}\nसवाल 2: बैटरी E = 36 V, धारा I = 4 A। लैंप का प्रतिरोध R कितना है?\nहल: {{f:f8}}\nसवाल 3: धारा I = 2 A, लैंप R = 7 Ω। बैटरी का वोल्टेज E कितना है?\nहल: {{f:f9}}"
+      },
+      "example": {
+        "english": "Example 1: Given E = 12 V, R = 3 Ω. Find I.\nStep 1: Use {{f:f5}}\nStep 2: {{f:f7}}\nExample 2: Given E = 36 V, I = 4 A. Find R.\nStep 1: Use {{f:f6}}\nStep 2: {{f:f8}}\nExample 3: Given I = 2 A, R = 7 Ω. Find E.\nStep 1: Use {{f:f4}}\nStep 2: {{f:f9}}",
+        "original": "उदाहरण 1: दिया है E = 12 V, R = 3 Ω। I ज्ञात कीजिए।\nचरण 1: सूत्र {{f:f5}}\nचरण 2: {{f:f7}}\nउदाहरण 2: दिया है E = 36 V, I = 4 A। R ज्ञात कीजिए।\nचरण 1: सूत्र {{f:f6}}\nचरण 2: {{f:f8}}\nउदाहरण 3: दिया है I = 2 A, R = 7 Ω। E ज्ञात कीजिए।\nचरण 1: सूत्र {{f:f4}}\nचरण 2: {{f:f9}}",
+        "simple": "सवाल 1: E = 12 V, R = 3 Ω। I निकालो।\nकदम 1: सूत्र {{f:f5}}\nकदम 2: {{f:f7}}\nसवाल 2: E = 36 V, I = 4 A। R निकालो।\nकदम 1: सूत्र {{f:f6}}\nकदम 2: {{f:f8}}\nसवाल 3: I = 2 A, R = 7 Ω। E निकालो।\nकदम 1: सूत्र {{f:f4}}\nकदम 2: {{f:f9}}"
+      },
+      "image": "img/sec-s8.jpg",
+      "imageAlt": {
+        "english": "The picture shows a battery on the left connected in a loop to a glowing lamp on the right. The lamp is labelled resistance 3 ohm, and the current arrows around the loop are marked as unknown, to be found.",
+        "original": "चित्र में बाईं ओर एक बैटरी है जो दाईं ओर के जलते लैंप से एक लूप में जुड़ी है। लैंप पर प्रतिरोध 3 ओम लिखा है, और लूप में धारा के तीरों पर धारा अज्ञात लिखी है, जिसे ज्ञात करना है।",
+        "simple": "चित्र में बैटरी और जलता बल्ब एक घेरे में जुड़े हैं। बल्ब का प्रतिरोध 3 ओम है। घेरे में बहने वाली धारा पता नहीं है, उसे निकालना है।"
+      }
+    },
+    {
+      "id": "s9",
+      "heading": {
+        "english": "The Ohm’s Law triangle",
+        "original": "ओम के नियम का त्रिभुज",
+        "simple": "याद रखने की ट्रिक: त्रिभुज"
+      },
+      "text": {
+        "english": "Ohm’s Law is a very simple and useful tool for analyzing electric circuits. It is used so often in the study of electricity and electronics that it needs to be committed to memory by the serious student. For those who are not yet comfortable with algebra, there’s a trick to remembering how to solve for any one quantity, given the other two. First, arrange the letters E, I, and R in a triangle like this:\n(Triangle: E at the top; I and R side by side at the bottom.)\nIf you know E and I, and wish to determine R, just eliminate R from the picture and see what’s left:\n{{f:f6}}\nIf you know E and R, and wish to determine I, eliminate I and see what’s left:\n{{f:f5}}\nLastly, if you know I and R, and wish to determine E, eliminate E and see what’s left:\n{{f:f4}}\nEventually, you’ll have to be familiar with algebra to seriously study electricity and electronics, but this tip can make your first calculations a little easier to remember. If you are comfortable with algebra, all you need to do is commit {{f:f4}} to memory and derive the other two formulae from that when you need them!",
+        "original": "ओम का नियम विद्युत परिपथों के विश्लेषण के लिए एक बहुत सरल और उपयोगी साधन है। विद्युत और इलेक्ट्रॉनिकी के अध्ययन में इसका प्रयोग इतनी बार होता है कि गंभीर विद्यार्थी को इसे कंठस्थ कर लेना चाहिए। जो लोग अभी बीजगणित (algebra) में सहज नहीं हैं, उनके लिए अन्य दो राशियाँ ज्ञात होने पर किसी एक राशि को हल करने का तरीका याद रखने की एक युक्ति है। पहले E, I और R अक्षरों को इस प्रकार एक त्रिभुज में व्यवस्थित कीजिए:\n(त्रिभुज: ऊपर E; नीचे I और R साथ-साथ।)\nयदि आपको E और I ज्ञात हैं और आप R ज्ञात करना चाहते हैं, तो चित्र में से R को हटा दीजिए और देखिए कि क्या शेष रहता है:\n{{f:f6}}\nयदि आपको E और R ज्ञात हैं और आप I ज्ञात करना चाहते हैं, तो I को हटाइए और देखिए कि क्या शेष रहता है:\n{{f:f5}}\nअंत में, यदि आपको I और R ज्ञात हैं और आप E ज्ञात करना चाहते हैं, तो E को हटाइए और देखिए कि क्या शेष रहता है:\n{{f:f4}}\nअंततः विद्युत और इलेक्ट्रॉनिकी का गंभीर अध्ययन करने के लिए आपको बीजगणित से परिचित होना ही पड़ेगा, परंतु यह युक्ति आपकी आरंभिक गणनाओं को याद रखना थोड़ा आसान बना सकती है। यदि आप बीजगणित में सहज हैं, तो आपको केवल {{f:f4}} को कंठस्थ करना है और आवश्यकता पड़ने पर उसी से अन्य दो सूत्र व्युत्पन्न कर लेने हैं!",
+        "simple": "ओम का नियम (Ohm's Law) परिपथ (circuit) समझने का बहुत आसान और काम का औज़ार है।\nबिजली और इलेक्ट्रॉनिक्स में यह बार-बार लगता है।\nइसलिए इसे ज़ुबानी याद कर लो।\nबीजगणित (algebra) कठिन लगे, तो एक ट्रिक है।\nE, I और R को एक त्रिभुज (triangle) में लिखो:\nऊपर E, नीचे I और R साथ-साथ।\nE और I पता हैं, R चाहिए? R को ढक दो। बचा: E के नीचे I।\n{{f:f6}}\nE और R पता हैं, I चाहिए? I को ढक दो। बचा: E के नीचे R।\n{{f:f5}}\nI और R पता हैं, E चाहिए? E को ढक दो। बचा: I और R साथ-साथ, यानी गुणा।\n{{f:f4}}\nआगे चलकर बीजगणित सीखना ज़रूरी होगा।\nपर शुरू के हिसाब में यह ट्रिक मदद करती है।\nबीजगणित आता है, तो बस {{f:f4}} याद रखो।\nबाकी दो सूत्र ज़रूरत पर उसी से बना लो।"
+      },
+      "example": {
+        "english": "Triangle: E on top, I and R at the bottom.\nCover R → E over I → {{f:f6}}\nCover I → E over R → {{f:f5}}\nCover E → I beside R (multiply) → {{f:f4}}",
+        "original": "त्रिभुज: ऊपर E, नीचे I और R।\nR हटाएँ → E के नीचे I → {{f:f6}}\nI हटाएँ → E के नीचे R → {{f:f5}}\nE हटाएँ → I और R साथ-साथ (गुणा) → {{f:f4}}",
+        "simple": "त्रिभुज: ऊपर E, नीचे I और R।\nR ढको → E के नीचे I → {{f:f6}}\nI ढको → E के नीचे R → {{f:f5}}\nE ढको → I और R साथ-साथ, गुणा करो → {{f:f4}}"
+      }
+    },
+    {
+      "id": "s10",
+      "heading": {
+        "english": "Review",
+        "original": "पुनरावलोकन",
+        "simple": "दोहराओ (Review)"
+      },
+      "text": {
+        "english": "REVIEW:\n• Voltage measured in volts, symbolized by the letters ”E” or ”V”.\n• Current measured in amps, symbolized by the letter ”I”.\n• Resistance measured in ohms, symbolized by the letter ”R”.\n• Ohm’s Law: {{f:f4}} ; {{f:f5}} ; {{f:f6}}",
+        "original": "पुनरावलोकन:\n• वोल्टेज वोल्ट में मापा जाता है, इसके प्रतीक “E” या “V” अक्षर हैं।\n• धारा एम्प में मापी जाती है, इसका प्रतीक “I” अक्षर है।\n• प्रतिरोध ओम में मापा जाता है, इसका प्रतीक “R” अक्षर है।\n• ओम का नियम: {{f:f4}} ; {{f:f5}} ; {{f:f6}}",
+        "simple": "याद रखो:\n• वोल्टेज (voltage) वोल्ट (volt) में नापते हैं। प्रतीक E या V।\n• धारा (current) एम्प (amp) में नापते हैं। प्रतीक I।\n• प्रतिरोध (resistance) ओम (ohm) में नापते हैं। प्रतीक R।\n• ओम का नियम (Ohm's Law): {{f:f4}} ; {{f:f5}} ; {{f:f6}}"
+      }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "विद्युत परिपथ (Electric circuit)",
+      "meaning": "चालक का ऐसा रास्ता जिसमें मुक्त इलेक्ट्रॉन लगातार चल सकें।",
+      "tr": {
+        "english": {
+          "term": "Electric circuit",
+          "meaning": "A conductive path through which free electrons can move continuously."
+        }
+      }
+    },
+    {
+      "term": "मुक्त इलेक्ट्रॉन (Free electrons)",
+      "meaning": "वे इलेक्ट्रॉन जो चालक में से होकर चल सकते हैं।",
+      "tr": {
+        "english": {
+          "term": "Free electrons",
+          "meaning": "Electrons that can move through a conductor."
+        }
+      }
+    },
+    {
+      "term": "चालक (Conductor)",
+      "meaning": "वह तार या पदार्थ जिसमें से इलेक्ट्रॉन बह सकते हैं।",
+      "tr": {
+        "english": {
+          "term": "Conductor",
+          "meaning": "A wire or material through which electrons can flow."
+        }
+      }
+    },
+    {
+      "term": "धारा (Current)",
+      "meaning": "चालक में मुक्त इलेक्ट्रॉनों का लगातार बहना; इकाई एम्पियर (A), प्रतीक I।",
+      "tr": {
+        "english": {
+          "term": "Current",
+          "meaning": "The continuous flow of free electrons through a conductor; unit ampere (A), symbol I."
+        }
+      }
+    },
+    {
+      "term": "वोल्टेज (Voltage)",
+      "meaning": "दो बिंदुओं के बीच इलेक्ट्रॉनों को धकेलने वाला बल; इकाई वोल्ट (V), प्रतीक E या V।",
+      "tr": {
+        "english": {
+          "term": "Voltage",
+          "meaning": "The force between two points that pushes electrons; unit volt (V), symbol E or V."
+        }
+      }
+    },
+    {
+      "term": "प्रतिरोध (Resistance)",
+      "meaning": "इलेक्ट्रॉनों के बहाव में आने वाली रुकावट; इकाई ओम (Ω), प्रतीक R।",
+      "tr": {
+        "english": {
+          "term": "Resistance",
+          "meaning": "The opposition to the flow of electrons; unit ohm (Ω), symbol R."
+        }
+      }
+    },
+    {
+      "term": "स्थितिज ऊर्जा (Potential energy)",
+      "meaning": "वह जमा ऊर्जा जो इलेक्ट्रॉनों को एक बिंदु से दूसरे बिंदु तक ले जा सकती है।",
+      "tr": {
+        "english": {
+          "term": "Potential energy",
+          "meaning": "Stored energy that can move electrons from one point to another."
+        }
+      }
+    },
+    {
+      "term": "विद्युत आवेश (Electric charge)",
+      "meaning": "बिजली की मात्रा; प्रतीक Q, इकाई कूलॉम (C)।",
+      "tr": {
+        "english": {
+          "term": "Electric charge",
+          "meaning": "The quantity of electricity; symbol Q, unit coulomb (C)."
+        }
+      }
+    },
+    {
+      "term": "कूलॉम (Coulomb)",
+      "meaning": "आवेश की इकाई; 1 कूलॉम = 6,250,000,000,000,000,000 इलेक्ट्रॉन।",
+      "tr": {
+        "english": {
+          "term": "Coulomb",
+          "meaning": "Unit of charge; 1 coulomb = 6,250,000,000,000,000,000 electrons."
+        }
+      }
+    },
+    {
+      "term": "जूल (Joule)",
+      "meaning": "ऊर्जा की इकाई; 1 न्यूटन बल से 1 मीटर तक किया गया काम।",
+      "tr": {
+        "english": {
+          "term": "Joule",
+          "meaning": "Unit of energy; the work done by a force of 1 newton through a distance of 1 metre."
+        }
+      }
+    },
+    {
+      "term": "विद्युत वाहक बल (Electromotive force)",
+      "meaning": "वोल्टेज का दूसरा नाम; इसी से प्रतीक E आया है।",
+      "tr": {
+        "english": {
+          "term": "Electromotive force",
+          "meaning": "Another name for voltage; the symbol E comes from it."
+        }
+      }
+    },
+    {
+      "term": "तात्क्षणिक मान (Instantaneous value)",
+      "meaning": "किसी एक पल का मान; इसे छोटे अक्षर (e, v, i) से लिखते हैं।",
+      "tr": {
+        "english": {
+          "term": "Instantaneous value",
+          "meaning": "The value at a single moment; written with lower-case letters (e, v, i)."
+        }
+      }
+    },
+    {
+      "term": "दिष्ट धारा (Direct current, DC)",
+      "meaning": "ऐसी धारा जिसके माप समय के साथ स्थिर रहते हैं; बड़े अक्षरों से लिखते हैं।",
+      "tr": {
+        "english": {
+          "term": "Direct current (DC)",
+          "meaning": "Current whose measurements stay steady over time; written with capital letters."
+        }
+      }
+    },
+    {
+      "term": "अनुक्रमानुपाती (Directly proportional)",
+      "meaning": "एक राशि जितने गुना बढ़े, दूसरी भी उतने गुना बढ़े।",
+      "tr": {
+        "english": {
+          "term": "Directly proportional",
+          "meaning": "When one quantity increases by some number of times, the other also increases by the same number of times."
+        }
+      }
+    },
+    {
+      "term": "ओम का नियम (Ohm's Law)",
+      "meaning": "वोल्टेज बराबर धारा गुणा प्रतिरोध; 1827 में जॉर्ज साइमन ओम ने छापा।",
+      "tr": {
+        "english": {
+          "term": "Ohm's Law",
+          "meaning": "Voltage equals current multiplied by resistance; published by Georg Simon Ohm in 1827."
+        }
+      }
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q1",
+      "question": "परिपथ में वोल्टेज (voltage) के बारे में कौन-सी बात सही है?",
+      "options": [
+        "वोल्टेज हमेशा दो बिंदुओं के बीच मापा जाता है",
+        "वोल्टेज केवल एक बिंदु पर मापा जाता है",
+        "वोल्टेज इलेक्ट्रॉनों के बहाव की रुकावट है",
+        "वोल्टेज इलेक्ट्रॉनों की कुल गिनती है"
+      ],
+      "answer": 0,
+      "explanation": "वोल्टेज एक बिंदु से दूसरे बिंदु तक इलेक्ट्रॉन ले जाने की ऊर्जा का माप है। दो बिंदु बताए बिना वोल्टेज का कोई मतलब नहीं।",
+      "section": "s1",
+      "tr": {
+        "english": {
+          "question": "Which statement about voltage in a circuit is correct?",
+          "options": [
+            "Voltage is always measured between two points",
+            "Voltage is measured at only one point",
+            "Voltage is the opposition to electron flow",
+            "Voltage is the total count of electrons"
+          ],
+          "explanation": "Voltage is a measure of the energy available to move electrons from one point to another. Without naming two points, voltage has no meaning."
+        }
+      }
+    },
+    {
+      "id": "q2",
+      "question": "किसी परिपथ में धारा (current) कितनी होगी, यह किस पर निर्भर करता है?",
+      "options": [
+        "केवल वोल्टेज पर",
+        "केवल प्रतिरोध पर",
+        "वोल्टेज और प्रतिरोध दोनों पर",
+        "केवल इलेक्ट्रॉनों की गिनती पर"
+      ],
+      "answer": 2,
+      "explanation": "धारा इस पर टिकी है कि धकेलने को कितना वोल्टेज है और रोकने को कितना प्रतिरोध है। इसलिए दोनों मायने रखते हैं।",
+      "section": "s2",
+      "tr": {
+        "english": {
+          "question": "The amount of current in a circuit depends on what?",
+          "options": [
+            "Only on voltage",
+            "Only on resistance",
+            "On both voltage and resistance",
+            "Only on the count of electrons"
+          ],
+          "explanation": "Current depends on how much voltage is available to push and how much resistance is there to oppose. So both matter."
+        }
+      }
+    },
+    {
+      "id": "q3",
+      "question": "आकाशीय बिजली (lightning) तार पर गिरे, उस एक पल का सबसे ऊँचा वोल्टेज किस प्रतीक से लिखा जाएगा?",
+      "options": [
+        "बड़ा E",
+        "छोटा e",
+        "बड़ा I",
+        "बड़ा R"
+      ],
+      "answer": 1,
+      "explanation": "एक पल के मान (instantaneous value) को छोटे अक्षर से लिखते हैं। इसलिए यह छोटा e (या छोटा v) होगा।",
+      "section": "s4",
+      "tr": {
+        "english": {
+          "question": "When lightning strikes a power line, which symbol will be used to write the peak voltage at that single instant?",
+          "options": [
+            "Capital E",
+            "Lower-case e",
+            "Capital I",
+            "Capital R"
+          ],
+          "explanation": "A value at a single moment (instantaneous value) is written with a lower-case letter. So it will be lower-case e (or lower-case v)."
+        }
+      }
+    },
+    {
+      "id": "q4",
+      "question": "1 एम्पियर (A) धारा का क्या मतलब है?",
+      "options": [
+        "1 सेकंड में 1 जूल ऊर्जा",
+        "1 कूलॉम पर 1 जूल ऊर्जा",
+        "1 न्यूटन बल से 1 मीटर का काम",
+        "1 सेकंड में एक बिंदु से 1 कूलॉम आवेश गुज़रना"
+      ],
+      "answer": 3,
+      "explanation": "धारा आवेश के बहने की दर है। 1 A में परिपथ के एक बिंदु से 1 सेकंड में 1 कूलॉम इलेक्ट्रॉन गुज़रते हैं।",
+      "section": "s5",
+      "tr": {
+        "english": {
+          "question": "What does a current of 1 ampere (A) mean?",
+          "options": [
+            "1 joule of energy in 1 second",
+            "1 joule of energy per 1 coulomb",
+            "1 metre of work by 1 newton force",
+            "1 coulomb of charge passing a point in 1 second"
+          ],
+          "explanation": "Current is the rate of flow of charge. In 1 A, 1 coulomb of electrons passes a point in the circuit in 1 second."
+        }
+      }
+    },
+    {
+      "id": "q5",
+      "question": "9 V की बैटरी परिपथ में हर 1 कूलॉम इलेक्ट्रॉन पर कितनी ऊर्जा देती है?",
+      "options": [
+        "9 C",
+        "1 J",
+        "9 J",
+        "9 A"
+      ],
+      "answer": 2,
+      "explanation": "1 वोल्ट मतलब 1 कूलॉम पर 1 जूल ऊर्जा। इसलिए 9 V बैटरी हर कूलॉम पर 9 J ऊर्जा देती है।",
+      "section": "s6",
+      "tr": {
+        "english": {
+          "question": "How much energy does a 9 V battery give for every 1 coulomb of electrons in the circuit?",
+          "options": [
+            "9 C",
+            "1 J",
+            "9 J",
+            "9 A"
+          ],
+          "explanation": "1 volt means 1 joule of energy per 1 coulomb. So a 9 V battery gives 9 J of energy for every coulomb."
+        }
+      }
+    },
+    {
+      "id": "q6",
+      "question": "तापमान एक जैसा रहे, तो ओम की मुख्य खोज क्या थी?",
+      "options": [
+        "धातु के चालक में धारा, उस पर लगे वोल्टेज के सीधे अनुपात में होती है",
+        "धारा, वोल्टेज के उल्टे अनुपात में होती है",
+        "वोल्टेज का धारा पर कोई असर नहीं होता",
+        "धारा केवल तार के तापमान से तय होती है"
+      ],
+      "answer": 0,
+      "explanation": "ओम ने पाया कि दिए गए तापमान पर धातु के चालक में धारा, वोल्टेज के सीधे अनुपात (directly proportional) में होती है।",
+      "section": "s7",
+      "tr": {
+        "english": {
+          "question": "If the temperature stays the same, what was Ohm's main discovery?",
+          "options": [
+            "Current in a metal conductor is directly proportional to the voltage across it",
+            "Current is inversely proportional to the voltage",
+            "Voltage has no effect on the current",
+            "Current is decided only by the wire's temperature"
+          ],
+          "explanation": "Ohm found that at a given temperature, the current in a metal conductor is directly proportional to the voltage."
+        }
+      }
+    },
+    {
+      "id": "q7",
+      "question": "बैटरी का वोल्टेज E = 12 V है और लैंप का प्रतिरोध R = 3 Ω है। धारा I कितनी होगी?",
+      "options": [
+        "36 A",
+        "4 V",
+        "4 A",
+        "0.25 A"
+      ],
+      "answer": 2,
+      "explanation": "{{f:f7}}। 36 A गुणा करने की गलती है, 4 V में इकाई गलत है, 0.25 A में भाग उल्टा किया गया है।",
+      "section": "s8",
+      "image": "img/q7.jpg",
+      "imageAlt": "चित्र में एक बैटरी और एक लैंप से बना बंद परिपथ है। लैंप के पास प्रतिरोध 3 ओम लिखा है और तार पर तीरों के साथ धारा को अज्ञात दिखाया गया है।",
+      "tr": {
+        "english": {
+          "question": "The battery voltage is E = 12 V and the lamp resistance is R = 3 Ω. What will the current I be?",
+          "options": [
+            "36 A",
+            "4 V",
+            "4 A",
+            "0.25 A"
+          ],
+          "explanation": "{{f:f7}}. 36 A is the mistake of multiplying, 4 V has the wrong unit, and 0.25 A has the division done the wrong way round.",
+          "imageAlt": "The picture shows a closed circuit made of a battery and a lamp. Resistance 3 ohm is written near the lamp, and the current is shown as unknown with arrows on the wire."
+        }
+      }
+    },
+    {
+      "id": "q8",
+      "question": "बैटरी E = 36 V है और धारा I = 4 A है। लैंप का प्रतिरोध R कितना है?",
+      "options": [
+        "144 Ω",
+        "9 A",
+        "0.11 Ω",
+        "9 Ω"
+      ],
+      "answer": 3,
+      "explanation": "{{f:f8}}। प्रतिरोध की इकाई ओम (Ω) है, एम्पियर नहीं।",
+      "section": "s8",
+      "image": "img/q8.jpg",
+      "imageAlt": "चित्र में एक बैटरी और एक लैंप से बना बंद परिपथ है। तार पर तीरों के साथ धारा 4 एम्पियर लिखी है और लैंप का प्रतिरोध अज्ञात दिखाया गया है।",
+      "tr": {
+        "english": {
+          "question": "The battery is E = 36 V and the current is I = 4 A. What is the lamp resistance R?",
+          "options": [
+            "144 Ω",
+            "9 A",
+            "0.11 Ω",
+            "9 Ω"
+          ],
+          "explanation": "{{f:f8}}. The unit of resistance is the ohm (Ω), not the ampere.",
+          "imageAlt": "The picture shows a closed circuit made of a battery and a lamp. Current 4 ampere is written with arrows on the wire, and the lamp resistance is shown as unknown."
+        }
+      }
+    },
+    {
+      "id": "q9",
+      "question": "धारा I = 2 A है और लैंप का प्रतिरोध R = 7 Ω है। बैटरी का वोल्टेज E कितना है?",
+      "options": [
+        "3.5 V",
+        "14 V",
+        "14 A",
+        "0.29 V"
+      ],
+      "answer": 1,
+      "explanation": "{{f:f9}}। वोल्टेज निकालने के लिए धारा और प्रतिरोध का गुणा करते हैं, भाग नहीं।",
+      "section": "s8",
+      "image": "img/q9.jpg",
+      "imageAlt": "चित्र में एक बैटरी और एक लैंप से बना बंद परिपथ है। तार पर तीरों के साथ धारा 2 एम्पियर और लैंप के पास प्रतिरोध 7 ओम लिखा है।",
+      "tr": {
+        "english": {
+          "question": "The current is I = 2 A and the lamp resistance is R = 7 Ω. What is the battery voltage E?",
+          "options": [
+            "3.5 V",
+            "14 V",
+            "14 A",
+            "0.29 V"
+          ],
+          "explanation": "{{f:f9}}. To find voltage, current and resistance are multiplied, not divided.",
+          "imageAlt": "The picture shows a closed circuit made of a battery and a lamp. Current 2 ampere is written with arrows on the wire, and resistance 7 ohm is written near the lamp."
+        }
+      }
+    },
+    {
+      "id": "q10",
+      "question": "E, I, R वाले त्रिभुज में R को ढक दें, तो क्या बचता है?",
+      "options": [
+        "E गुणा I",
+        "I बटा E",
+        "R गुणा I",
+        "E बटा I"
+      ],
+      "answer": 3,
+      "explanation": "R ढकने पर ऊपर E और नीचे I बचता है। यानी {{f:f6}}।",
+      "section": "s9",
+      "tr": {
+        "english": {
+          "question": "In the E, I, R triangle, if you cover R, what is left?",
+          "options": [
+            "E multiplied by I",
+            "I divided by E",
+            "R multiplied by I",
+            "E divided by I"
+          ],
+          "explanation": "When R is covered, E is left on top and I below. That is, {{f:f6}}."
+        }
+      }
+    }
+  ],
+  "formulas": {
+    "f1": {
+      "mathml": "<math><mrow><mn>1</mn><mtext> A</mtext><mo>=</mo><mfrac><mrow><mn>1</mn><mtext> C</mtext></mrow><mrow><mn>1</mn><mtext> s</mtext></mrow></mfrac></mrow></math>",
+      "speech": {
+        "english": "1 ampere equals 1 coulomb by 1 second",
+        "original": "1 एम्पियर बराबर 1 कूलॉम बटा 1 सेकंड",
+        "simple": "1 एम्पियर बराबर 1 कूलॉम बटा 1 सेकंड"
+      }
+    },
+    "f2": {
+      "mathml": "<math><mfrac><mn>3</mn><mn>4</mn></mfrac></math>",
+      "speech": {
+        "english": "three fourths",
+        "original": "तीन बटा चार",
+        "simple": "तीन बटा चार"
+      }
+    },
+    "f3": {
+      "mathml": "<math><mrow><mn>1</mn><mtext> V</mtext><mo>=</mo><mfrac><mrow><mn>1</mn><mtext> J</mtext></mrow><mrow><mn>1</mn><mtext> C</mtext></mrow></mfrac></mrow></math>",
+      "speech": {
+        "english": "1 volt equals 1 joule by 1 coulomb",
+        "original": "1 वोल्ट बराबर 1 जूल बटा 1 कूलॉम",
+        "simple": "1 वोल्ट बराबर 1 जूल बटा 1 कूलॉम"
+      }
+    },
+    "f4": {
+      "mathml": "<math><mrow><mi>E</mi><mo>=</mo><mi>I</mi><mi>R</mi></mrow></math>",
+      "speech": {
+        "english": "E equals I times R",
+        "original": "E बराबर I गुणा R",
+        "simple": "E बराबर I गुणा R"
+      }
+    },
+    "f5": {
+      "mathml": "<math><mrow><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac></mrow></math>",
+      "speech": {
+        "english": "I equals E by R",
+        "original": "I बराबर E बटा R",
+        "simple": "I बराबर E बटा R"
+      }
+    },
+    "f6": {
+      "mathml": "<math><mrow><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac></mrow></math>",
+      "speech": {
+        "english": "R equals E by I",
+        "original": "R बराबर E बटा I",
+        "simple": "R बराबर E बटा I"
+      }
+    },
+    "f7": {
+      "mathml": "<math display=\"block\"><mrow><mi>I</mi><mo>=</mo><mfrac><mi>E</mi><mi>R</mi></mfrac><mo>=</mo><mfrac><mrow><mn>12</mn><mtext> V</mtext></mrow><mrow><mn>3</mn><mtext> Ω</mtext></mrow></mfrac><mo>=</mo><mn>4</mn><mtext> A</mtext></mrow></math>",
+      "speech": {
+        "english": "I equals E by R equals 12 volts by 3 ohms equals 4 amperes",
+        "original": "I बराबर E बटा R बराबर 12 वोल्ट बटा 3 ओम बराबर 4 एम्पियर",
+        "simple": "I बराबर E बटा R बराबर 12 वोल्ट बटा 3 ओम बराबर 4 एम्पियर"
+      }
+    },
+    "f8": {
+      "mathml": "<math display=\"block\"><mrow><mi>R</mi><mo>=</mo><mfrac><mi>E</mi><mi>I</mi></mfrac><mo>=</mo><mfrac><mrow><mn>36</mn><mtext> V</mtext></mrow><mrow><mn>4</mn><mtext> A</mtext></mrow></mfrac><mo>=</mo><mn>9</mn><mtext> Ω</mtext></mrow></math>",
+      "speech": {
+        "english": "R equals E by I equals 36 volts by 4 amperes equals 9 ohms",
+        "original": "R बराबर E बटा I बराबर 36 वोल्ट बटा 4 एम्पियर बराबर 9 ओम",
+        "simple": "R बराबर E बटा I बराबर 36 वोल्ट बटा 4 एम्पियर बराबर 9 ओम"
+      }
+    },
+    "f9": {
+      "mathml": "<math display=\"block\"><mrow><mi>E</mi><mo>=</mo><mi>I</mi><mi>R</mi><mo>=</mo><mo>(</mo><mn>2</mn><mtext> A</mtext><mo>)</mo><mo>(</mo><mn>7</mn><mtext> Ω</mtext><mo>)</mo><mo>=</mo><mn>14</mn><mtext> V</mtext></mrow></math>",
+      "speech": {
+        "english": "E equals I times R equals 2 amperes times 7 ohms equals 14 volts",
+        "original": "E बराबर I गुणा R बराबर 2 एम्पियर गुणा 7 ओम बराबर 14 वोल्ट",
+        "simple": "E बराबर I गुणा R बराबर 2 एम्पियर गुणा 7 ओम बराबर 14 वोल्ट"
+      }
+    }
+  },
+  "files": [
+    "img/q7.jpg",
+    "img/q8.jpg",
+    "img/q9.jpg",
+    "img/sec-s1.jpg",
+    "img/sec-s8.jpg"
+  ],
+  "bytes": 151868
+}

@@ -164,6 +164,8 @@ Download → Microsoft Excel) and sends it back. Save the returned file in `revi
 .venv/bin/python tools/make_qr.py --base-url https://<your-site>/ --one --out qr-public <id> <id> ...
 # b. Copy the app, the approved public chapters, the newest QR code and the source into site/
 .venv/bin/python tools/build_site.py --exclude <pack-id-to-leave-out> ...   # or --only <every id to publish>
+#    A chapter's own QR code (qr-public/<id>.svg, from make_qr.py --out qr-public <id>) is published only when asked:
+#    add  --chapter-qr <id>
 # c. Upload
 cd site && git add -A && git commit -m "Add <id>" && git push
 ```
