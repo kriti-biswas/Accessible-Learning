@@ -232,7 +232,7 @@ ant auth login        # or ANTHROPIC_API_KEY; or AWS creds + --provider bedrock 
 1. **Extract** text with PyMuPDF (`--ocr` = Tesseract `hin+eng`, for scans or Hindi PDFs whose font extracts as garbage; the tool stops and says so).
 2. **Generate** with Claude Opus 5.5, constrained to the pack JSON schema: three levels, worked examples, glossary, quiz.
    Levels you give a source for (`--en`, `--hi`) are copied from it; the rest are written by the model.
-3. **Local checks:** copied levels really match the source, easy-Hindi sentence length, quiz answer spread.
+3. **Local checks:** copied levels really match the source (each sentence is looked up word for word in the book, so invented sentences show up), easy-Hindi sentence length, quiz answer spread.
 4. **Fact check** with Claude Haiku 5.5: every generated sentence, quiz answer and glossary entry is checked against the source.
 5. **Back-translation** (optional, `--backtranslate`): AI4Bharat IndicTrans2 hi→en, chrF against the English source.
 6. **Write** `packs/<id>/pack.json` with `review.status: "pending"` and a report in `review/<id>/report.md` (not published).

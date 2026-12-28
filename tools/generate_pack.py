@@ -436,8 +436,45 @@ def sentences(text: str):
 
 
 def norm(text: str) -> str:
+    """Lower case, NFC, and every run of characters that isn't a letter, digit or combining mark (Hindi matras are
+    marks) turned into one space."""
     text = unicodedata.normalize("NFC", text).lower()
-    return re.sub(r"[\W_]+", " ", text).strip()
+    return re.sub(r"\s+", " ", "".join(c if unicodedata.category(c)[0] in "LNM" else " " for c in text)).strip()
+
+
+def _near_copy(s: str, src: str) -> bool:
+    """True if sentence s (normalized) appears in src (normalized) word for word, allowing small differences.
+
+    s is compared with short stretches of src only, found through word runs the two share: compared with a whole
+    chapter, scattered single letters add up and any sentence would look copied. A sentence split by the page layout
+    (two columns, a box in between) counts when its pieces, each at least 8 characters, are found in several places."""
+    if s in src:
+        return True
+    words = s.split()
+    n = min(3, len(words))
+    offsets, at = [], 0  # character offset of each word in s
+    for w in words:
+        offsets.append(s.index(w, at))
+        at = offsets[-1] + len(w)
+    starts = Counter()
+    for i in range(len(words) - n + 1):
+        gram = " ".join(words[i:i + n])
+        k = src.find(gram)
+        while k != -1:
+            starts[(k - offsets[i]) // 8] += 1  # where s would start in src, in steps of 8 characters
+            k = src.find(gram, k + 1)
+    pad = max(8, len(s) // 10)
+    covered = bytearray(len(s))
+    for start, _ in starts.most_common(12):
+        lo = max(0, start * 8 - pad)
+        window = src[lo:start * 8 + len(s) + 2 * pad]
+        blocks = difflib.SequenceMatcher(None, s, window, autojunk=False).get_matching_blocks()
+        if sum(b.size for b in blocks) / len(s) >= 0.9:
+            return True
+        for b in blocks:
+            if b.size >= 8:
+                covered[b.a:b.a + b.size] = b"\x01" * b.size
+    return sum(covered) / len(s) >= 0.9
 
 
 def source_match(generated: str, source: str) -> float:
@@ -447,15 +484,7 @@ def source_match(generated: str, source: str) -> float:
     sents = [s for s in sents if len(s) > 8]
     if not sents:
         return 1.0
-    hit = 0
-    for s in sents:
-        if s in src:
-            hit += 1
-            continue
-        sm = difflib.SequenceMatcher(None, s, src, autojunk=False)
-        if sum(b.size for b in sm.get_matching_blocks()) / len(s) >= 0.9:
-            hit += 1
-    return hit / len(sents)
+    return sum(_near_copy(s, src) for s in sents) / len(sents)
 
 
 def fix_formula_refs(draft: dict) -> int:

@@ -159,8 +159,19 @@ def main():
         sm = report["local"]["source_match"]
         check(all(v == 1.0 for v in sm["english"].values()) and all(v == 1.0 for v in sm["original"].values()),
               "source-match check: copied text matches")
-        check(gp.source_match("Plants eat rocks for breakfast every day.", SAMPLE["sections"][0]["text"]["english"]) < 0.5,
-              "source-match catches invented text")
+        check(all(gp.source_match(x, text) == 0 for x in (
+            "Plants eat rocks for breakfast every day.", "Leaves take in oxygen at night and release glucose into the soil.")),
+            "source-match catches invented text, even against a whole chapter")
+        last = gp.sentences(SAMPLE["sections"][-1]["text"]["english"])[-1]
+        check(gp.source_match(last, text) == 1.0, "source-match finds a copied sentence anywhere in the chapter")
+        split = "Since it deprives the host of\nvaluable nutrients,\nYou often see slimy, green patches.\nIt is called the parasite."
+        check(gp.source_match("Since it deprives the host of valuable nutrients, it is called the parasite.", split) == 1.0,
+              "source-match: a sentence split by the page layout still counts")
+        check(gp.norm("किताब, पौधे।") == "किताब पौधे", "Hindi vowel signs kept when comparing")
+        hi_src = hi.read_text(encoding="utf-8")
+        check(gp.source_match(SAMPLE["sections"][0]["text"]["original"], hi_src) == 1.0
+              and gp.source_match(SAMPLE["sections"][0]["text"]["simple"], hi_src) < 0.5,
+              "Hindi: textbook text matches, rewritten easy Hindi does not")
         check(0 < report["unsupported_rate"] < 0.5, "fact-check rate computed")
         md = (gp.REVIEW / "test-pack/report.md").read_text(encoding="utf-8")
         check("Flagged by fact check" in md and "pending teacher review" in md, "markdown report")
