@@ -8,7 +8,6 @@ import assert from 'node:assert/strict';
 
 const APP = process.argv[2];
 const ORIGIN = 'http://127.0.0.1:8765/';
-const PACK = 'class7-science-photosynthesis-hi'; // answers: [0, 1, 2, 2, 0]
 const html = fs.readFileSync(`${APP}/index.html`, 'utf8').replace(/<script[^>]*><\/script>/, '');
 const appJs = fs.readFileSync(`${APP}/app.js`, 'utf8');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -16,6 +15,22 @@ const until = async (fn, msg, n = 300) => { for (let i = 0; i < n; i++) { if (fn
 
 const stores = new Map();
 const FAKE = new Map();
+// A small test pack made from a published chapter: its first 4 sections and 5 questions, options rotated so the
+// answers are [0, 1, 2, 2, 0]; no figures and a Hindi-only test (tests 16-18 and 24 cover those with a real chapter).
+// Served through FAKE below.
+const PACK = 'test-voice-hi';
+const SAMPLE = (() => {
+  const src = JSON.parse(fs.readFileSync(`${APP}/packs/class1-english-my-bicycle-hi/pack.json`, 'utf8'));
+  const plain = ({ image, imageAlt, tr, ...rest }) => rest;
+  const rotate = (opts, d) => opts.map((_, j) => opts[(j - d + opts.length) % opts.length]);
+  const quiz = src.quiz.slice(0, 5).map((q, i) => {
+    const d = [0, 1, 2, 2, 0][i] - q.answer;
+    return { ...plain(q), options: rotate(q.options, d), answer: [0, 1, 2, 2, 0][i] };
+  });
+  return { ...src, id: PACK, version: 1, sections: src.sections.slice(0, 4).map(plain), quiz,
+    glossary: src.glossary.map(plain), files: [] };
+})();
+FAKE.set(`${ORIGIN}packs/${PACK}/pack.json`, SAMPLE);
 const key = (r) => new URL(typeof r === 'string' ? r : r.url ?? String(r)).href;
 const cachesMock = {
   async open(n) { if (!stores.has(n)) stores.set(n, new Map()); const m = stores.get(n);
@@ -457,7 +472,7 @@ console.log('ok 23 offline voice pack: download in Settings, then remove');
 //     labelled and read aloud with their words, and spoken answers matched against those words
 {
   const F = 'test-formula-hi';
-  const base = JSON.parse(fs.readFileSync(`${APP}/packs/${PACK}/pack.json`, 'utf8'));
+  const base = SAMPLE;
   const ohm = '<math><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi><script>globalThis.pwned=1</script></math>';
   const evil = '<math><mi onclick="globalThis.pwned=1" href="javascript:1">P</mi><mo>=</mo><mi>V</mi><mi>I</mi></math>';
   const fp = { ...base, id: F, title: 'सूत्र', formulas: {

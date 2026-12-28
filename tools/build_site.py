@@ -6,7 +6,7 @@ Never copied: PDFs, review files, the localhost QR codes or dev notes.
 Private packs are always left out, and pending packs are refused unless --allow-draft.
 
     .venv/bin/python tools/build_site.py                 # every public, approved pack
-    .venv/bin/python tools/build_site.py --exclude class7-science-photosynthesis-hi --allow-draft
+    .venv/bin/python tools/build_site.py --exclude <pack-id> --allow-draft
 """
 import argparse
 import json

@@ -5,7 +5,12 @@ import assert from 'node:assert/strict';
 
 const APP = process.argv[2];
 const ORIGIN = 'http://127.0.0.1:8765/';
-const PACK = 'class7-science-photosynthesis-hi';
+const PACK = 'class1-english-my-bicycle-hi'; // a published chapter; expected text and answers come from its pack.json
+const PJ = JSON.parse(fs.readFileSync(`${APP}/packs/${PACK}/pack.json`, 'utf8'));
+const N = PJ.quiz.length, SECS = PJ.sections.length;
+const RIGHT = PJ.quiz.map((q) => q.answer);
+const WRONG = RIGHT.map((a) => (a + 1) % 4);
+const pct = (k) => String(Math.round((100 * k) / N));
 const html = fs.readFileSync(`${APP}/index.html`, 'utf8').replace(/<script[^>]*><\/script>/, '');
 const appJs = fs.readFileSync(`${APP}/app.js`, 'utf8');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -44,12 +49,12 @@ const until = async (fn, msg) => { for (let i = 0; i < 100; i++) { if (fn()) ret
 
 // 1. QR link → download → chapter view
 let { w, d, persist } = page(`${ORIGIN}?pack=${PACK}`);
-await until(() => d.querySelectorAll('article.section').length === 4, 'chapter rendered');
+await until(() => d.querySelectorAll('article.section').length === SECS, 'chapter rendered');
 assert.equal(w.location.search, '', 'query dropped');
 assert.equal(w.location.hash, `#/pack/${PACK}`);
-assert.match(d.querySelector('h1').textContent, /प्रकाश संश्लेषण/);
+assert.equal(d.querySelector('h1').textContent, PJ.titles?.[PJ.defaultLevel] ?? PJ.title);
 assert.equal(d.querySelector('article.section').getAttribute('lang'), 'hi-IN');
-assert.match(d.querySelector('article.section p').textContent, /खाना खुद बनाते/, 'default level = simple');
+assert.ok(d.querySelector('article.section').textContent.includes(PJ.sections[0].text.simple.split('\n')[0]), 'default level = simple');
 assert.ok(stores.get(`pack-${PACK}`).size >= 1, 'pack cached');
 console.log('ok 1  QR link downloads pack and shows simple Hindi');
 
@@ -57,10 +62,10 @@ console.log('ok 1  QR link downloads pack and shows simple Hindi');
 const en = d.querySelector('input[name=level][value=english]');
 en.checked = true; en.dispatchEvent(new w.Event('change'));
 assert.equal(d.querySelector('article.section').getAttribute('lang'), 'en-IN');
-assert.match(d.querySelector('article.section h2').textContent, /How do plants/);
+assert.ok(d.querySelector('article.section h2').textContent.includes(PJ.sections[0].heading.english), 'English heading');
 console.log('ok 2  level switch → English with lang=en-IN');
 
-// 3. pre-test (with English level) — 2/5 correct
+// 3. pre-test (with English level) — 2 correct
 w.location.hash = `#/quiz/${PACK}`;
 await until(() => d.querySelector('form.quiz'), 'quiz rendered');
 assert.equal(d.querySelector('input[name=mode]:checked').value, 'pre');
@@ -69,19 +74,19 @@ const answerQuiz = (picks) => picks.forEach((p, i) => { d.querySelector(`input[n
 // submit with nothing answered → error
 d.querySelector('form.quiz').dispatchEvent(new w.Event('submit', { cancelable: true }));
 assert.ok(d.querySelector('.error'), 'unanswered → error');
-answerQuiz([0, 1, 0, 0, 1]); // q1,q2 right; others wrong
+answerQuiz([...RIGHT.slice(0, 2), ...WRONG.slice(2)]); // q1,q2 right; others wrong
 d.querySelector('form.quiz').dispatchEvent(new w.Event('submit', { cancelable: true }));
-assert.match(d.querySelector('.result').textContent, /5 में से 2/);
-assert.equal(d.querySelectorAll('fieldset.q.bad').length, 3);
+assert.ok(d.querySelector('.result').textContent.includes(`${N} में से 2`));
+assert.equal(d.querySelectorAll('fieldset.q.bad').length, N - 2);
 let attempts = JSON.parse(w.localStorage.getItem('saral.attempts.v1'));
 assert.equal(attempts.length, 1);
 assert.deepEqual([attempts[0].mode, attempts[0].learner, attempts[0].level, attempts[0].score], ['pre', 'S07', 'english', 2]);
-console.log('ok 3  pre-test scored 2/5, stored with learner S07 + level english');
+console.log(`ok 3  pre-test scored 2/${N}, stored with learner S07 + level english`);
 persist();
 
-// 4. go offline, new page load: pack still opens from cache; post-test 5/5
+// 4. go offline, new page load: pack still opens from cache; post-test all right
 ({ w, d, persist } = page(`${ORIGIN}#/pack/${PACK}`, { online: false }));
-await until(() => d.querySelectorAll('article.section').length === 4, 'offline chapter rendered');
+await until(() => d.querySelectorAll('article.section').length === SECS, 'offline chapter rendered');
 assert.equal(d.getElementById('net').textContent, 'ऑफ़लाइन');
 const simple = d.querySelector('input[name=level][value=simple]');
 simple.checked = true; simple.dispatchEvent(new w.Event('change'));
@@ -89,25 +94,25 @@ w.location.hash = `#/quiz/${PACK}`;
 await until(() => d.querySelector('form.quiz'), 'offline quiz');
 assert.equal(d.querySelector('input[name=mode]:checked').value, 'post', 'defaults to post after a pre');
 assert.equal(d.getElementById('learner').value, 'S07', 'learner code remembered');
-answerQuiz([0, 1, 2, 2, 0]);
+answerQuiz(RIGHT);
 d.querySelector('form.quiz').dispatchEvent(new w.Event('submit', { cancelable: true }));
-assert.match(d.querySelector('.result').textContent, /5 में से 5/);
-console.log('ok 4  offline reload: chapter + quiz work, post-test 5/5');
+assert.ok(d.querySelector('.result').textContent.includes(`${N} में से ${N}`));
+console.log(`ok 4  offline reload: chapter + quiz work, post-test ${N}/${N}`);
 
-// 5. results: pre 40, post 100, gain (100-40)/(100-40) = 1.00
+// 5. results: pre 2/N, post 100, gain = 1.00
 w.location.hash = '#/results';
 await until(() => d.querySelector('table'), 'results table');
 const cells = [...d.querySelectorAll('tbody td')].map((td) => td.textContent);
-assert.deepEqual(cells.slice(1), ['S07', '40', '100', '1.00', '—']);
+assert.deepEqual(cells.slice(1), ['S07', pct(2), '100', '1.00', '—']);
 { // a learner with only practice tests still gets a row (practice is shown, not counted in the gain)
   const all = JSON.parse(w.localStorage.getItem('saral.attempts.v1'));
-  w.localStorage.setItem('saral.attempts.v1', JSON.stringify([...all, { ...all[0], learner: 'P01', mode: 'practice', score: 3, total: 5, at: new Date().toISOString() }]));
+  w.localStorage.setItem('saral.attempts.v1', JSON.stringify([...all, { ...all[0], learner: 'P01', mode: 'practice', score: 3, total: N, at: new Date().toISOString() }]));
   w.location.hash = '#/'; await sleep(50); w.location.hash = '#/results';
   await until(() => [...d.querySelectorAll('tbody td')].some((td) => td.textContent === 'P01'), 'practice-only learner listed');
   const row = [...d.querySelectorAll('tbody tr')].find((tr) => tr.textContent.includes('P01'));
-  assert.deepEqual([...row.children].slice(1).map((td) => td.textContent), ['P01', '—', '—', '—', '60']);
+  assert.deepEqual([...row.children].slice(1).map((td) => td.textContent), ['P01', '—', '—', '—', pct(3)]);
 }
-console.log('ok 5  results table: pre 40 → post 100, normalized gain 1.00');
+console.log(`ok 5  results table: pre ${pct(2)} → post 100, normalized gain 1.00`);
 
 // 6. unknown pack while offline → friendly error, no crash
 w.location.hash = '#/pack/not-there';
@@ -142,8 +147,6 @@ console.log('ok 7  UI language switch to English');
   const got2 = []; const rf2 = w.fetch; w.fetch = async (u) => { got2.push(String(u)); return rf2(u); };
   await until(() => d.querySelector('[role=status].card'), 'second scan');
   assert.ok(!got2.some((u) => u.includes('/pack.json')), 'up-to-date chapters not downloaded again');
-  const idx = JSON.parse(fs.readFileSync(`${APP}/packs/index.json`, 'utf8')).packs;
-  assert.ok(idx.some((x) => x.private), 'private pack flagged in index');
 }
 console.log('ok 8  one QR code downloads several chapters; up-to-date ones skipped');
 console.log('ALL PASSED');

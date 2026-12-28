@@ -21,13 +21,13 @@ def text_of(content):
     return content if isinstance(content, str) else " ".join(b.get("text", "") for b in content if b.get("type") == "text")
 
 
-SAMPLE = json.loads((ROOT / "packs/class7-science-photosynthesis-hi/pack.json").read_text(encoding="utf-8"))
+SAMPLE = json.loads((ROOT / "packs/class7-science-nutrition-in-plants-hi/pack.json").read_text(encoding="utf-8"))
 
 
 def draft_from_sample():
     secs = []
-    for s in SAMPLE["sections"]:
-        ex = s.get("example") or {k: "" for k in gp.LEVEL_IDS}
+    for i, s in enumerate(SAMPLE["sections"]):  # only the first section keeps its example; the others come back empty
+        ex = (i == 0 and s.get("example")) or {k: "" for k in gp.LEVEL_IDS}
         secs.append({"id": s["id"], "heading": s["heading"], "text": s["text"], "example": ex})
     quiz = [{"section_id": "s1", "question": q["question"], "options": q["options"],
              "answer": q["answer"], "explanation": q.get("explanation", "")} for q in SAMPLE["quiz"]]
@@ -69,11 +69,11 @@ class FakeClient:
 
 def make_sources(tmp: Path):
     import pymupdf
-    en = "\n\n".join(s["text"]["english"] for s in SAMPLE["sections"])
     hi = "\n\n".join(s["text"]["original"] for s in SAMPLE["sections"])
     doc = pymupdf.open()
-    page = doc.new_page()
-    page.insert_textbox(pymupdf.Rect(40, 40, 560, 800), en, fontsize=9)
+    for s in SAMPLE["sections"]:  # one section per page, so a long chapter still fits
+        left = doc.new_page().insert_textbox(pymupdf.Rect(40, 40, 560, 800), s["text"]["english"], fontsize=9)
+        assert left >= 0, f"section {s['id']} does not fit on a page"
     doc.save(tmp / "en.pdf")
     (tmp / "hi.txt").write_text(hi, encoding="utf-8")
     return tmp / "en.pdf", tmp / "hi.txt"
@@ -128,7 +128,8 @@ def main():
         en, hi = make_sources(tmp)
 
         text = gp.extract(en)
-        check("chlorophyll" in text and text.startswith("[page 1]"), "PDF text extraction")
+        first_word = max(SAMPLE["sections"][0]["text"]["english"].split()[:12], key=len).strip(".,;:!?")
+        check(first_word in text and text.startswith("[page 1]"), "PDF text extraction")
         check(gp.devanagari_share(hi.read_text(encoding="utf-8")) > 0.9, "Devanagari detection")
         check(gp.parse_pages("1-3,5", 6) == [0, 1, 2, 4], "page ranges")
 
@@ -158,7 +159,8 @@ def main():
         sm = report["local"]["source_match"]
         check(all(v == 1.0 for v in sm["english"].values()) and all(v == 1.0 for v in sm["original"].values()),
               "source-match check: copied text matches")
-        check(gp.source_match("Plants eat rocks for breakfast every day.", text) < 0.5, "source-match catches invented text")
+        check(gp.source_match("Plants eat rocks for breakfast every day.", SAMPLE["sections"][0]["text"]["english"]) < 0.5,
+              "source-match catches invented text")
         check(0 < report["unsupported_rate"] < 0.5, "fact-check rate computed")
         md = (gp.REVIEW / "test-pack/report.md").read_text(encoding="utf-8")
         check("Flagged by fact check" in md and "pending teacher review" in md, "markdown report")

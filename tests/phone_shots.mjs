@@ -6,7 +6,9 @@ import fs from 'node:fs';
 
 const BASE = 'http://127.0.0.1:8765/';
 const IDS = ['class1-english-my-bicycle-hi', 'class7-science-life-processes-in-plants-hi', 'class7-science-nutrition-in-plants-hi',
-  'class7-science-photosynthesis-hi', 'diploma-electrical-circuit-concepts-hi'];
+  'diploma-electrical-ohms-law-hi'];
+const FORMULAS = 'diploma-electrical-ohms-law-hi'; // chapter with formulas and a section figure
+const QFIG = 'class7-science-life-processes-in-plants-hi'; // test with question figures
 const W = Number(process.argv[2] || 360), H = Number(process.argv[3] || 740);
 fs.mkdirSync('/tmp/shots', { recursive: true });
 const browser = await chromium.launch();
@@ -37,7 +39,7 @@ await page.goto(`${BASE}?packs=${IDS.join(',')}`);
 await page.waitForSelector('main [role=status]', { timeout: 60000 });
 await shot('1-library', true);
 
-await page.goto(`${BASE}#/pack/diploma-electrical-circuit-concepts-hi`);
+await page.goto(`${BASE}#/pack/${FORMULAS}`);
 await page.waitForSelector('article.section math');
 await page.click('input[name=level][value=simple]');
 await page.waitForTimeout(300);
@@ -51,7 +53,7 @@ await page.waitForTimeout(300);
 await shot('4-chapter-figure');
 await shot('4b-chapter-full', true);
 
-await page.goto(`${BASE}#/quiz/diploma-electrical-circuit-concepts-hi`);
+await page.goto(`${BASE}#/quiz/${QFIG}`);
 await page.waitForSelector('form.quiz');
 await shot('5-quiz-top');
 const qimg = await page.$('form.quiz img');

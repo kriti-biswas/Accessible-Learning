@@ -179,7 +179,7 @@ pack is used for tests in its language ahead of the browser's recogniser. Third-
 ```jsonc
 {
   "schema": 1,
-  "id": "class7-science-photosynthesis-hi",   // = folder name; a-z 0-9 -
+  "id": "class7-science-nutrition-in-plants-hi", // = folder name; a-z 0-9 -
   "version": 1,                               // bump on every change → app offers "Update"
   "title": "…", "subject": "…", "grade": 7,
   "lang": "hi-IN",                            // main language of the pack
@@ -283,9 +283,6 @@ Add `--glossary` to translate the chapter's "difficult words" the same way (`glo
 
 **One language setting for everything:** switching the app language also switches the chapter to the reading level in that language (English → the English level; back to Hindi → the Hindi level read last), and the chapter list on the first page shows each chapter's title and subject in that language (`titles`/`subjects`, also listed in `packs/index.json`).
 
-> `packs/class7-science-photosynthesis-hi` is **placeholder content** written for the scaffold.
-> Replace it with the real NCERT chapter text before testing with learners.
-
 ## QR codes
 
 ```bash
@@ -334,9 +331,8 @@ After changing any shell file, bump `SHELL_VERSION` in `sw.js` so phones pick up
 
 ## Tests
 
-The public repo leaves out the sample pack the tests use (`class7-science-photosynthesis-hi`, placeholder text) and the
-unlicensed engineering chapter, so `smoke.mjs`, `voice.mjs`, `test_generate_pack.py` and `phone_shots.mjs` need those
-packs added locally. `units.mjs` and `test_add_figures.py` run as they are.
+The tests use the chapters in `packs/`, so they run on a fresh clone. `voice.mjs` makes a small 5-question test pack
+from *My Bicycle* in memory.
 
 ```bash
 python3 -m http.server 8765 --bind 127.0.0.1 &      # from the project root
