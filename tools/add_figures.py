@@ -155,7 +155,11 @@ def find_figures(pdf: Path, pages=None, vector=None):
         strokes = [d["rect"] for d in page.get_drawings()]
         # diagrams drawn as vector graphics (circuits, graphs, many technical books): clusters of many strokes.
         # Page-wide rules, single frames around a box of text and fraction bars have too few strokes to count.
-        lines = [d for d in strokes if not (d.width > 0.6 * page.rect.width and d.height < 4)
+        # A straight horizontal or vertical line has a zero-height (or zero-width) box, which PyMuPDF treats as empty:
+        # it never intersects or joins anything, so circuit wires never formed a diagram. Here every stroke gets at
+        # least 1 point each way. (Only for vector diagrams: the arrows joined to pictures below are unchanged.)
+        thick = lambda d: d + (-0.5 * (d.width < 1), -0.5 * (d.height < 1), 0.5 * (d.width < 1), 0.5 * (d.height < 1))  # noqa: E731
+        lines = [thick(d) for d in strokes if not (d.width > 0.6 * page.rect.width and d.height < 4)
                  and d.get_area() < 0.5 * area]
         for c in merge(lines, MERGE_GAP) if vector else []:
             inside = sum(len(b[4].strip()) for b in blocks

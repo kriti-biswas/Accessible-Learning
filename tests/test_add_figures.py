@@ -56,6 +56,22 @@ try:
     check(f["page"] == 2 and f["caption"].startswith("Fig. 1.2"), "figure page and caption recorded")
     check(f["jpeg"][:2] == b"\xff\xd8" and f["w"] <= A.MAX_PX, "cropped to a small JPEG")
 
+    # a circuit drawn only with straight horizontal and vertical lines (zero-height / zero-width boxes in PyMuPDF),
+    # on pages with no pictures: found as one vector diagram
+    cdoc = pymupdf.open()
+    cdoc.new_page(width=595, height=842).insert_text((72, 80), "Text only.", fontsize=11)
+    cp = cdoc.new_page(width=595, height=842)
+    cp.insert_text((72, 80), "A simple circuit.", fontsize=11)
+    x0, y0, x1, y1 = 150, 300, 400, 450
+    for p, q in [((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, 360)), ((x0, 390), (x0, y0)),
+                 ((135, 360), (165, 360)), ((142, 370), (158, 370)), ((135, 380), (165, 380)), ((142, 390), (158, 390))]:
+        cp.draw_line(p, q)  # four wires and a battery, each line on its own
+    cp.insert_text((300, 470), "I = 2 A", fontsize=10)
+    cdoc.save(tmp / "circuit.pdf")
+    cf = A.find_figures(tmp / "circuit.pdf")
+    check(len(cf) == 1 and cf[0]["page"] == 2 and cf[0]["w"] > 200,
+          f"circuit drawn with straight lines found as a figure: {[(x['page'], x['w']) for x in cf]}")
+
     q = {"id": "q1", "question": "What colour is the leaf?", "options": ["red", "green", "blue"], "answer": 1}
     good = {"question": "q1", "figure": "F1", "alt": "The picture shows a leaf on a plain background.", "why": ""}
     check(A.check_match(good, q, {"F1"}) == [], "good match passes")

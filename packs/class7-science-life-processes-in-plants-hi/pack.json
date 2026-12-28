@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "class7-science-life-processes-in-plants-hi",
-  "version": 5,
+  "version": 6,
   "title": "पादपों में जैव प्रक्रम",
   "subject": "विज्ञान",
   "grade": 7,
@@ -19,8 +19,8 @@
   },
   "review": {
     "status": "approved",
-    "by": "developer",
-    "date": "2026-12-22"
+    "by": "Science teacher",
+    "date": "2026-12-28"
   },
   "levels": [
     {
@@ -753,7 +753,7 @@
     "img/sec-s8.jpg",
     "img/sec-s9.jpg"
   ],
-  "bytes": 768230,
+  "bytes": 768236,
   "titles": {
     "english": "Life Processes in Plants",
     "original": "पादपों में जैव प्रक्रम",

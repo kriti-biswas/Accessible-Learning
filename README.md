@@ -42,7 +42,8 @@ learning, except Chrome's online speech recognition when a teacher turns it on.
 
 | | Needed for | Details |
 |---|---|---|
-| Python 3.12 (tested) | all tools | `pip install -r requirements.txt` (anthropic SDK with Bedrock support, PyMuPDF, qrcode) |
+| Python 3.12 (tested) | all tools | `.venv/bin/pip install -r requirements.txt`: anthropic SDK with Bedrock support, PyMuPDF, qrcode, openpyxl and Pillow (the last two for the teacher's workbook, `teacher_sheet.py`) |
+| Excel, LibreOffice Calc or Google Sheets | the teacher's review (step 5 below) | Anything that opens and saves `.xlsx`; nothing else to install on the teacher's computer |
 | Claude models | `generate_pack.py`, `add_figures.py`, `translate_quiz.py` | Claude Opus 5.5 writes the pack, picks figures and translates; Claude Haiku 5.5 fact-checks. `--model` / `--check-model` change them |
 | Claude API access, **or** | default `--provider anthropic` | `ant auth login`, or `ANTHROPIC_API_KEY` |
 | AWS credentials + Amazon Bedrock access | `--provider bedrock --region us-west-2` | The standard AWS credential chain (`AWS_PROFILE` or environment variables). In that account and region, Bedrock model access for Claude Opus 5.5 and Claude Haiku 5.5, used through the global inference profiles `global.anthropic.claude-opus-5-5` and `global.anthropic.claude-haiku-5-5`. IAM permissions: `bedrock:InvokeModel` and `bedrock:InvokeModelWithResponseStream`. Nothing else in AWS is created or changed |
@@ -63,42 +64,111 @@ The chapter text is sent to the model provider (Anthropic or AWS), so use only t
 
 **Make a new chapter pack, start to finish.** The textbook goes in as a file path: `--en` takes the English edition
 and `--hi` the Hindi edition (PDF, `.txt` or `.md`, anywhere on disk; this project keeps them in `Test_PDFs/`).
-`--pages` picks the chapter's pages from a whole-book PDF.
+`--pages` picks the chapter's pages from a whole-book PDF. Run every command from the project folder.
+
+**0. Once: install the Python packages and set up model access**
 
 ```bash
-# 0. Once: Python setup and model access
-python3.12 -m venv .venv && .venv/bin/pip install -r requirements.txt
-ant auth login              # Claude API, or use AWS credentials with --provider bedrock --region us-west-2
+python3.12 -m venv .venv
+.venv/bin/pip install -r requirements.txt
+#   installs: anthropic[bedrock] (Claude), pymupdf (PDF text and figures), qrcode (QR codes),
+#             openpyxl + pillow (the teacher's Excel workbook, with the figures in it)
+#   Already have a .venv from an older version? Run the same pip line again to add openpyxl and pillow.
+.venv/bin/python -c "import anthropic, pymupdf, qrcode, openpyxl, PIL; print('all packages ok')"
+```
 
-# 1. Generate the draft pack from the chapter PDF(s)
+Model access, one of the two:
+
+```bash
+ant auth login                       # Claude API (the default, --provider anthropic)
+export AWS_PROFILE=<your-profile>    # or Amazon Bedrock: then add  --provider bedrock --region us-west-2
+                                     # to the generate_pack.py, add_figures.py and translate_quiz.py commands below
+```
+
+Optional extras: `.venv/bin/pip install -r requirements-genai.txt` for `--ocr`, `--backtranslate` and
+`make_audio.py` (large; see Requirements), and Node.js for the browser tests (see [Tests](#tests)).
+
+**1. Generate the draft pack from the chapter PDF(s)** (10–20 minutes for a full chapter)
+
+```bash
 .venv/bin/python tools/generate_pack.py --id class7-science-nutrition-in-plants-hi \
     --en Test_PDFs/NCERT_Class7_Science_Ch1_Nutrition_in_Plants_EN.pdf \
     --hi Test_PDFs/<hindi-edition>.pdf --pages 1-14 \
     --grade 7 --subject विज्ञान \
     --source-title "NCERT Class 7 Science, Ch. 1 Nutrition in Plants" --save-extract
-#   → packs/<id>/pack.json (pending review) + review/<id>/report.md
+#   → packs/<id>/pack.json (pending review) and review/<id>/report.md (the automatic checks)
+```
 
-# 2. Figures for the quiz and the chapter sections (use the PDF in the quiz's language)
+**2. Figures for the quiz and the chapter sections** (use the PDF in the quiz's language)
+
+```bash
 .venv/bin/python tools/add_figures.py <id> --pdf <hindi.pdf> --pages 1-14
 .venv/bin/python tools/add_figures.py <id> --pdf <hindi.pdf> --pages 1-14 --sections
+#   → packs/<id>/img/ and review/<id>/figures.html, figures-sections.html
+```
 
-# 3. English version of the quiz and glossary
+**3. English version of the quiz and glossary**
+
+```bash
+.venv/bin/python tools/translate_quiz.py <id>
 .venv/bin/python tools/translate_quiz.py <id> --glossary
+```
 
-# 4. Check it: open the chapter in the app (Quick start below), work through review/<id>/report.md and
-#    review/<id>/figures*.html, fix pack.json by hand, then re-run only the checks
-.venv/bin/python tools/generate_pack.py --id <id> --recheck ...   # same command as step 1, plus --recheck
+**4. Look at it in the app**
 
-# 5. A teacher approves it
+```bash
+.venv/bin/python tools/build_pack.py              # checks every pack, writes packs/index.json
+python3 -m http.server 8080 --bind 127.0.0.1      # leave it running; stop with Ctrl+C
+#   open http://127.0.0.1:8080/?pack=<id>  (a pending pack opens locally but is never published)
+```
+
+**5. Teacher review, in an Excel workbook (no JSON editing)**
+
+```bash
+.venv/bin/python tools/teacher_sheet.py export <id>
+#   → review/<id>/<id>-teacher.xlsx: send it to the teacher (email, Google Drive, …)
+```
+
+The teacher opens it in Excel, LibreOffice or Google Sheets, reads the chapter in the app alongside, edits only the
+white cells (yellow cells are the automatic checks to look at), saves it as `.xlsx` (Google Sheets: File →
+Download → Microsoft Excel) and sends it back. Save the returned file in `review/<id>/` (never published), then:
+
+```bash
+.venv/bin/python tools/teacher_sheet.py import <id> review/<id>/<returned-file>.xlsx
+```
+
+- "no changes in the workbook": nothing to do, go to step 6.
+- "Not imported …": it names the sheet and row (an empty cell, a changed `{{f:…}}` formula mark, a correct option
+  out of range). Fix it in the workbook, or send it back to the teacher, and import again. Nothing was written.
+- Changes imported: `pack.json` has a new version (pending review), the old one is kept, and every change and note
+  is listed in `review/<id>/sheet-changes-v<N>.md`. Re-run the automatic checks on the edited text (no new
+  generation; same source file(s) and pages as step 1) and read the new `review/<id>/report.md`:
+
+```bash
+.venv/bin/python tools/generate_pack.py --id <id> --en <english.pdf> --hi <hindi.pdf> --pages 1-14 --recheck
+```
+
+**6. Approve it** (the reviewer is shown publicly: a role or initials is fine)
+
+```bash
 .venv/bin/python tools/approve_pack.py <id> --reviewer "<role or initials>"
+.venv/bin/python tools/build_pack.py
+```
 
-# 6. Publish. First one QR code for the chapters you publish (list exactly those ids), in qr-public/.
-#    Existing codes are never overwritten: a new code is saved as all-chapters-2.svg, -3, … next to the old ones
+**7. Publish to GitHub Pages**
+
+```bash
+# a. Only for a NEW chapter: one QR code for every chapter on the site (list all their ids), in qr-public/.
+#    Existing codes are never overwritten: a new one is saved as all-chapters-2.svg, -3, … next to the old ones.
+#    An updated chapter keeps its id, so the QR codes don't change: skip this step.
 .venv/bin/python tools/make_qr.py --base-url https://<your-site>/ --one --out qr-public <id> <id> ...
-#    then copy the app, those chapters, the QR code and the source into site/, and upload it to GitHub Pages
-.venv/bin/python tools/build_site.py --only <id> <id> ...
+# b. Copy the app, the approved public chapters, the newest QR code and the source into site/
+.venv/bin/python tools/build_site.py --exclude <pack-id-to-leave-out> ...   # or --only <every id to publish>
+# c. Upload
 cd site && git add -A && git commit -m "Add <id>" && git push
 ```
+
+The site updates within a minute or two. Phones that already have the chapter are offered "Update".
 
 ## Tips:
 - **Only one edition?** Give just `--en` or just `--hi`. The level you supply is copied word for word from the book,
@@ -237,7 +307,14 @@ ant auth login        # or ANTHROPIC_API_KEY; or AWS creds + --provider bedrock 
 5. **Back-translation** (optional, `--backtranslate`): AI4Bharat IndicTrans2 hi→en, chrF against the English source.
 6. **Write** `packs/<id>/pack.json` with `review.status: "pending"` and a report in `review/<id>/report.md` (not published).
 
-Then a teacher reads the chapter in the app at every level, works through the report, fixes `pack.json`, and runs
+Then a teacher reads the chapter in the app at every level and works through the report. To make the edits without
+touching JSON, `tools/teacher_sheet.py export <id>` writes `review/<id>/<id>-teacher.xlsx` (Excel, LibreOffice or
+Google Sheets). It has one sheet each for the chapter (one column per reading level), the test (correct option as
+1–4), the difficult words and the formulas' read-aloud words, each figure next to its description, the report's checks in
+yellow next to each row, and a notes column. Only the text cells can be changed. `tools/teacher_sheet.py import <id> <file.xlsx>` checks the edits
+first: nothing required left empty, `{{f:…}}` formula marks kept, and the correct option within range. It then writes
+`pack.json` (new version, pending review), keeps the old one, and lists every change and note in
+`review/<id>/sheet-changes-v<N>.md`. Then the teacher runs
 `tools/approve_pack.py <id> --reviewer "<role or initials>"`. `make_qr.py` skips packs that are still pending.
 After editing, re-run just the checks (no regeneration): add `--recheck` to the same command.
 Optional audio: `tools/make_audio.py <id>` (Indic Parler-TTS → Opus files). `--ocr`, `--backtranslate` and audio need `requirements-genai.txt` (PyTorch, large).
@@ -325,8 +402,9 @@ holds student data: put it behind real authentication and keep it separate from 
 
 The site is static, public educational content: no accounts, no student data on the server. Any HTTPS static host
 works (GitHub Pages, Netlify, Cloudflare Pages). `tools/build_site.py` writes `site/`: the app, the approved packs, and
-the source for reviewers (`tools/`, `tests/`, this README, the all-chapters QR code). It never copies `review/`, the
-textbook PDFs, the localhost QR codes, private packs or packs left out with `--exclude`. `--no-source` gives the app only.
+the source for reviewers (`tools/`, `tests/`, this README, the all-chapters QR code), and each published chapter's
+teacher workbooks (`review/<id>/<id>-teacher.xlsx` and the returned copies in `reviewed/`). It never copies the rest of
+`review/` (textbook extracts, reports), the textbook PDFs, the localhost QR codes, private packs or packs left out with `--exclude`. `--no-source` gives the app only.
 After changing any shell file, bump `SHELL_VERSION` in `sw.js` so phones pick up the new version.
 
 ## Tests
@@ -341,6 +419,7 @@ node voice.mjs ..                                     # voice answers with a fak
 node units.mjs ..                                     # unit symbols spoken as names ("2 A" → "2 ऐम्पियर")
 cd .. && .venv/bin/python tests/test_generate_pack.py   # GenAI pipeline with a fake model: no API calls
 .venv/bin/python tests/test_add_figures.py               # figure cropping and matching, fake model
+.venv/bin/python tests/test_teacher_sheet.py             # teacher workbook: export, edits, import, mistakes refused
 ```
 
 `smoke.mjs` drives `app.js` in jsdom: QR link → download → reading-level switch → pre-test →

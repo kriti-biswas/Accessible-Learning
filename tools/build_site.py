@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Copy the public app into site/ for a static host (e.g. GitHub Pages).
 
-Copies the app shell, the chosen packs and the source for reviewers (tools/, tests/, README, the all-chapters QR code).
-Never copied: PDFs, review files, the localhost QR codes or dev notes.
+Copies the app shell, the chosen packs and the source for reviewers (tools/, tests/, README, the all-chapters QR code),
+and for each published chapter its teacher workbooks: review/<id>/<id>-teacher.xlsx and the returned copies in
+reviewed/ (they hold the same text as the published pack). Never copied: PDFs, the rest of review/ (textbook
+extracts, reports), the localhost QR codes or dev notes.
 Private packs are always left out, and pending packs are refused unless --allow-draft.
 
     .venv/bin/python tools/build_site.py                 # every public, approved pack
@@ -32,6 +34,13 @@ def newest_all_chapters_qr():
     sheet = ROOT / "qr-public" / f"sheet-all-chapters{'' if n == 1 else f'-{n}'}.html"
     return [f"qr-public/{svgs[-1].name}"] + ([f"qr-public/{sheet.name}"] if sheet.exists() else [])
 SKIP = shutil.ignore_patterns("node_modules", "__pycache__", "*.pyc")
+
+
+def teacher_workbooks(pid):
+    """The teacher workbooks of one chapter: the one sent out and the ones that came back (teacher_sheet.py)."""
+    sent = ROOT / "review" / pid / f"{pid}-teacher.xlsx"
+    back = sorted((ROOT / "reviewed").glob(f"{pid}-teacher*.xlsx")) if (ROOT / "reviewed").is_dir() else []
+    return [p.relative_to(ROOT).as_posix() for p in ([sent] if sent.is_file() else []) + back]
 
 
 def main():
@@ -80,6 +89,9 @@ def main():
     (out / "packs").mkdir()
     for p in chosen:
         shutil.copytree(ROOT / "packs" / p["id"], out / "packs" / p["id"])
+        for f in [] if a.no_source else teacher_workbooks(p["id"]):
+            (out / f).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(ROOT / f, out / f)
     (out / "packs/index.json").write_text(
         json.dumps({**index, "packs": chosen}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (out / ".nojekyll").write_text("")  # GitHub Pages: serve files as they are

@@ -1,3 +1,5 @@
 qrcode==8.2
 anthropic[bedrock]>=2.23,<3
 pymupdf>=1.24
+openpyxl==3.1.5          # tools/teacher_sheet.py (Excel workbook for teachers)
+pillow>=10               # tools/teacher_sheet.py (figures shown in the workbook)
