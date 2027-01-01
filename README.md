@@ -66,6 +66,10 @@ The chapter text is sent to the model provider (Anthropic or AWS), so use only t
 and `--hi` the Hindi edition (PDF, `.txt` or `.md`, anywhere on disk; this project keeps them in `Test_PDFs/`).
 `--pages` picks the chapter's pages from a whole-book PDF. Run every command from the project folder.
 
+> **Note:** the `Test_PDFs/` folder isn't in this public repo, because we don't have the rights to share the
+> original textbook PDFs. Download the chapter yourself (NCERT textbooks: https://ncert.nic.in/textbook.php) and pass
+> its path to `--en` / `--hi`.
+
 **0. Once: install the Python packages and set up model access**
 
 ```bash
