@@ -3,8 +3,9 @@
 
 Copies the app shell, the chosen packs and the source for reviewers (tools/, tests/, README, the all-chapters QR code),
 and for each published chapter its teacher workbooks: review/<id>/<id>-teacher.xlsx and the returned copies in
-reviewed/ (they hold the same text as the published pack). Never copied: PDFs, the rest of review/ (textbook
-extracts, reports), the localhost QR codes or dev notes.
+reviewed/ (they hold the same text as the published pack), plus review/<id>/report.md (the fact-check summary) when
+it is for the published version. Never copied: PDFs, the rest of review/ (textbook extracts, report.json, figure
+files), the localhost QR codes or dev notes.
 Private packs are always left out, and pending packs are refused unless --allow-draft.
 
     .venv/bin/python tools/build_site.py                 # every public, approved pack
@@ -37,11 +38,15 @@ def newest_all_chapters_qr():
 SKIP = shutil.ignore_patterns("node_modules", "__pycache__", "*.pyc")
 
 
-def teacher_workbooks(pid):
-    """The teacher workbooks of one chapter: the one sent out and the ones that came back (teacher_sheet.py)."""
+def review_files(pid, version):
+    """One chapter's files for reviewers: the teacher workbooks (the one sent out and the ones that came back,
+    teacher_sheet.py) and the fact-check summary report.md, but only if it checks this version of the pack (an older
+    report would show numbers for text that is no longer published; re-run generate_pack.py --recheck)."""
     sent = ROOT / "review" / pid / f"{pid}-teacher.xlsx"
     back = sorted((ROOT / "reviewed").glob(f"{pid}-teacher*.xlsx")) if (ROOT / "reviewed").is_dir() else []
-    return [p.relative_to(ROOT).as_posix() for p in ([sent] if sent.is_file() else []) + back]
+    report = ROOT / "review" / pid / "report.md"
+    current = report.is_file() and report.read_text(encoding="utf-8").startswith(f"# Review: {pid} (v{version})\n")
+    return [p.relative_to(ROOT).as_posix() for p in ([sent] if sent.is_file() else []) + back + ([report] if current else [])]
 
 
 def main():
@@ -99,7 +104,7 @@ def main():
     (out / "packs").mkdir()
     for p in chosen:
         shutil.copytree(ROOT / "packs" / p["id"], out / "packs" / p["id"])
-        for f in [] if a.no_source else teacher_workbooks(p["id"]):
+        for f in [] if a.no_source else review_files(p["id"], p["version"]):
             (out / f).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / f, out / f)
     (out / "packs/index.json").write_text(
